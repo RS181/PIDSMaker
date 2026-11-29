@@ -2461,3 +2461,75 @@ Max node in optc_h051: 3946007
 2026-11-27 12:43:54 - [@epoch09] Training finished - GPU memory: 0.09 GB | CPU memory: 0.00 GB | Mean Loss: 0.0029
 
 2026-11-27 12:43:54 - Validation...
+2026-11-27 14:26:33 - [@epoch09] Validation finished - Val Loss: 0.0003
+
+2026-11-27 14:26:33 - Testing...
+2026-11-27 18:51:52 - [@epoch09] Test finished - Test Loss: 0.0003
+
+2026-11-27 18:51:52 - Training...
+2026-11-27 18:51:58 - [@epoch10] Training finished - GPU memory: 0.09 GB | CPU memory: 0.00 GB | Mean Loss: 0.0028
+
+2026-11-27 18:51:58 - Training...
+2026-11-27 18:52:04 - [@epoch11] Training finished - GPU memory: 0.09 GB | CPU memory: 0.00 GB | Mean Loss: 0.0028
+
+2026-11-27 18:52:04 - Validation...
+2026-11-27 20:34:56 - [@epoch11] Validation finished - Val Loss: 0.0004
+
+2026-11-27 20:34:56 - Testing...
+2026-11-28 00:29:21 - [@epoch11] Test finished - Test Loss: 0.0003
+
+Task done: /home/artifacts/training/training/3fba6215fe55787a20c24970b854dbf0b36f6ec36ca6a1a226a60a31ebc20a10/optc_h051
+
+2026-11-28 00:29:21 - Task evaluation: /home/artifacts/evaluation/evaluation/c9056133f21fcc15d8421f07747e162144d50bfbe36e32b48b277c57d1a93ff2/optc_h051
+2026-11-28 00:29:33 - Computing time-window labels...
+2026-11-28 00:29:48 - Node GT: found 135928 event timestamps with malicious activity
+2026-11-28 00:29:53 - Matched 135873/135928 event timestamps to test time windows.
+2026-11-28 00:29:53 - TW 203 -> 12 malicious nodes + 12694 malicious edges
+2026-11-28 00:29:53 - TW 204 -> 33 malicious nodes + 34162 malicious edges
+2026-11-28 00:29:53 - TW 205 -> 48 malicious nodes + 33473 malicious edges
+2026-11-28 00:29:53 - TW 206 -> 27 malicious nodes + 15036 malicious edges
+2026-11-28 00:29:53 - TW 207 -> 19 malicious nodes + 11995 malicious edges
+2026-11-28 00:29:53 - TW 208 -> 12 malicious nodes + 33321 malicious edges
+2026-11-28 00:29:53 - TW 209 -> 15 malicious nodes + 32358 malicious edges
+2026-11-28 00:29:53 - TW 210 -> 15 malicious nodes + 12769 malicious edges
+2026-11-28 00:29:53 - TW 211 -> 14 malicious nodes + 12727 malicious edges
+2026-11-28 00:29:53 - TW 212 -> 14 malicious nodes + 33798 malicious edges
+2026-11-28 00:29:53 - TW 213 -> 18 malicious nodes + 62932 malicious edges
+2026-11-28 00:29:53 - TW 214 -> 13 malicious nodes + 16284 malicious edges
+2026-11-28 00:29:53 - TW 215 -> 22 malicious nodes + 21299 malicious edges
+2026-11-28 00:29:53 - TW 216 -> 15 malicious nodes + 49451 malicious edges
+2026-11-28 00:29:53 - TW 217 -> 24 malicious nodes + 4172 malicious edges
+2026-11-28 00:29:53 - Total distinct malicious nodes across time windows: 114 / 114 ground-truth nodes
+
+2026-11-28 00:29:54 - [@model_epoch_11] - Test Evaluation
+2026-11-28 00:30:05 - Loading data from /home/artifacts/training/training/3fba6215fe55787a20c24970b854dbf0b36f6ec36ca6a1a226a60a31ebc20a10/optc_h051/edge_losses/test/model_epoch_11...
+2026-11-28 00:30:05 - Threshold: 1.500
+2026-11-28 00:30:05 - Compute labels...
+Traceback (most recent call last):
+  File "/home/pids/pidsmaker/main.py", line 343, in <module>
+    main(cfg, project=args.project, exp=exp_name, sweep_id=args.sweep_id)
+  File "/home/pids/pidsmaker/main.py", line 288, in main
+    run_pipeline_with_experiments(cfg)
+  File "/home/pids/pidsmaker/main.py", line 202, in run_pipeline_with_experiments
+    metrics, times = run_pipeline(cfg)
+  File "/home/pids/pidsmaker/main.py", line 175, in run_pipeline
+    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
+  File "/home/pids/pidsmaker/main.py", line 175, in <dictcomp>
+    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
+  File "/home/pids/pidsmaker/main.py", line 158, in run_task
+    return_value = module.main(cfg)
+  File "/home/pids/pidsmaker/tasks/evaluation.py", line 154, in main
+    return standard_evaluation(cfg, evaluation_fn=node_evaluation.main)
+  File "/home/pids/pidsmaker/tasks/evaluation.py", line 51, in standard_evaluation
+    stats = evaluation_fn(
+  File "/home/pids/pidsmaker/detection/evaluation_methods/node_evaluation.py", line 335, in main
+    results, thr, edge_records = get_preds_fn(cfg=cfg, val_tw_path=val_tw_path, test_tw_path=test_tw_path)
+  File "/home/pids/pidsmaker/detection/evaluation_methods/node_evaluation.py", line 222, in get_node_predictions_node_level
+    train_node_set = _get_train_node_set(cfg)
+  File "/home/pids/pidsmaker/detection/evaluation_methods/node_evaluation.py", line 60, in _get_train_node_set
+    train_set_paths = get_all_graphs_for_dates(cache_key, cfg.dataset.train_dates)
+  File "/home/pids/pidsmaker/utils/utils.py", line 338, in get_all_graphs_for_dates
+    return get_all_files_from_folders(base_dir, [f"graph_{date}" for date in dates])
+  File "/home/pids/pidsmaker/utils/utils.py", line 329, in get_all_files_from_folders
+    for sub in os.listdir(base_dir)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/artifacts/transformation/optc_h051/transformation/7f4732e778d316dc7a9458bc5907bf066599df43fcdb8667d2705ae17e5a787b/nx/'

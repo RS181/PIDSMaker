@@ -1,11 +1,11 @@
-2026-11-20 22:48:40 - {'split': 'test', 'target': 'all', 'edge_rule': None, 'edge_types': None, 'fraction': 0.5, 'selection': 'random', 'seed': 18}
-2026-11-20 22:48:40 - python pidsmaker/main.py magic optc_h501 --transformation.used_methods=mal_perturbation --transformation.mal_perturbation.operation=remove_edges --transformation.mal_perturbation.split=test --transformation.mal_perturbation.target=all --transformation.mal_perturbation.fraction=0.5 --transformation.mal_perturbation.selection=random --transformation.mal_perturbation.seed=18  
-2026-11-20 22:48:51 - Running pipeline in 'Standard' mode.
-2026-11-20 22:48:51 - Task construction: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9
-2026-11-20 22:48:51 - Task transformation: /home/artifacts/transformation/optc_h501/transformation/f9e4d8a2f070a3861414e417ec24c8825b39c5af40b29d03cbfb67ba75237292
-2026-11-20 22:48:51 - ======= START SUBTASK transformation.py =======
-2026-11-20 22:48:51 - [mal_perturbation] split=test: perturbing 3 dates ['2019-09-23', '2019-09-24', '2019-09-25']
-2026-11-20 22:48:51 - Transforming...
+2026-11-29 05:07:43 - {'split': 'test', 'target': 'all', 'edge_rule': None, 'edge_types': None, 'fraction': 0.5, 'selection': 'random', 'seed': 18}
+2026-11-29 05:07:43 - python pidsmaker/main.py magic optc_h501 --transformation.used_methods=mal_perturbation --transformation.mal_perturbation.operation=remove_edges --transformation.mal_perturbation.split=test --transformation.mal_perturbation.target=all --transformation.mal_perturbation.fraction=0.5 --transformation.mal_perturbation.selection=random --transformation.mal_perturbation.seed=18  
+2026-11-29 05:07:52 - Running pipeline in 'Standard' mode.
+2026-11-29 05:07:52 - Task construction: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9
+2026-11-29 05:07:52 - Task transformation: /home/artifacts/transformation/optc_h501/transformation/f9e4d8a2f070a3861414e417ec24c8825b39c5af40b29d03cbfb67ba75237292
+2026-11-29 05:07:52 - ======= START SUBTASK transformation.py =======
+2026-11-29 05:07:52 - [mal_perturbation] split=test: perturbing 3 dates ['2019-09-23', '2019-09-24', '2019-09-25']
+2026-11-29 05:07:52 - Transforming...
 Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 00:00:00.005000000~2019-09-19 00:15:18.286000000
 Traceback (most recent call last):
   File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/serialization.py", line 619, in save

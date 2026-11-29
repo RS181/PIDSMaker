@@ -1,0 +1,8 @@
+2026-11-28 17:43:09 - {'split': 'test', 'target': 'benign', 'edge_rule': None, 'edge_types': None, 'fraction': 0.1, 'selection': 'random', 'seed': 15}
+2026-11-28 17:43:09 - python pidsmaker/main.py magic optc_h051 --transformation.used_methods=mal_perturbation --transformation.mal_perturbation.operation=remove_edges --transformation.mal_perturbation.split=test --transformation.mal_perturbation.target=benign --transformation.mal_perturbation.fraction=0.1 --transformation.mal_perturbation.selection=random --transformation.mal_perturbation.seed=15  
+Traceback (most recent call last):
+  File "/home/pids/pidsmaker/main.py", line 19, in <module>
+    import torch
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/__init__.py", line 1726, in <module>
+    from torch import export as export
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/export/__init__.py", line 16, in <module>

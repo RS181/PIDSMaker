@@ -1,0 +1,14 @@
+2026-11-29 10:28:13 - {'split': 'test', 'target': 'none', 'edge_rule': None, 'edge_types': None, 'fraction': 0.0, 'selection': None, 'seed': None}
+2026-11-29 10:28:13 - python pidsmaker/main.py kairos CADETS_E3 
+2026-11-29 10:28:22 - Running pipeline in 'Standard' mode.
+2026-11-29 10:28:22 - Task construction: /home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037
+2026-11-29 10:28:22 - Task transformation: /home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124
+2026-11-29 10:28:22 - ======= START SUBTASK transformation.py =======
+2026-11-29 10:28:22 - Symlinked '/home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124/nx' -> '/home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037/nx'.
+Task done: /home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124
+
+2026-11-29 10:28:22 - Task featurization: /home/artifacts/featurization/CADETS_E3/featurization/99b0773f089dcef33ae9aaddaf4352a72aef2925240f7169e353a4dcd08fbba6
+2026-11-29 10:28:22 - Task feat_inference: /home/artifacts/feat_inference/CADETS_E3/feat_inference/addcd2c208678f80ce5ad67d2df12176fd1a618fcd86ca6b50c3637314534518
+2026-11-29 10:28:22 - ======= START SUBTASK feat_inference_HFH.py =======
+2026-11-29 10:28:27 - Embedding all nodes in the dataset...
+2026-11-29 10:30:26 - Computing edge embeddings...

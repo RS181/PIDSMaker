@@ -1,42 +1,1135 @@
-2026-11-20 22:48:36 - {'split': 'test', 'target': 'all', 'edge_rule': None, 'edge_types': None, 'fraction': 0.3, 'selection': 'random', 'seed': 19}
-2026-11-20 22:48:36 - python pidsmaker/main.py magic optc_h501 --transformation.used_methods=mal_perturbation --transformation.mal_perturbation.operation=remove_edges --transformation.mal_perturbation.split=test --transformation.mal_perturbation.target=all --transformation.mal_perturbation.fraction=0.3 --transformation.mal_perturbation.selection=random --transformation.mal_perturbation.seed=19  
-2026-11-20 22:48:47 - Running pipeline in 'Standard' mode.
-2026-11-20 22:48:47 - Task construction: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9
-2026-11-20 22:48:47 - Task transformation: /home/artifacts/transformation/optc_h501/transformation/d3119d7df03d0afc535e27e3a2517ab1a0975cbd3d13de0fafe1785045b3ed8b
-2026-11-20 22:48:47 - ======= START SUBTASK transformation.py =======
-2026-11-20 22:48:47 - [mal_perturbation] split=test: perturbing 3 dates ['2019-09-23', '2019-09-24', '2019-09-25']
-2026-11-20 22:48:47 - Transforming...
+2026-11-29 10:27:11 - {'split': 'test', 'target': 'all', 'edge_rule': None, 'edge_types': None, 'fraction': 0.3, 'selection': 'random', 'seed': 19}
+2026-11-29 10:27:11 - python pidsmaker/main.py magic optc_h501 --transformation.used_methods=mal_perturbation --transformation.mal_perturbation.operation=remove_edges --transformation.mal_perturbation.split=test --transformation.mal_perturbation.target=all --transformation.mal_perturbation.fraction=0.3 --transformation.mal_perturbation.selection=random --transformation.mal_perturbation.seed=19  
+2026-11-29 10:27:20 - Running pipeline in 'Standard' mode.
+2026-11-29 10:27:21 - Task construction: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9
+2026-11-29 10:27:21 - Task transformation: /home/artifacts/transformation/optc_h501/transformation/d3119d7df03d0afc535e27e3a2517ab1a0975cbd3d13de0fafe1785045b3ed8b
+2026-11-29 10:27:21 - ======= START SUBTASK transformation.py =======
+2026-11-29 10:27:21 - [mal_perturbation] split=test: perturbing 3 dates ['2019-09-23', '2019-09-24', '2019-09-25']
+2026-11-29 10:27:21 - Transforming...
 Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 00:00:00.005000000~2019-09-19 00:15:18.286000000
-Traceback (most recent call last):
-  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/serialization.py", line 619, in save
-    _save(obj, opened_zipfile, pickle_module, pickle_protocol, _disable_byteorder_record)
-  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/serialization.py", line 833, in _save
-    zip_file.write_record('data.pkl', data_value, len(data_value))
-RuntimeError: [enforce fail at inline_container.cc:588] . PytorchStreamWriter failed writing file data.pkl: file write failed
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 00:15:18.286000000~2019-09-19 00:30:37.332000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 00:30:37.332000000~2019-09-19 00:45:44.057000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 00:45:44.057000000~2019-09-19 01:00:55.468000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 01:00:55.468000000~2019-09-19 01:16:29.762000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 01:16:29.762000000~2019-09-19 01:31:38.017000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 01:31:38.017000000~2019-09-19 01:46:44.035000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 01:46:44.035000000~2019-09-19 02:01:58.511000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 02:01:58.511000000~2019-09-19 02:17:00.611000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 02:17:00.611000000~2019-09-19 02:32:02.419000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 02:32:02.419000000~2019-09-19 02:47:05.198000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 02:47:05.198000000~2019-09-19 03:02:25.931000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 03:02:25.931000000~2019-09-19 03:17:28.635000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 03:17:28.635000000~2019-09-19 03:32:29.059000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 03:32:29.059000000~2019-09-19 03:47:31.019000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 03:47:31.019000000~2019-09-19 04:02:40.614000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 04:02:40.614000000~2019-09-19 04:18:14.639000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 04:18:14.639000000~2019-09-19 04:33:17.273000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 04:33:17.273000000~2019-09-19 04:48:25.496000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 04:48:25.496000000~2019-09-19 05:03:56.602000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 05:03:56.602000000~2019-09-19 05:19:00.513000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 05:19:00.513000000~2019-09-19 05:34:02.059000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 05:34:02.059000000~2019-09-19 05:49:02.563000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 05:49:02.563000000~2019-09-19 06:04:03.208000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 06:04:03.208000000~2019-09-19 06:19:11.055000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 06:19:11.055000000~2019-09-19 06:34:47.657000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 06:34:47.657000000~2019-09-19 06:50:00.908000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 06:50:00.908000000~2019-09-19 07:05:02.467000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 07:05:02.467000000~2019-09-19 07:20:03.553000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 07:20:03.553000000~2019-09-19 07:35:23.037000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 07:35:23.037000000~2019-09-19 07:50:50.966000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 07:50:50.966000000~2019-09-19 08:05:51.659000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 08:05:51.659000000~2019-09-19 08:21:00.554000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 08:21:00.554000000~2019-09-19 08:36:04.311000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 08:36:04.311000000~2019-09-19 08:51:26.192000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 08:51:26.192000000~2019-09-19 09:06:36.109000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 09:06:36.109000000~2019-09-19 09:21:46.257000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 09:21:46.257000000~2019-09-19 09:37:01.068000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 09:37:01.068000000~2019-09-19 09:52:02.001000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 09:52:02.001000000~2019-09-19 10:07:07.006000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 10:07:07.006000000~2019-09-19 10:22:34.662000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 10:22:34.662000000~2019-09-19 10:37:49.026000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 10:37:49.026000000~2019-09-19 10:53:20.001000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 10:53:20.001000000~2019-09-19 11:08:30.489000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 11:08:30.489000000~2019-09-19 11:23:34.093000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 11:23:34.093000000~2019-09-19 11:38:39.818000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 11:38:39.818000000~2019-09-19 11:53:41.697000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 11:53:41.697000000~2019-09-19 12:08:53.942000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 12:08:53.942000000~2019-09-19 12:23:55.213000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 12:23:55.213000000~2019-09-19 12:39:14.586000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 12:39:14.586000000~2019-09-19 12:54:32.151000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 12:54:32.151000000~2019-09-19 13:10:02.749000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 13:10:02.749000000~2019-09-19 13:25:28.041000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 13:25:28.041000000~2019-09-19 13:40:28.639000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 13:40:28.639000000~2019-09-19 13:55:29.939000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 13:55:29.939000000~2019-09-19 14:10:49.788000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 14:10:49.788000000~2019-09-19 14:25:53.443000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 14:25:53.443000000~2019-09-19 14:41:02.061000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 14:41:02.061000000~2019-09-19 14:56:03.215000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 14:56:03.215000000~2019-09-19 15:11:06.074000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 15:11:06.074000000~2019-09-19 15:26:10.688000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 15:26:10.688000000~2019-09-19 15:41:15.594000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 15:41:15.594000000~2019-09-19 15:56:24.026000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 15:56:24.026000000~2019-09-19 16:11:32.979000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 16:11:32.979000000~2019-09-19 17:12:00.653000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 17:12:00.653000000~2019-09-19 17:27:12.681000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 17:27:12.681000000~2019-09-19 17:43:03.128000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 17:43:03.128000000~2019-09-19 17:58:07.237000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 17:58:07.237000000~2019-09-19 18:13:24.209000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 18:13:24.209000000~2019-09-19 18:28:56.089000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 18:28:56.089000000~2019-09-19 18:43:58.167000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 18:43:58.167000000~2019-09-19 19:00:43.796000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 19:00:43.796000000~2019-09-19 19:16:27.711000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 19:16:27.711000000~2019-09-19 19:31:28.259000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 19:31:28.259000000~2019-09-19 19:46:29.414000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 19:46:29.414000000~2019-09-19 20:01:36.666000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 20:01:36.666000000~2019-09-19 20:16:50.998000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 20:16:50.998000000~2019-09-19 20:32:02.827000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 20:32:02.827000000~2019-09-19 20:47:04.748000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 20:47:04.748000000~2019-09-19 21:02:10.133000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 21:02:10.133000000~2019-09-19 21:17:53.083000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 21:17:53.083000000~2019-09-19 21:33:27.925000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 21:33:27.925000000~2019-09-19 21:49:34.293000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 21:49:34.293000000~2019-09-19 22:04:46.876000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 22:04:46.876000000~2019-09-19 22:20:17.008000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 22:20:17.008000000~2019-09-19 22:35:29.989000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 22:35:29.989000000~2019-09-19 22:50:54.619000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 22:50:54.619000000~2019-09-19 23:05:55.175000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 23:05:55.175000000~2019-09-19 23:21:46.944000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 23:21:46.944000000~2019-09-19 23:37:02.269000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 23:37:02.269000000~2019-09-19 23:53:37.924000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-19/2019-09-19 23:53:37.924000000~2019-09-19 23:59:59.983000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 00:00:00.027000000~2019-09-20 00:15:43.075000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 00:15:43.075000000~2019-09-20 00:31:05.728000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 00:31:05.728000000~2019-09-20 00:46:07.237000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 00:46:07.237000000~2019-09-20 01:01:30.304000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 01:01:30.304000000~2019-09-20 01:16:39.539000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 01:16:39.539000000~2019-09-20 01:32:02.621000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 01:32:02.621000000~2019-09-20 01:47:08.619000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 01:47:08.619000000~2019-09-20 02:03:02.039000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 02:03:02.039000000~2019-09-20 02:18:02.338000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 02:18:02.338000000~2019-09-20 02:33:51.933000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 02:33:51.933000000~2019-09-20 02:49:32.384000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 02:49:32.384000000~2019-09-20 03:04:59.779000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 03:04:59.779000000~2019-09-20 03:20:02.507000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 03:20:02.507000000~2019-09-20 03:35:56.364000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 03:35:56.364000000~2019-09-20 03:51:13.134000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 03:51:13.134000000~2019-09-20 04:06:14.894000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 04:06:14.894000000~2019-09-20 04:21:34.377000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 04:21:34.377000000~2019-09-20 04:36:44.021000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 04:36:44.021000000~2019-09-20 04:53:03.452000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 04:53:03.452000000~2019-09-20 05:08:53.819000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 05:08:53.819000000~2019-09-20 05:24:03.128000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 05:24:03.128000000~2019-09-20 05:40:01.188000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 05:40:01.188000000~2019-09-20 05:55:04.133000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 05:55:04.133000000~2019-09-20 06:11:07.481000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 06:11:07.481000000~2019-09-20 06:26:59.536000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 06:26:59.536000000~2019-09-20 06:42:19.345000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 06:42:19.345000000~2019-09-20 06:57:51.202000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 06:57:51.202000000~2019-09-20 07:13:02.866000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 07:13:02.866000000~2019-09-20 07:28:17.923000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 07:28:17.923000000~2019-09-20 07:43:21.697000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 07:43:21.697000000~2019-09-20 07:58:32.001000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 07:58:32.001000000~2019-09-20 08:13:42.793000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 08:13:42.793000000~2019-09-20 08:28:53.882000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 08:28:53.882000000~2019-09-20 08:44:39.914000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 08:44:39.914000000~2019-09-20 08:59:56.587000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 08:59:56.587000000~2019-09-20 09:15:40.842000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 09:15:40.842000000~2019-09-20 09:31:35.342000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 09:31:35.342000000~2019-09-20 09:46:56.868000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 09:46:56.868000000~2019-09-20 10:01:59.136000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 10:01:59.136000000~2019-09-20 10:17:03.309000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 10:17:03.309000000~2019-09-20 10:32:09.381000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 10:32:09.381000000~2019-09-20 10:47:17.045000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 10:47:17.045000000~2019-09-20 11:02:23.298000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 11:02:23.298000000~2019-09-20 11:18:00.033000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 11:18:00.033000000~2019-09-20 11:33:03.766000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 11:33:03.766000000~2019-09-20 11:48:07.805000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 11:48:07.805000000~2019-09-20 12:03:39.195000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 12:03:39.195000000~2019-09-20 12:19:13.628000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 12:19:13.628000000~2019-09-20 12:35:01.924000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 12:35:01.924000000~2019-09-20 12:50:36.718000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 12:50:36.718000000~2019-09-20 13:05:51.926000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 13:05:51.926000000~2019-09-20 13:21:01.641000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 13:21:01.641000000~2019-09-20 13:36:02.018000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 13:36:02.018000000~2019-09-20 13:51:03.488000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 13:51:03.488000000~2019-09-20 14:06:03.629000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 14:06:03.629000000~2019-09-20 14:21:34.389000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 14:21:34.389000000~2019-09-20 14:37:08.716000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 14:37:08.716000000~2019-09-20 14:52:18.096000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 14:52:18.096000000~2019-09-20 15:08:00.727000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 15:08:00.727000000~2019-09-20 15:23:12.141000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 15:23:12.141000000~2019-09-20 15:38:31.623000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 15:38:31.623000000~2019-09-20 15:54:02.728000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 15:54:02.728000000~2019-09-20 16:09:02.809000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 16:09:02.809000000~2019-09-20 16:24:12.908000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 16:24:12.908000000~2019-09-20 16:39:16.789000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 16:39:16.789000000~2019-09-20 16:54:17.156000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 16:54:17.156000000~2019-09-20 17:09:38.493000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 17:09:38.493000000~2019-09-20 17:25:00.468000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 17:25:00.468000000~2019-09-20 17:40:03.267000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 17:40:03.267000000~2019-09-20 17:55:05.389000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 17:55:05.389000000~2019-09-20 18:40:09.000000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 18:40:09.000000000~2019-09-20 18:57:19.384000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 18:57:19.384000000~2019-09-20 19:23:33.415000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 19:23:33.415000000~2019-09-20 19:38:59.999000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 19:38:59.999000000~2019-09-20 19:54:11.246000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 19:54:11.246000000~2019-09-20 20:09:12.655000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 20:09:12.655000000~2019-09-20 20:25:06.021000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 20:25:06.021000000~2019-09-20 20:40:10.178000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 20:40:10.178000000~2019-09-20 20:55:17.047000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 20:55:17.047000000~2019-09-20 21:10:49.954000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 21:10:49.954000000~2019-09-20 21:26:54.099000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 21:26:54.099000000~2019-09-20 21:42:13.522000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 21:42:13.522000000~2019-09-20 21:57:23.204000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 21:57:23.204000000~2019-09-20 22:12:24.443000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 22:12:24.443000000~2019-09-20 22:27:51.792000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 22:27:51.792000000~2019-09-20 22:42:52.958000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 22:42:52.958000000~2019-09-20 22:58:14.586000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 22:58:14.586000000~2019-09-20 23:13:40.461000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 23:13:40.461000000~2019-09-20 23:29:08.074000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 23:29:08.074000000~2019-09-20 23:44:17.425000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 23:44:17.425000000~2019-09-20 23:59:20.098000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-20/2019-09-20 23:59:20.098000000~2019-09-20 23:59:59.998000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 00:00:00.002000000~2019-09-21 00:15:41.351000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 00:15:41.351000000~2019-09-21 00:31:01.198000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 00:31:01.198000000~2019-09-21 00:46:01.882000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 00:46:01.882000000~2019-09-21 01:01:11.028000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 01:01:11.028000000~2019-09-21 01:16:20.447000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 01:16:20.447000000~2019-09-21 01:31:26.059000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 01:31:26.059000000~2019-09-21 01:46:30.026000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 01:46:30.026000000~2019-09-21 02:01:34.131000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 02:01:34.131000000~2019-09-21 02:16:59.252000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 02:16:59.252000000~2019-09-21 02:32:02.786000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 02:32:02.786000000~2019-09-21 02:47:05.459000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 02:47:05.459000000~2019-09-21 03:02:06.741000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 03:02:06.741000000~2019-09-21 03:17:26.987000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 03:17:26.987000000~2019-09-21 03:32:34.001000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 03:32:34.001000000~2019-09-21 03:47:57.144000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 03:47:57.144000000~2019-09-21 04:03:04.024000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 04:03:04.024000000~2019-09-21 04:18:27.327000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 04:18:27.327000000~2019-09-21 04:33:46.873000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 04:33:46.873000000~2019-09-21 04:49:07.753000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 04:49:07.753000000~2019-09-21 05:04:14.757000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 05:04:14.757000000~2019-09-21 05:19:37.202000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 05:19:37.202000000~2019-09-21 05:35:11.786000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 05:35:11.786000000~2019-09-21 05:50:22.263000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 05:50:22.263000000~2019-09-21 06:05:24.336000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 06:05:24.336000000~2019-09-21 06:20:35.348000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 06:20:35.348000000~2019-09-21 06:36:03.464000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 06:36:03.464000000~2019-09-21 06:51:38.579000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 06:51:38.579000000~2019-09-21 07:06:39.154000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 07:06:39.154000000~2019-09-21 07:21:50.031000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 07:21:50.031000000~2019-09-21 07:36:52.027000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 07:36:52.027000000~2019-09-21 07:52:00.123000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 07:52:00.123000000~2019-09-21 08:07:00.178000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 08:07:00.178000000~2019-09-21 08:22:35.961000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 08:22:35.961000000~2019-09-21 08:37:42.647000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 08:37:42.647000000~2019-09-21 08:52:46.586000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 08:52:46.586000000~2019-09-21 09:07:50.385000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 09:07:50.385000000~2019-09-21 09:23:03.374000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 09:23:03.374000000~2019-09-21 09:38:05.293000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 09:38:05.293000000~2019-09-21 09:53:14.184000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 09:53:14.184000000~2019-09-21 10:08:28.295000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 10:08:28.295000000~2019-09-21 10:23:41.831000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 10:23:41.831000000~2019-09-21 10:38:44.737000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 10:38:44.737000000~2019-09-21 10:54:12.488000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 10:54:12.488000000~2019-09-21 11:09:30.134000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 11:09:30.134000000~2019-09-21 11:24:35.675000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 11:24:35.675000000~2019-09-21 11:39:55.588000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 11:39:55.588000000~2019-09-21 11:55:04.396000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 11:55:04.396000000~2019-09-21 12:10:13.066000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 12:10:13.066000000~2019-09-21 12:25:21.746000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 12:25:21.746000000~2019-09-21 12:40:28.017000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 12:40:28.017000000~2019-09-21 12:55:30.478000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 12:55:30.478000000~2019-09-21 13:10:35.299000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 13:10:35.299000000~2019-09-21 13:26:12.663000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 13:26:12.663000000~2019-09-21 13:41:16.694000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 13:41:16.694000000~2019-09-21 13:56:17.255000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 13:56:17.255000000~2019-09-21 14:11:33.853000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 14:11:33.853000000~2019-09-21 14:27:18.073000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 14:27:18.073000000~2019-09-21 14:42:29.684000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 14:42:29.684000000~2019-09-21 14:57:53.213000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 14:57:53.213000000~2019-09-21 15:13:13.732000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 15:13:13.732000000~2019-09-21 15:28:34.567000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 15:28:34.567000000~2019-09-21 15:43:52.101000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 15:43:52.101000000~2019-09-21 15:59:39.926000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 15:59:39.926000000~2019-09-21 16:14:45.532000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 16:14:45.532000000~2019-09-21 16:30:29.007000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 16:30:29.007000000~2019-09-21 16:45:42.724000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 16:45:42.724000000~2019-09-21 17:01:06.974000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 17:01:06.974000000~2019-09-21 17:16:10.067000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 17:16:10.067000000~2019-09-21 17:31:56.624000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 17:31:56.624000000~2019-09-21 17:46:57.527000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 17:46:57.527000000~2019-09-21 18:02:14.019000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 18:02:14.019000000~2019-09-21 18:17:28.716000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 18:17:28.716000000~2019-09-21 18:32:35.821000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 18:32:35.821000000~2019-09-21 18:47:47.081000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 18:47:47.081000000~2019-09-21 19:03:00.702000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 19:03:00.702000000~2019-09-21 19:18:33.009000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 19:18:33.009000000~2019-09-21 19:34:03.191000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 19:34:03.191000000~2019-09-21 19:49:47.336000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 19:49:47.336000000~2019-09-21 20:04:59.354000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 20:04:59.354000000~2019-09-21 20:20:00.578000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 20:20:00.578000000~2019-09-21 20:35:02.436000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 20:35:02.436000000~2019-09-21 20:50:33.648000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 20:50:33.648000000~2019-09-21 21:05:52.052000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 21:05:52.052000000~2019-09-21 21:21:27.074000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 21:21:27.074000000~2019-09-21 21:36:52.616000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 21:36:52.616000000~2019-09-21 21:51:55.667000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 21:51:55.667000000~2019-09-21 22:07:01.883000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 22:07:01.883000000~2019-09-21 22:22:38.346000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 22:22:38.346000000~2019-09-21 22:37:42.997000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 22:37:42.997000000~2019-09-21 22:52:59.692000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 22:52:59.692000000~2019-09-21 23:08:00.047000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 23:08:00.047000000~2019-09-21 23:24:08.361000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 23:24:08.361000000~2019-09-21 23:39:31.426000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 23:39:31.426000000~2019-09-21 23:54:32.933000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-21/2019-09-21 23:54:32.933000000~2019-09-21 23:59:59.936000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 00:00:00.024000000~2019-09-22 00:15:07.059000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 00:15:07.059000000~2019-09-22 00:30:11.476000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 00:30:11.476000000~2019-09-22 00:45:16.644000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 00:45:16.644000000~2019-09-22 01:01:10.016000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 01:01:10.016000000~2019-09-22 01:16:24.725000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 01:16:24.725000000~2019-09-22 01:31:35.239000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 01:31:35.239000000~2019-09-22 01:46:37.561000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 01:46:37.561000000~2019-09-22 02:02:03.032000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 02:02:03.032000000~2019-09-22 02:17:04.975000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 02:17:04.975000000~2019-09-22 02:32:05.832000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 02:32:05.832000000~2019-09-22 02:47:13.056000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 02:47:13.056000000~2019-09-22 03:02:20.604000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 03:02:20.604000000~2019-09-22 03:17:46.247000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 03:17:46.247000000~2019-09-22 03:32:48.638000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 03:32:48.638000000~2019-09-22 03:48:02.066000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 03:48:02.066000000~2019-09-22 04:03:13.956000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 04:03:13.956000000~2019-09-22 04:18:33.043000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 04:18:33.043000000~2019-09-22 04:34:03.805000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 04:34:03.805000000~2019-09-22 04:49:36.334000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 04:49:36.334000000~2019-09-22 05:04:41.052000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 05:04:41.052000000~2019-09-22 05:19:52.563000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 05:19:52.563000000~2019-09-22 05:35:10.082000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 05:35:10.082000000~2019-09-22 05:50:43.482000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 05:50:43.482000000~2019-09-22 06:05:55.982000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 06:05:55.982000000~2019-09-22 06:21:02.572000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 06:21:02.572000000~2019-09-22 06:36:09.049000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 06:36:09.049000000~2019-09-22 06:51:36.012000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 06:51:36.012000000~2019-09-22 07:06:38.705000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 07:06:38.705000000~2019-09-22 07:21:52.291000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 07:21:52.291000000~2019-09-22 07:37:03.171000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 07:37:03.171000000~2019-09-22 07:52:16.066000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 07:52:16.066000000~2019-09-22 08:07:36.501000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 08:07:36.501000000~2019-09-22 08:23:18.889000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 08:23:18.889000000~2019-09-22 08:38:37.331000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 08:38:37.331000000~2019-09-22 08:54:02.554000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 08:54:02.554000000~2019-09-22 09:09:08.425000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 09:09:08.425000000~2019-09-22 09:24:46.732000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 09:24:46.732000000~2019-09-22 09:39:51.621000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 09:39:51.621000000~2019-09-22 09:54:54.472000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 09:54:54.472000000~2019-09-22 10:09:56.805000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 10:09:56.805000000~2019-09-22 10:25:32.182000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 10:25:32.182000000~2019-09-22 10:40:47.555000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 10:40:47.555000000~2019-09-22 10:56:01.508000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 10:56:01.508000000~2019-09-22 11:11:03.114000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 11:11:03.114000000~2019-09-22 11:26:32.655000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 11:26:32.655000000~2019-09-22 11:41:38.703000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 11:41:38.703000000~2019-09-22 11:56:43.407000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 11:56:43.407000000~2019-09-22 12:12:02.045000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 12:12:02.045000000~2019-09-22 12:27:28.481000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 12:27:28.481000000~2019-09-22 12:42:32.391000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 12:42:32.391000000~2019-09-22 12:58:00.919000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 12:58:00.919000000~2019-09-22 13:13:42.588000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 13:13:42.588000000~2019-09-22 13:28:42.659000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 13:28:42.659000000~2019-09-22 13:44:02.492000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 13:44:02.492000000~2019-09-22 13:59:07.368000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 13:59:07.368000000~2019-09-22 14:14:11.324000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 14:14:11.324000000~2019-09-22 14:29:16.876000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 14:29:16.876000000~2019-09-22 14:44:25.227000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 14:44:25.227000000~2019-09-22 14:59:59.101000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 14:59:59.101000000~2019-09-22 15:15:33.052000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 15:15:33.052000000~2019-09-22 15:30:33.596000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 15:30:33.596000000~2019-09-22 15:45:45.851000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 15:45:45.851000000~2019-09-22 16:00:57.563000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 16:00:57.563000000~2019-09-22 16:15:58.336000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 16:15:58.336000000~2019-09-22 16:31:24.256000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 16:31:24.256000000~2019-09-22 16:46:30.798000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 16:46:30.798000000~2019-09-22 17:01:42.647000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 17:01:42.647000000~2019-09-22 17:16:42.653000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 17:16:42.653000000~2019-09-22 17:31:59.765000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 17:31:59.765000000~2019-09-22 17:47:03.401000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 17:47:03.401000000~2019-09-22 18:02:32.415000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 18:02:32.415000000~2019-09-22 18:17:39.635000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 18:17:39.635000000~2019-09-22 18:32:52.963000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 18:32:52.963000000~2019-09-22 18:47:56.011000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 18:47:56.011000000~2019-09-22 19:03:03.069000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 19:03:03.069000000~2019-09-22 19:18:03.416000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 19:18:03.416000000~2019-09-22 19:33:10.629000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 19:33:10.629000000~2019-09-22 19:48:55.179000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 19:48:55.179000000~2019-09-22 20:03:59.427000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 20:03:59.427000000~2019-09-22 20:19:15.001000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 20:19:15.001000000~2019-09-22 20:34:44.086000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 20:34:44.086000000~2019-09-22 20:50:26.786000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 20:50:26.786000000~2019-09-22 21:05:34.155000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 21:05:34.155000000~2019-09-22 21:20:56.931000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 21:20:56.931000000~2019-09-22 21:36:05.737000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 21:36:05.737000000~2019-09-22 21:51:22.842000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 21:51:22.842000000~2019-09-22 22:06:26.689000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 22:06:26.689000000~2019-09-22 22:21:33.315000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 22:21:33.315000000~2019-09-22 22:36:43.565000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 22:36:43.565000000~2019-09-22 22:51:56.542000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 22:51:56.542000000~2019-09-22 23:07:03.376000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 23:07:03.376000000~2019-09-22 23:22:07.083000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 23:22:07.083000000~2019-09-22 23:37:42.649000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 23:37:42.649000000~2019-09-22 23:52:55.284000000
+Not applying perturbation to the following graph: /home/artifacts/construction/optc_h501/construction/3717d9574c7ac1e3c60a68644ec289b1e799154aa12d6967e2e477af29307dc9/nx/graph_2019-09-22/2019-09-22 23:52:55.284000000~2019-09-22 23:59:59.844000000
+2026-11-29 10:30:22 - ==================================================
 
-During handling of the above exception, another exception occurred:
+2026-11-29 10:30:22 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:22 -      perturbing a graph with 9380 nodes
+2026-11-29 10:30:22 -      perturbing a graph with 28436 edges
+2026-11-29 10:30:33 - [mal_pertubation] loaded 749 malicious node IDs for ('optc_h501', 'orthrus')
+2026-11-29 10:30:33 -     remove_edges: 8531 of 28436 candidate edges removed (e.g. [('3004790', '1', 2), ('329348', '50797', 0), ('3006637', '1', 2)])
+2026-11-29 10:30:33 - ==================================================
 
-Traceback (most recent call last):
-  File "/home/pids/pidsmaker/main.py", line 343, in <module>
-    main(cfg, project=args.project, exp=exp_name, sweep_id=args.sweep_id)
-  File "/home/pids/pidsmaker/main.py", line 288, in main
-    run_pipeline_with_experiments(cfg)
-  File "/home/pids/pidsmaker/main.py", line 202, in run_pipeline_with_experiments
-    metrics, times = run_pipeline(cfg)
-  File "/home/pids/pidsmaker/main.py", line 175, in run_pipeline
-    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
-  File "/home/pids/pidsmaker/main.py", line 175, in <dictcomp>
-    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
-  File "/home/pids/pidsmaker/main.py", line 158, in run_task
-    return_value = module.main(cfg)
-  File "/home/pids/pidsmaker/tasks/transformation.py", line 139, in main
-    main_from_config(cfg)
-  File "/home/pids/pidsmaker/tasks/transformation.py", line 130, in main_from_config
-    add_graph_transformation(base_dir, dst_dir, cfg, methods)
-  File "/home/pids/pidsmaker/tasks/transformation.py", line 93, in add_graph_transformation
-    torch.save(graph, os.path.join(dst_path, file_name))
-  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/serialization.py", line 620, in save
-    return
-  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/serialization.py", line 466, in __exit__
-    self.file_like.write_end_of_file()
-RuntimeError: [enforce fail at inline_container.cc:424] . unexpected pos 128 vs 0
+2026-11-29 10:30:33 - ==================================================
+
+2026-11-29 10:30:33 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:33 -      perturbing a graph with 7398 nodes
+2026-11-29 10:30:33 -      perturbing a graph with 17262 edges
+2026-11-29 10:30:33 -     remove_edges: 5179 of 17262 candidate edges removed (e.g. [('329750', '51083', 0), ('3012266', '1', 1), ('418039', '3', 1)])
+2026-11-29 10:30:33 - ==================================================
+
+2026-11-29 10:30:34 - ==================================================
+
+2026-11-29 10:30:34 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:34 -      perturbing a graph with 9015 nodes
+2026-11-29 10:30:34 -      perturbing a graph with 20347 edges
+2026-11-29 10:30:34 -     remove_edges: 6104 of 20347 candidate edges removed (e.g. [('50047', '3015476', 1), ('3016247', '1', 0), ('418069', '3', 0)])
+2026-11-29 10:30:34 - ==================================================
+
+2026-11-29 10:30:35 - ==================================================
+
+2026-11-29 10:30:35 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:35 -      perturbing a graph with 7893 nodes
+2026-11-29 10:30:35 -      perturbing a graph with 27297 edges
+2026-11-29 10:30:35 -     remove_edges: 8189 of 27297 candidate edges removed (e.g. [('3019638', '1', 1), ('51', '51184', 0), ('3021472', '1', 0)])
+2026-11-29 10:30:35 - ==================================================
+
+2026-11-29 10:30:35 - ==================================================
+
+2026-11-29 10:30:35 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:35 -      perturbing a graph with 12755 nodes
+2026-11-29 10:30:35 -      perturbing a graph with 40737 edges
+2026-11-29 10:30:35 -     remove_edges: 12221 of 40737 candidate edges removed (e.g. [('14', '303962', 0), ('3024968', '1', 0), ('51684', '51684', 2)])
+2026-11-29 10:30:35 - ==================================================
+
+2026-11-29 10:30:36 - ==================================================
+
+2026-11-29 10:30:36 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:36 -      perturbing a graph with 8392 nodes
+2026-11-29 10:30:36 -      perturbing a graph with 21559 edges
+2026-11-29 10:30:36 -     remove_edges: 6468 of 21559 candidate edges removed (e.g. [('12', '331238', 0), ('3030401', '1', 2), ('52419', '52427', 0)])
+2026-11-29 10:30:36 - ==================================================
+
+2026-11-29 10:30:37 - ==================================================
+
+2026-11-29 10:30:37 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:37 -      perturbing a graph with 12251 nodes
+2026-11-29 10:30:37 -      perturbing a graph with 26909 edges
+2026-11-29 10:30:37 -     remove_edges: 8073 of 26909 candidate edges removed (e.g. [('3035854', '1', 0), ('7', '3035115', 0), ('3037719', '1', 0)])
+2026-11-29 10:30:37 - ==================================================
+
+2026-11-29 10:30:38 - ==================================================
+
+2026-11-29 10:30:38 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:38 -      perturbing a graph with 8573 nodes
+2026-11-29 10:30:38 -      perturbing a graph with 30401 edges
+2026-11-29 10:30:38 -     remove_edges: 9120 of 30401 candidate edges removed (e.g. [('3011463', '3', 3), ('12', '70914', 48), ('3040186', '1', 0)])
+2026-11-29 10:30:38 - ==================================================
+
+2026-11-29 10:30:39 - ==================================================
+
+2026-11-29 10:30:39 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:39 -      perturbing a graph with 10419 nodes
+2026-11-29 10:30:39 -      perturbing a graph with 32276 edges
+2026-11-29 10:30:39 -     remove_edges: 9683 of 32276 candidate edges removed (e.g. [('3044035', '1', 0), ('14', '337580', 0), ('3045875', '1', 0)])
+2026-11-29 10:30:39 - ==================================================
+
+2026-11-29 10:30:39 - ==================================================
+
+2026-11-29 10:30:39 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:39 -      perturbing a graph with 10170 nodes
+2026-11-29 10:30:39 -      perturbing a graph with 20774 edges
+2026-11-29 10:30:39 -     remove_edges: 6232 of 20774 candidate edges removed (e.g. [('51', '53056', 0), ('3052943', '1', 0), ('337958', '12468', 0)])
+2026-11-29 10:30:39 - ==================================================
+
+2026-11-29 10:30:40 - ==================================================
+
+2026-11-29 10:30:40 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:40 -      perturbing a graph with 9451 nodes
+2026-11-29 10:30:40 -      perturbing a graph with 23967 edges
+2026-11-29 10:30:40 -     remove_edges: 7190 of 23967 candidate edges removed (e.g. [('3060175', '1', 2), ('53110', '53153', 0), ('3057389', '1', 2)])
+2026-11-29 10:30:40 - ==================================================
+
+2026-11-29 10:30:40 - ==================================================
+
+2026-11-29 10:30:40 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:40 -      perturbing a graph with 10125 nodes
+2026-11-29 10:30:40 -      perturbing a graph with 26891 edges
+2026-11-29 10:30:40 -     remove_edges: 8067 of 26891 candidate edges removed (e.g. [('3063767', '12468', 0), ('12468', '3063254', 0), ('3065975', '1', 1)])
+2026-11-29 10:30:40 - ==================================================
+
+2026-11-29 10:30:41 - ==================================================
+
+2026-11-29 10:30:41 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:41 -      perturbing a graph with 10921 nodes
+2026-11-29 10:30:41 -      perturbing a graph with 36373 edges
+2026-11-29 10:30:41 -     remove_edges: 10912 of 36373 candidate edges removed (e.g. [('51240', '53547', 0), ('3071791', '1', 1), ('417268', '3', 3)])
+2026-11-29 10:30:41 - ==================================================
+
+2026-11-29 10:30:42 - ==================================================
+
+2026-11-29 10:30:42 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:42 -      perturbing a graph with 10302 nodes
+2026-11-29 10:30:42 -      perturbing a graph with 20378 edges
+2026-11-29 10:30:42 -     remove_edges: 6113 of 20378 candidate edges removed (e.g. [('26', '51229', 0), ('3075708', '1', 0), ('340972', '53235', 0)])
+2026-11-29 10:30:42 - ==================================================
+
+2026-11-29 10:30:42 - ==================================================
+
+2026-11-29 10:30:42 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:42 -      perturbing a graph with 9297 nodes
+2026-11-29 10:30:42 -      perturbing a graph with 23742 edges
+2026-11-29 10:30:42 -     remove_edges: 7123 of 23742 candidate edges removed (e.g. [('3083261', '1', 0), ('53770', '343307', 3), ('3080120', '1', 1)])
+2026-11-29 10:30:42 - ==================================================
+
+2026-11-29 10:30:43 - ==================================================
+
+2026-11-29 10:30:43 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:43 -      perturbing a graph with 10751 nodes
+2026-11-29 10:30:43 -      perturbing a graph with 24828 edges
+2026-11-29 10:30:43 -     remove_edges: 7448 of 24828 candidate edges removed (e.g. [('3087901', '53742', 0), ('51', '53815', 0), ('3084584', '1', 0)])
+2026-11-29 10:30:43 - ==================================================
+
+2026-11-29 10:30:43 - ==================================================
+
+2026-11-29 10:30:43 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:43 -      perturbing a graph with 16629 nodes
+2026-11-29 10:30:43 -      perturbing a graph with 43178 edges
+2026-11-29 10:30:44 -     remove_edges: 12953 of 43178 candidate edges removed (e.g. [('7', '54033', 0), ('3093076', '1', 0), ('54065', '3097728', 0)])
+2026-11-29 10:30:44 - ==================================================
+
+2026-11-29 10:30:45 - ==================================================
+
+2026-11-29 10:30:45 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:45 -      perturbing a graph with 10000 nodes
+2026-11-29 10:30:45 -      perturbing a graph with 21243 edges
+2026-11-29 10:30:45 -     remove_edges: 6373 of 21243 candidate edges removed (e.g. [('14', '345791', 0), ('3103482', '1', 0), ('337742', '54188', 0)])
+2026-11-29 10:30:45 - ==================================================
+
+2026-11-29 10:30:45 - ==================================================
+
+2026-11-29 10:30:45 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:45 -      perturbing a graph with 12664 nodes
+2026-11-29 10:30:45 -      perturbing a graph with 31873 edges
+2026-11-29 10:30:46 -     remove_edges: 9562 of 31873 candidate edges removed (e.g. [('3109601', '1', 1), ('51229', '12961', 0), ('3111331', '1', 0)])
+2026-11-29 10:30:46 - ==================================================
+
+2026-11-29 10:30:46 - ==================================================
+
+2026-11-29 10:30:46 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:46 -      perturbing a graph with 11109 nodes
+2026-11-29 10:30:46 -      perturbing a graph with 29830 edges
+2026-11-29 10:30:47 -     remove_edges: 8949 of 29830 candidate edges removed (e.g. [('3203719', '1', 0), ('12', '70914', 37), ('3206120', '1', 1)])
+2026-11-29 10:30:47 - ==================================================
+
+2026-11-29 10:30:47 - ==================================================
+
+2026-11-29 10:30:47 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:47 -      perturbing a graph with 10773 nodes
+2026-11-29 10:30:47 -      perturbing a graph with 29940 edges
+2026-11-29 10:30:47 -     remove_edges: 8982 of 29940 candidate edges removed (e.g. [('3210325', '1', 1), ('14', '348825', 0), ('3212850', '54145', 0)])
+2026-11-29 10:30:47 - ==================================================
+
+2026-11-29 10:30:48 - ==================================================
+
+2026-11-29 10:30:48 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:48 -      perturbing a graph with 14830 nodes
+2026-11-29 10:30:48 -      perturbing a graph with 30384 edges
+2026-11-29 10:30:48 -     remove_edges: 9115 of 30384 candidate edges removed (e.g. [('3219413', '56157', 0), ('12', '70914', 14), ('3221815', '1', 1)])
+2026-11-29 10:30:48 - ==================================================
+
+2026-11-29 10:30:49 - ==================================================
+
+2026-11-29 10:30:49 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:49 -      perturbing a graph with 12001 nodes
+2026-11-29 10:30:49 -      perturbing a graph with 28332 edges
+2026-11-29 10:30:49 -     remove_edges: 8500 of 28332 candidate edges removed (e.g. [('3227900', '1', 0), ('14', '71227', 0), ('3230534', '1', 0)])
+2026-11-29 10:30:49 - ==================================================
+
+2026-11-29 10:30:50 - ==================================================
+
+2026-11-29 10:30:50 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:50 -      perturbing a graph with 9487 nodes
+2026-11-29 10:30:50 -      perturbing a graph with 27644 edges
+2026-11-29 10:30:50 -     remove_edges: 8293 of 27644 candidate edges removed (e.g. [('3234729', '1', 1), ('51', '56458', 0), ('3236946', '1', 1)])
+2026-11-29 10:30:50 - ==================================================
+
+2026-11-29 10:30:50 - ==================================================
+
+2026-11-29 10:30:50 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:50 -      perturbing a graph with 8356 nodes
+2026-11-29 10:30:50 -      perturbing a graph with 23944 edges
+2026-11-29 10:30:50 -     remove_edges: 7183 of 23944 candidate edges removed (e.g. [('3242358', '1', 0), ('353469', '55807', 0), ('3239009', '1', 1)])
+2026-11-29 10:30:50 - ==================================================
+
+2026-11-29 10:30:51 - ==================================================
+
+2026-11-29 10:30:51 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:51 -      perturbing a graph with 9830 nodes
+2026-11-29 10:30:51 -      perturbing a graph with 20690 edges
+2026-11-29 10:30:51 -     remove_edges: 6207 of 20690 candidate edges removed (e.g. [('26', '56840', 0), ('3246864', '1', 1), ('118655', '56737', 0)])
+2026-11-29 10:30:51 - ==================================================
+
+2026-11-29 10:30:51 - ==================================================
+
+2026-11-29 10:30:51 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:51 -      perturbing a graph with 12472 nodes
+2026-11-29 10:30:51 -      perturbing a graph with 27491 edges
+2026-11-29 10:30:51 -     remove_edges: 8247 of 27491 candidate edges removed (e.g. [('3253217', '1', 0), ('50', '13866', 0), ('3256244', '1', 0)])
+2026-11-29 10:30:51 - ==================================================
+
+2026-11-29 10:30:53 - ==================================================
+
+2026-11-29 10:30:53 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:53 -      perturbing a graph with 12587 nodes
+2026-11-29 10:30:53 -      perturbing a graph with 32429 edges
+2026-11-29 10:30:53 -     remove_edges: 9729 of 32429 candidate edges removed (e.g. [('3258381', '1', 1), ('57161', '3258187', 1), ('3261466', '1', 1)])
+2026-11-29 10:30:53 - ==================================================
+
+2026-11-29 10:30:54 - ==================================================
+
+2026-11-29 10:30:54 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:54 -      perturbing a graph with 10750 nodes
+2026-11-29 10:30:54 -      perturbing a graph with 29579 edges
+2026-11-29 10:30:54 -     remove_edges: 8874 of 29579 candidate edges removed (e.g. [('421232', '3', 3), ('3', '355761', 0), ('3269519', '1', 0)])
+2026-11-29 10:30:54 - ==================================================
+
+2026-11-29 10:30:54 - ==================================================
+
+2026-11-29 10:30:54 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:54 -      perturbing a graph with 8693 nodes
+2026-11-29 10:30:54 -      perturbing a graph with 16192 edges
+2026-11-29 10:30:54 -     remove_edges: 4858 of 16192 candidate edges removed (e.g. [('3274058', '1', 1), ('3', '357933', 0), ('3275169', '1', 0)])
+2026-11-29 10:30:54 - ==================================================
+
+2026-11-29 10:30:55 - ==================================================
+
+2026-11-29 10:30:55 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:55 -      perturbing a graph with 8107 nodes
+2026-11-29 10:30:55 -      perturbing a graph with 21546 edges
+2026-11-29 10:30:55 -     remove_edges: 6464 of 21546 candidate edges removed (e.g. [('57414', '57414', 0), ('3279118', '1', 0), ('418080', '3', 0)])
+2026-11-29 10:30:55 - ==================================================
+
+2026-11-29 10:30:55 - ==================================================
+
+2026-11-29 10:30:55 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:55 -      perturbing a graph with 8854 nodes
+2026-11-29 10:30:55 -      perturbing a graph with 28713 edges
+2026-11-29 10:30:55 -     remove_edges: 8614 of 28713 candidate edges removed (e.g. [('3283454', '1', 0), ('354983', '53963', 0), ('3285721', '1', 1)])
+2026-11-29 10:30:55 - ==================================================
+
+2026-11-29 10:30:56 - ==================================================
+
+2026-11-29 10:30:56 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:56 -      perturbing a graph with 7858 nodes
+2026-11-29 10:30:56 -      perturbing a graph with 20837 edges
+2026-11-29 10:30:56 -     remove_edges: 6251 of 20837 candidate edges removed (e.g. [('70937', '13723', 0), ('3289871', '1', 1), ('418431', '3', 0)])
+2026-11-29 10:30:56 - ==================================================
+
+2026-11-29 10:30:56 - ==================================================
+
+2026-11-29 10:30:56 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:56 -      perturbing a graph with 9135 nodes
+2026-11-29 10:30:56 -      perturbing a graph with 19443 edges
+2026-11-29 10:30:57 -     remove_edges: 5833 of 19443 candidate edges removed (e.g. [('552', '14436', 0), ('3296536', '1', 1), ('355119', '57688', 0)])
+2026-11-29 10:30:57 - ==================================================
+
+2026-11-29 10:30:57 - ==================================================
+
+2026-11-29 10:30:57 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:57 -      perturbing a graph with 8367 nodes
+2026-11-29 10:30:57 -      perturbing a graph with 22836 edges
+2026-11-29 10:30:57 -     remove_edges: 6851 of 22836 candidate edges removed (e.g. [('3302678', '1', 1), ('57858', '12445', 0), ('3299326', '1', 0)])
+2026-11-29 10:30:57 - ==================================================
+
+2026-11-29 10:30:57 - ==================================================
+
+2026-11-29 10:30:57 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:57 -      perturbing a graph with 9251 nodes
+2026-11-29 10:30:57 -      perturbing a graph with 25914 edges
+2026-11-29 10:30:57 -     remove_edges: 7774 of 25914 candidate edges removed (e.g. [('3305850', '1', 0), ('14', '359593', 0), ('3308164', '1', 1)])
+2026-11-29 10:30:57 - ==================================================
+
+2026-11-29 10:30:58 - ==================================================
+
+2026-11-29 10:30:58 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:58 -      perturbing a graph with 8132 nodes
+2026-11-29 10:30:58 -      perturbing a graph with 20715 edges
+2026-11-29 10:30:58 -     remove_edges: 6214 of 20715 candidate edges removed (e.g. [('118756', '12423', 0), ('1413930', '1', 1), ('418875', '1', 0)])
+2026-11-29 10:30:58 - ==================================================
+
+2026-11-29 10:30:58 - ==================================================
+
+2026-11-29 10:30:58 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:58 -      perturbing a graph with 10732 nodes
+2026-11-29 10:30:58 -      perturbing a graph with 20828 edges
+2026-11-29 10:30:58 -     remove_edges: 6248 of 20828 candidate edges removed (e.g. [('12546', '119069', 3), ('1421749', '1', 0), ('418267', '3', 0)])
+2026-11-29 10:30:58 - ==================================================
+
+2026-11-29 10:30:59 - ==================================================
+
+2026-11-29 10:30:59 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:30:59 -      perturbing a graph with 14443 nodes
+2026-11-29 10:30:59 -      perturbing a graph with 32802 edges
+2026-11-29 10:30:59 -     remove_edges: 9841 of 32802 candidate edges removed (e.g. [('12573', '12573', 0), ('120816', '12634', 0), ('418908', '1', 0)])
+2026-11-29 10:30:59 - ==================================================
+
+2026-11-29 10:31:00 - ==================================================
+
+2026-11-29 10:31:00 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:00 -      perturbing a graph with 12959 nodes
+2026-11-29 10:31:00 -      perturbing a graph with 46985 edges
+2026-11-29 10:31:00 -     remove_edges: 14096 of 46985 candidate edges removed (e.g. [('1438795', '1', 0), ('12724', '121754', 0), ('420448', '3', 1)])
+2026-11-29 10:31:00 - ==================================================
+
+2026-11-29 10:31:01 - ==================================================
+
+2026-11-29 10:31:01 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:01 -      perturbing a graph with 11771 nodes
+2026-11-29 10:31:01 -      perturbing a graph with 28645 edges
+2026-11-29 10:31:01 -     remove_edges: 8594 of 28645 candidate edges removed (e.g. [('1445185', '1', 0), ('121657', '14', 0), ('1447083', '1', 0)])
+2026-11-29 10:31:01 - ==================================================
+
+2026-11-29 10:31:02 - ==================================================
+
+2026-11-29 10:31:02 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:02 -      perturbing a graph with 11063 nodes
+2026-11-29 10:31:02 -      perturbing a graph with 21628 edges
+2026-11-29 10:31:02 -     remove_edges: 6488 of 21628 candidate edges removed (e.g. [('3', '124825', 0), ('1452324', '1', 0), ('13072', '13072', 2)])
+2026-11-29 10:31:02 - ==================================================
+
+2026-11-29 10:31:03 - ==================================================
+
+2026-11-29 10:31:03 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:03 -      perturbing a graph with 11216 nodes
+2026-11-29 10:31:03 -      perturbing a graph with 32369 edges
+2026-11-29 10:31:03 -     remove_edges: 9711 of 32369 candidate edges removed (e.g. [('419605', '3', 1), ('3', '126532', 1), ('1455847', '1', 1)])
+2026-11-29 10:31:03 - ==================================================
+
+2026-11-29 10:31:04 - ==================================================
+
+2026-11-29 10:31:04 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:04 -      perturbing a graph with 10746 nodes
+2026-11-29 10:31:04 -      perturbing a graph with 30084 edges
+2026-11-29 10:31:04 -     remove_edges: 9025 of 30084 candidate edges removed (e.g. [('1461816', '1', 0), ('50', '126745', 2), ('1464726', '1', 0)])
+2026-11-29 10:31:04 - ==================================================
+
+2026-11-29 10:31:04 - ==================================================
+
+2026-11-29 10:31:04 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:04 -      perturbing a graph with 7970 nodes
+2026-11-29 10:31:04 -      perturbing a graph with 19281 edges
+2026-11-29 10:31:04 -     remove_edges: 5784 of 19281 candidate edges removed (e.g. [('70926', '13014', 0), ('1470774', '1', 0), ('418412', '3', 1)])
+2026-11-29 10:31:04 - ==================================================
+
+2026-11-29 10:31:05 - ==================================================
+
+2026-11-29 10:31:05 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:05 -      perturbing a graph with 8658 nodes
+2026-11-29 10:31:05 -      perturbing a graph with 17347 edges
+2026-11-29 10:31:05 -     remove_edges: 5204 of 17347 candidate edges removed (e.g. [('51', '13425', 0), ('1477557', '1', 1), ('417475', '3', 1)])
+2026-11-29 10:31:05 - ==================================================
+
+2026-11-29 10:31:05 - ==================================================
+
+2026-11-29 10:31:05 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:05 -      perturbing a graph with 8264 nodes
+2026-11-29 10:31:05 -      perturbing a graph with 26261 edges
+2026-11-29 10:31:05 -     remove_edges: 7878 of 26261 candidate edges removed (e.g. [('1479902', '1', 1), ('56', '127381', 1), ('1482204', '1', 0)])
+2026-11-29 10:31:06 - ==================================================
+
+2026-11-29 10:31:06 - ==================================================
+
+2026-11-29 10:31:06 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:06 -      perturbing a graph with 10883 nodes
+2026-11-29 10:31:06 -      perturbing a graph with 27811 edges
+2026-11-29 10:31:06 -     remove_edges: 8343 of 27811 candidate edges removed (e.g. [('1484406', '1', 0), ('26', '12985', 0), ('1487143', '1', 0)])
+2026-11-29 10:31:06 - ==================================================
+
+2026-11-29 10:31:07 - ==================================================
+
+2026-11-29 10:31:07 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:07 -      perturbing a graph with 9279 nodes
+2026-11-29 10:31:07 -      perturbing a graph with 20943 edges
+2026-11-29 10:31:07 -     remove_edges: 6283 of 20943 candidate edges removed (e.g. [('12980', '129559', 2), ('1491773', '1', 0), ('418064', '3', 1)])
+2026-11-29 10:31:07 - ==================================================
+
+2026-11-29 10:31:07 - ==================================================
+
+2026-11-29 10:31:07 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:07 -      perturbing a graph with 7687 nodes
+2026-11-29 10:31:07 -      perturbing a graph with 15852 edges
+2026-11-29 10:31:07 -     remove_edges: 4756 of 15852 candidate edges removed (e.g. [('1495980', '1', 0), ('3', '129666', 0), ('1497139', '1', 0)])
+2026-11-29 10:31:07 - ==================================================
+
+2026-11-29 10:31:08 - ==================================================
+
+2026-11-29 10:31:08 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:08 -      perturbing a graph with 9835 nodes
+2026-11-29 10:31:08 -      perturbing a graph with 29486 edges
+2026-11-29 10:31:09 -     remove_edges: 8846 of 29486 candidate edges removed (e.g. [('1499840', '1', 0), ('3138', '3138', 0), ('1502146', '1', 1)])
+2026-11-29 10:31:09 - ==================================================
+
+2026-11-29 10:31:09 - ==================================================
+
+2026-11-29 10:31:09 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:09 -      perturbing a graph with 10298 nodes
+2026-11-29 10:31:09 -      perturbing a graph with 26932 edges
+2026-11-29 10:31:09 -     remove_edges: 8080 of 26932 candidate edges removed (e.g. [('1508374', '1', 3), ('14', '130827', 0), ('1510676', '1', 1)])
+2026-11-29 10:31:09 - ==================================================
+
+2026-11-29 10:31:09 - ==================================================
+
+2026-11-29 10:31:09 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:09 -      perturbing a graph with 8214 nodes
+2026-11-29 10:31:09 -      perturbing a graph with 18863 edges
+2026-11-29 10:31:10 -     remove_edges: 5659 of 18863 candidate edges removed (e.g. [('417104', '3', 0), ('1515655', '1', 0), ('418957', '1', 15)])
+2026-11-29 10:31:10 - ==================================================
+
+2026-11-29 10:31:10 - ==================================================
+
+2026-11-29 10:31:10 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:10 -      perturbing a graph with 12864 nodes
+2026-11-29 10:31:10 -      perturbing a graph with 26733 edges
+2026-11-29 10:31:10 -     remove_edges: 8020 of 26733 candidate edges removed (e.g. [('1519909', '1', 1), ('3', '131679', 2), ('1522759', '1', 0)])
+2026-11-29 10:31:10 - ==================================================
+
+2026-11-29 10:31:11 - ==================================================
+
+2026-11-29 10:31:11 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:11 -      perturbing a graph with 9208 nodes
+2026-11-29 10:31:11 -      perturbing a graph with 29444 edges
+2026-11-29 10:31:11 -     remove_edges: 8833 of 29444 candidate edges removed (e.g. [('1523783', '1', 0), ('14', '134774', 0), ('1526143', '1', 1)])
+2026-11-29 10:31:11 - ==================================================
+
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:12 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:12 -      perturbing a graph with 8604 nodes
+2026-11-29 10:31:12 -      perturbing a graph with 24269 edges
+2026-11-29 10:31:12 -     remove_edges: 7281 of 24269 candidate edges removed (e.g. [('1531740', '1', 0), ('14', '135028', 0), ('434759', '4', 4)])
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:12 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:12 -      perturbing a graph with 8115 nodes
+2026-11-29 10:31:12 -      perturbing a graph with 17288 edges
+2026-11-29 10:31:12 -     remove_edges: 5186 of 17288 candidate edges removed (e.g. [('14244', '14244', 0), ('1537663', '1', 0), ('418351', '3', 1)])
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:12 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:12 -      perturbing a graph with 8414 nodes
+2026-11-29 10:31:12 -      perturbing a graph with 17174 edges
+2026-11-29 10:31:12 -     remove_edges: 5152 of 17174 candidate edges removed (e.g. [('14262', '14260', 0), ('1543209', '1', 1), ('417862', '3', 3)])
+2026-11-29 10:31:12 - ==================================================
+
+2026-11-29 10:31:13 - ==================================================
+
+2026-11-29 10:31:13 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:13 -      perturbing a graph with 8761 nodes
+2026-11-29 10:31:13 -      perturbing a graph with 30030 edges
+2026-11-29 10:31:13 -     remove_edges: 9009 of 30030 candidate edges removed (e.g. [('1543331', '1', 0), ('50', '14297', 0), ('1545678', '1', 1)])
+2026-11-29 10:31:13 - ==================================================
+
+2026-11-29 10:31:13 - ==================================================
+
+2026-11-29 10:31:13 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:13 -      perturbing a graph with 9548 nodes
+2026-11-29 10:31:13 -      perturbing a graph with 27594 edges
+2026-11-29 10:31:13 -     remove_edges: 8278 of 27594 candidate edges removed (e.g. [('1550535', '1', 1), ('14', '137178', 0), ('1552853', '1', 0)])
+2026-11-29 10:31:13 - ==================================================
+
+2026-11-29 10:31:14 - ==================================================
+
+2026-11-29 10:31:14 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:14 -      perturbing a graph with 8415 nodes
+2026-11-29 10:31:14 -      perturbing a graph with 16373 edges
+2026-11-29 10:31:14 -     remove_edges: 4912 of 16373 candidate edges removed (e.g. [('1555493', '1', 0), ('3', '74100', 37), ('1556649', '1', 1)])
+2026-11-29 10:31:14 - ==================================================
+
+2026-11-29 10:31:14 - ==================================================
+
+2026-11-29 10:31:14 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:14 -      perturbing a graph with 12186 nodes
+2026-11-29 10:31:14 -      perturbing a graph with 25709 edges
+2026-11-29 10:31:15 -     remove_edges: 7713 of 25709 candidate edges removed (e.g. [('1563936', '1', 0), ('12', '70914', 55), ('1559111', '1', 1)])
+2026-11-29 10:31:15 - ==================================================
+
+2026-11-29 10:31:15 - ==================================================
+
+2026-11-29 10:31:15 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:15 -      perturbing a graph with 7558 nodes
+2026-11-29 10:31:15 -      perturbing a graph with 27237 edges
+2026-11-29 10:31:15 -     remove_edges: 8171 of 27237 candidate edges removed (e.g. [('420901', '3', 1), ('416278', '0', 268), ('1566799', '1', 0)])
+2026-11-29 10:31:15 - ==================================================
+
+2026-11-29 10:31:15 - ==================================================
+
+2026-11-29 10:31:15 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:15 -      perturbing a graph with 8004 nodes
+2026-11-29 10:31:15 -      perturbing a graph with 24790 edges
+2026-11-29 10:31:16 -     remove_edges: 7437 of 24790 candidate edges removed (e.g. [('424844', '1', 0), ('103', '9', 0), ('420975', '3', 1)])
+2026-11-29 10:31:16 - ==================================================
+
+2026-11-29 10:31:16 - ==================================================
+
+2026-11-29 10:31:16 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:16 -      perturbing a graph with 7384 nodes
+2026-11-29 10:31:16 -      perturbing a graph with 15308 edges
+2026-11-29 10:31:16 -     remove_edges: 4592 of 15308 candidate edges removed (e.g. [('428369', '1', 0), ('14', '71308', 0), ('429464', '1', 1)])
+2026-11-29 10:31:16 - ==================================================
+
+2026-11-29 10:31:17 - ==================================================
+
+2026-11-29 10:31:17 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:17 -      perturbing a graph with 11619 nodes
+2026-11-29 10:31:17 -      perturbing a graph with 26808 edges
+2026-11-29 10:31:17 -     remove_edges: 8042 of 26808 candidate edges removed (e.g. [('436528', '1', 0), ('51', '220', 0), ('438375', '1', 0)])
+2026-11-29 10:31:17 - ==================================================
+
+2026-11-29 10:31:17 - ==================================================
+
+2026-11-29 10:31:17 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:17 -      perturbing a graph with 8407 nodes
+2026-11-29 10:31:17 -      perturbing a graph with 25004 edges
+2026-11-29 10:31:17 -     remove_edges: 7501 of 25004 candidate edges removed (e.g. [('442412', '1', 0), ('306', '305', 0), ('439121', '1', 0)])
+2026-11-29 10:31:17 - ==================================================
+
+2026-11-29 10:31:18 - ==================================================
+
+2026-11-29 10:31:18 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:18 -      perturbing a graph with 8617 nodes
+2026-11-29 10:31:18 -      perturbing a graph with 25937 edges
+2026-11-29 10:31:18 -     remove_edges: 7781 of 25937 candidate edges removed (e.g. [('446871', '1', 0), ('339', '28', 0), ('449142', '1', 0)])
+2026-11-29 10:31:18 - ==================================================
+
+2026-11-29 10:31:19 - ==================================================
+
+2026-11-29 10:31:19 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:19 -      perturbing a graph with 7797 nodes
+2026-11-29 10:31:19 -      perturbing a graph with 15592 edges
+2026-11-29 10:31:19 -     remove_edges: 4678 of 15592 candidate edges removed (e.g. [('451246', '1', 0), ('7', '451030', 1), ('452378', '1', 2)])
+2026-11-29 10:31:19 - ==================================================
+
+2026-11-29 10:31:19 - ==================================================
+
+2026-11-29 10:31:19 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:19 -      perturbing a graph with 8109 nodes
+2026-11-29 10:31:19 -      perturbing a graph with 19893 edges
+2026-11-29 10:31:19 -     remove_edges: 5968 of 19893 candidate edges removed (e.g. [('71750', '474', 0), ('457303', '1', 1), ('418888', '1', 7)])
+2026-11-29 10:31:19 - ==================================================
+
+2026-11-29 10:31:20 - ==================================================
+
+2026-11-29 10:31:20 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:20 -      perturbing a graph with 7515 nodes
+2026-11-29 10:31:20 -      perturbing a graph with 21678 edges
+2026-11-29 10:31:20 -     remove_edges: 6503 of 21678 candidate edges removed (e.g. [('533', '72801', 0), ('460287', '1', 0), ('418455', '3', 1)])
+2026-11-29 10:31:20 - ==================================================
+
+2026-11-29 10:31:20 - ==================================================
+
+2026-11-29 10:31:20 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:20 -      perturbing a graph with 8958 nodes
+2026-11-29 10:31:20 -      perturbing a graph with 27606 edges
+2026-11-29 10:31:20 -     remove_edges: 8282 of 27606 candidate edges removed (e.g. [('465088', '1', 0), ('553', '22', 0), ('467411', '1', 0)])
+2026-11-29 10:31:20 - ==================================================
+
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:21 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:21 -      perturbing a graph with 6957 nodes
+2026-11-29 10:31:21 -      perturbing a graph with 13884 edges
+2026-11-29 10:31:21 -     remove_edges: 4165 of 13884 candidate edges removed (e.g. [('470757', '1', 0), ('50', '617', 0), ('471905', '1', 0)])
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:21 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:21 -      perturbing a graph with 8597 nodes
+2026-11-29 10:31:21 -      perturbing a graph with 22199 edges
+2026-11-29 10:31:21 -     remove_edges: 6660 of 22199 candidate edges removed (e.g. [('477940', '1', 0), ('70933', '12', 0), ('474591', '1', 1)])
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:21 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:21 -      perturbing a graph with 7176 nodes
+2026-11-29 10:31:21 -      perturbing a graph with 18448 edges
+2026-11-29 10:31:21 -     remove_edges: 5534 of 18448 candidate edges removed (e.g. [('416278', '0', 130), ('481179', '1', 0), ('418890', '1', 25)])
+2026-11-29 10:31:21 - ==================================================
+
+2026-11-29 10:31:23 - ==================================================
+
+2026-11-29 10:31:23 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:23 -      perturbing a graph with 9255 nodes
+2026-11-29 10:31:23 -      perturbing a graph with 28448 edges
+2026-11-29 10:31:23 -     remove_edges: 8534 of 28448 candidate edges removed (e.g. [('483869', '1', 0), ('812', '806', 0), ('486214', '1', 0)])
+2026-11-29 10:31:23 - ==================================================
+
+2026-11-29 10:31:23 - ==================================================
+
+2026-11-29 10:31:23 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:23 -      perturbing a graph with 7792 nodes
+2026-11-29 10:31:23 -      perturbing a graph with 15886 edges
+2026-11-29 10:31:23 -     remove_edges: 4766 of 15886 candidate edges removed (e.g. [('489649', '1', 0), ('14', '71370', 0), ('490793', '1', 0)])
+2026-11-29 10:31:23 - ==================================================
+
+2026-11-29 10:31:23 - ==================================================
+
+2026-11-29 10:31:23 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:23 -      perturbing a graph with 8758 nodes
+2026-11-29 10:31:23 -      perturbing a graph with 22121 edges
+2026-11-29 10:31:24 -     remove_edges: 6636 of 22121 candidate edges removed (e.g. [('416278', '0', 46), ('495023', '1', 1), ('418887', '1', 25)])
+2026-11-29 10:31:24 - ==================================================
+
+2026-11-29 10:31:24 - ==================================================
+
+2026-11-29 10:31:24 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:24 -      perturbing a graph with 8455 nodes
+2026-11-29 10:31:24 -      perturbing a graph with 20674 edges
+2026-11-29 10:31:24 -     remove_edges: 6202 of 20674 candidate edges removed (e.g. [('50', '72062', 3), ('500852', '1', 0), ('417627', '3', 3)])
+2026-11-29 10:31:24 - ==================================================
+
+2026-11-29 10:31:24 - ==================================================
+
+2026-11-29 10:31:24 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:24 -      perturbing a graph with 9025 nodes
+2026-11-29 10:31:24 -      perturbing a graph with 27562 edges
+2026-11-29 10:31:24 -     remove_edges: 8269 of 27562 candidate edges removed (e.g. [('505496', '1', 0), ('416278', '0', 61), ('507826', '1', 1)])
+2026-11-29 10:31:24 - ==================================================
+
+2026-11-29 10:31:25 - ==================================================
+
+2026-11-29 10:31:25 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:25 -      perturbing a graph with 6940 nodes
+2026-11-29 10:31:25 -      perturbing a graph with 14760 edges
+2026-11-29 10:31:25 -     remove_edges: 4428 of 14760 candidate edges removed (e.g. [('510592', '1', 0), ('14', '71478', 0), ('511748', '1', 0)])
+2026-11-29 10:31:25 - ==================================================
+
+2026-11-29 10:31:25 - ==================================================
+
+2026-11-29 10:31:25 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:25 -      perturbing a graph with 8627 nodes
+2026-11-29 10:31:25 -      perturbing a graph with 20960 edges
+2026-11-29 10:31:25 -     remove_edges: 6288 of 20960 candidate edges removed (e.g. [('416278', '0', 11), ('515908', '1', 1), ('418845', '1', 0)])
+2026-11-29 10:31:25 - ==================================================
+
+2026-11-29 10:31:26 - ==================================================
+
+2026-11-29 10:31:26 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:26 -      perturbing a graph with 7844 nodes
+2026-11-29 10:31:26 -      perturbing a graph with 24200 edges
+2026-11-29 10:31:26 -     remove_edges: 7260 of 24200 candidate edges removed (e.g. [('521835', '1', 0), ('416278', '0', 141), ('498468', '3', 1)])
+2026-11-29 10:31:26 - ==================================================
+
+2026-11-29 10:31:27 - ==================================================
+
+2026-11-29 10:31:27 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:27 -      perturbing a graph with 8865 nodes
+2026-11-29 10:31:27 -      perturbing a graph with 24317 edges
+2026-11-29 10:31:27 -     remove_edges: 7295 of 24317 candidate edges removed (e.g. [('526979', '1', 0), ('50', '72579', 0), ('523629', '1', 1)])
+2026-11-29 10:31:27 - ==================================================
+
+2026-11-29 10:31:27 - ==================================================
+
+2026-11-29 10:31:27 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:27 -      perturbing a graph with 8469 nodes
+2026-11-29 10:31:27 -      perturbing a graph with 16076 edges
+2026-11-29 10:31:27 -     remove_edges: 4823 of 16076 candidate edges removed (e.g. [('530662', '1', 0), ('12', '70914', 36), ('531671', '1', 1)])
+2026-11-29 10:31:27 - ==================================================
+
+2026-11-29 10:31:27 - ==================================================
+
+2026-11-29 10:31:27 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:27 -      perturbing a graph with 8717 nodes
+2026-11-29 10:31:27 -      perturbing a graph with 22333 edges
+2026-11-29 10:31:27 -     remove_edges: 6700 of 22333 candidate edges removed (e.g. [('539157', '1', 0), ('71730', '1221', 0), ('535831', '1', 1)])
+2026-11-29 10:31:28 - ==================================================
+
+2026-11-29 10:31:28 - ==================================================
+
+2026-11-29 10:31:28 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:28 -      perturbing a graph with 8438 nodes
+2026-11-29 10:31:28 -      perturbing a graph with 28384 edges
+2026-11-29 10:31:28 -     remove_edges: 8515 of 28384 candidate edges removed (e.g. [('539770', '1', 0), ('14', '71544', 0), ('542106', '1', 1)])
+2026-11-29 10:31:28 - ==================================================
+
+2026-11-29 10:31:28 - ==================================================
+
+2026-11-29 10:31:28 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:28 -      perturbing a graph with 11680 nodes
+2026-11-29 10:31:28 -      perturbing a graph with 29914 edges
+2026-11-29 10:31:29 -     remove_edges: 8974 of 29914 candidate edges removed (e.g. [('547756', '1', 1), ('416278', '0', 56), ('549604', '1', 1)])
+2026-11-29 10:31:29 - ==================================================
+
+2026-11-29 10:31:29 - ==================================================
+
+2026-11-29 10:31:29 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:29 -      perturbing a graph with 6690 nodes
+2026-11-29 10:31:29 -      perturbing a graph with 12664 edges
+2026-11-29 10:31:29 -     remove_edges: 3799 of 12664 candidate edges removed (e.g. [('555301', '1', 1), ('14', '71345', 0), ('553617', '1', 0)])
+2026-11-29 10:31:29 - ==================================================
+
+2026-11-29 10:31:30 - ==================================================
+
+2026-11-29 10:31:30 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:30 -      perturbing a graph with 8143 nodes
+2026-11-29 10:31:30 -      perturbing a graph with 22185 edges
+2026-11-29 10:31:30 -     remove_edges: 6656 of 22185 candidate edges removed (e.g. [('70951', '1521', 0), ('557809', '1', 1), ('417889', '3', 0)])
+2026-11-29 10:31:30 - ==================================================
+
+2026-11-29 10:31:30 - ==================================================
+
+2026-11-29 10:31:30 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:30 -      perturbing a graph with 8173 nodes
+2026-11-29 10:31:30 -      perturbing a graph with 26859 edges
+2026-11-29 10:31:30 -     remove_edges: 8058 of 26859 candidate edges removed (e.g. [('562685', '1', 1), ('51', '1555', 0), ('565055', '1', 0)])
+2026-11-29 10:31:30 - ==================================================
+
+2026-11-29 10:31:31 - ==================================================
+
+2026-11-29 10:31:31 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:31 -      perturbing a graph with 7981 nodes
+2026-11-29 10:31:31 -      perturbing a graph with 20482 edges
+2026-11-29 10:31:31 -     remove_edges: 6145 of 20482 candidate edges removed (e.g. [('416278', '0', 66), ('568381', '1', 0), ('418889', '1', 16)])
+2026-11-29 10:31:31 - ==================================================
+
+2026-11-29 10:31:31 - ==================================================
+
+2026-11-29 10:31:31 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:31 -      perturbing a graph with 7897 nodes
+2026-11-29 10:31:31 -      perturbing a graph with 14400 edges
+2026-11-29 10:31:31 -     remove_edges: 4320 of 14400 candidate edges removed (e.g. [('573810', '1', 1), ('20', '1643', 0), ('574976', '1', 0)])
+2026-11-29 10:31:31 - ==================================================
+
+2026-11-29 10:31:31 - ==================================================
+
+2026-11-29 10:31:31 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:31 -      perturbing a graph with 8331 nodes
+2026-11-29 10:31:31 -      perturbing a graph with 22088 edges
+2026-11-29 10:31:32 -     remove_edges: 6626 of 22088 candidate edges removed (e.g. [('1675', '1676', 0), ('577401', '1', 1), ('417648', '3', 3)])
+2026-11-29 10:31:32 - ==================================================
+
