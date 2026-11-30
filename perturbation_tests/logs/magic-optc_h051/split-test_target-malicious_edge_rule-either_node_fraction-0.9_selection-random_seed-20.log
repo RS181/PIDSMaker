@@ -1732,3 +1732,1598 @@ Not applying perturbation to the following graph: /home/artifacts/construction/o
 2026-11-29 10:31:32 -     remove_edges: 9 of 10 candidate edges removed (e.g. [('3662', '50665', 1), ('3722', '50665', 0), ('3662', '50665', 0)])
 2026-11-29 10:31:32 - ==================================================
 
+2026-11-29 10:31:33 - ==================================================
+
+2026-11-29 10:31:33 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:33 -      perturbing a graph with 7752 nodes
+2026-11-29 10:31:33 -      perturbing a graph with 24654 edges
+2026-11-29 10:31:33 -     remove_edges: 18 of 20 candidate edges removed (e.g. [('3662', '50665', 3), ('3710', '50665', 0), ('3662', '50665', 2)])
+2026-11-29 10:31:33 - ==================================================
+
+2026-11-29 10:31:34 - ==================================================
+
+2026-11-29 10:31:34 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:34 -      perturbing a graph with 8607 nodes
+2026-11-29 10:31:34 -      perturbing a graph with 20973 edges
+2026-11-29 10:31:34 -     remove_edges: 16 of 18 candidate edges removed (e.g. [('3662', '50665', 3), ('3662', '50665', 7), ('3662', '50665', 2)])
+2026-11-29 10:31:34 - ==================================================
+
+2026-11-29 10:31:34 - ==================================================
+
+2026-11-29 10:31:34 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:34 -      perturbing a graph with 7243 nodes
+2026-11-29 10:31:34 -      perturbing a graph with 15285 edges
+2026-11-29 10:31:34 -     remove_edges: 10 of 11 candidate edges removed (e.g. [('50632', '6722', 0), ('3662', '50665', 1), ('3718', '50665', 1)])
+2026-11-29 10:31:34 - ==================================================
+
+2026-11-29 10:31:35 - ==================================================
+
+2026-11-29 10:31:35 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:35 -      perturbing a graph with 8574 nodes
+2026-11-29 10:31:35 -      perturbing a graph with 20415 edges
+2026-11-29 10:31:35 -     remove_edges: 8 of 9 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 1), ('3722', '50665', 2)])
+2026-11-29 10:31:35 - ==================================================
+
+2026-11-29 10:31:35 - ==================================================
+
+2026-11-29 10:31:35 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:35 -      perturbing a graph with 7724 nodes
+2026-11-29 10:31:35 -      perturbing a graph with 26363 edges
+2026-11-29 10:31:35 -     remove_edges: 6 of 7 candidate edges removed (e.g. [('50632', '3722', 0), ('50665', '3662', 0), ('3662', '50665', 0)])
+2026-11-29 10:31:35 - ==================================================
+
+2026-11-29 10:31:36 - ==================================================
+
+2026-11-29 10:31:36 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:36 -      perturbing a graph with 9220 nodes
+2026-11-29 10:31:36 -      perturbing a graph with 20978 edges
+2026-11-29 10:31:36 -     remove_edges: 26 of 29 candidate edges removed (e.g. [('81878', '6440', 0), ('50632', '3722', 0), ('50632', '3707', 0)])
+2026-11-29 10:31:36 - ==================================================
+
+2026-11-29 10:31:36 - ==================================================
+
+2026-11-29 10:31:36 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:36 -      perturbing a graph with 7525 nodes
+2026-11-29 10:31:36 -      perturbing a graph with 15848 edges
+2026-11-29 10:31:36 -     remove_edges: 10 of 11 candidate edges removed (e.g. [('50632', '4961', 0), ('3662', '50665', 1), ('3718', '50665', 0)])
+2026-11-29 10:31:36 - ==================================================
+
+2026-11-29 10:31:37 - ==================================================
+
+2026-11-29 10:31:37 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:37 -      perturbing a graph with 9399 nodes
+2026-11-29 10:31:37 -      perturbing a graph with 25206 edges
+2026-11-29 10:31:37 -     remove_edges: 11 of 12 candidate edges removed (e.g. [('81878', '6499', 0), ('50665', '6959', 0), ('3718', '50665', 0)])
+2026-11-29 10:31:37 - ==================================================
+
+2026-11-29 10:31:37 - ==================================================
+
+2026-11-29 10:31:37 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:37 -      perturbing a graph with 7280 nodes
+2026-11-29 10:31:37 -      perturbing a graph with 22438 edges
+2026-11-29 10:31:37 -     remove_edges: 6 of 7 candidate edges removed (e.g. [('50632', '3718', 0), ('50632', '3722', 0), ('3662', '50665', 0)])
+2026-11-29 10:31:37 - ==================================================
+
+2026-11-29 10:31:38 - ==================================================
+
+2026-11-29 10:31:38 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:38 -      perturbing a graph with 9200 nodes
+2026-11-29 10:31:38 -      perturbing a graph with 22123 edges
+2026-11-29 10:31:38 -     remove_edges: 13 of 14 candidate edges removed (e.g. [('50632', '3722', 0), ('50632', '3712', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:38 - ==================================================
+
+2026-11-29 10:31:39 - ==================================================
+
+2026-11-29 10:31:39 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:39 -      perturbing a graph with 7841 nodes
+2026-11-29 10:31:39 -      perturbing a graph with 14465 edges
+2026-11-29 10:31:39 -     remove_edges: 12 of 13 candidate edges removed (e.g. [('50632', '3727', 0), ('50632', '3722', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:39 - ==================================================
+
+2026-11-29 10:31:39 - ==================================================
+
+2026-11-29 10:31:39 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:39 -      perturbing a graph with 7854 nodes
+2026-11-29 10:31:39 -      perturbing a graph with 25863 edges
+2026-11-29 10:31:39 -     remove_edges: 5 of 6 candidate edges removed (e.g. [('81878', '6721', 0), ('3718', '50665', 0), ('3722', '50665', 0)])
+2026-11-29 10:31:39 - ==================================================
+
+2026-11-29 10:31:39 - ==================================================
+
+2026-11-29 10:31:39 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:39 -      perturbing a graph with 14080 nodes
+2026-11-29 10:31:39 -      perturbing a graph with 39201 edges
+2026-11-29 10:31:40 -     remove_edges: 13 of 14 candidate edges removed (e.g. [('50632', '3722', 0), ('50632', '3707', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:40 - ==================================================
+
+2026-11-29 10:31:40 - ==================================================
+
+2026-11-29 10:31:40 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:40 -      perturbing a graph with 8869 nodes
+2026-11-29 10:31:40 -      perturbing a graph with 19368 edges
+2026-11-29 10:31:40 -     remove_edges: 21 of 23 candidate edges removed (e.g. [('50665', '7191', 0), ('3662', '50665', 3), ('3662', '50665', 7)])
+2026-11-29 10:31:40 - ==================================================
+
+2026-11-29 10:31:41 - ==================================================
+
+2026-11-29 10:31:41 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:41 -      perturbing a graph with 8411 nodes
+2026-11-29 10:31:41 -      perturbing a graph with 15399 edges
+2026-11-29 10:31:42 -     remove_edges: 19 of 21 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 2), ('3707', '7260', 1)])
+2026-11-29 10:31:42 - ==================================================
+
+2026-11-29 10:31:42 - ==================================================
+
+2026-11-29 10:31:42 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:42 -      perturbing a graph with 7886 nodes
+2026-11-29 10:31:42 -      perturbing a graph with 26116 edges
+2026-11-29 10:31:42 -     remove_edges: 16 of 18 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 3), ('3710', '50665', 0)])
+2026-11-29 10:31:42 - ==================================================
+
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:43 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:43 -      perturbing a graph with 8174 nodes
+2026-11-29 10:31:43 -      perturbing a graph with 25921 edges
+2026-11-29 10:31:43 -     remove_edges: 12 of 13 candidate edges removed (e.g. [('50632', '3722', 0), ('50632', '3718', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:43 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:43 -      perturbing a graph with 7781 nodes
+2026-11-29 10:31:43 -      perturbing a graph with 14499 edges
+2026-11-29 10:31:43 -     remove_edges: 19 of 21 candidate edges removed (e.g. [('3662', '50665', 3), ('3662', '50665', 7), ('3662', '50665', 2)])
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:43 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:43 -      perturbing a graph with 9333 nodes
+2026-11-29 10:31:43 -      perturbing a graph with 19919 edges
+2026-11-29 10:31:43 -     remove_edges: 13 of 14 candidate edges removed (e.g. [('50632', '3722', 0), ('50632', '3718', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:43 - ==================================================
+
+2026-11-29 10:31:44 - ==================================================
+
+2026-11-29 10:31:44 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:44 -      perturbing a graph with 7085 nodes
+2026-11-29 10:31:44 -      perturbing a graph with 21004 edges
+2026-11-29 10:31:44 -     remove_edges: 5 of 6 candidate edges removed (e.g. [('50665', '7474', 0), ('3718', '50665', 0), ('3722', '50665', 0)])
+2026-11-29 10:31:44 - ==================================================
+
+2026-11-29 10:31:44 - ==================================================
+
+2026-11-29 10:31:44 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:44 -      perturbing a graph with 8740 nodes
+2026-11-29 10:31:44 -      perturbing a graph with 27004 edges
+2026-11-29 10:31:44 -     remove_edges: 14 of 15 candidate edges removed (e.g. [('81878', '5759', 0), ('50632', '3722', 0), ('50632', '3718', 0)])
+2026-11-29 10:31:44 - ==================================================
+
+2026-11-29 10:31:45 - ==================================================
+
+2026-11-29 10:31:45 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:45 -      perturbing a graph with 7332 nodes
+2026-11-29 10:31:45 -      perturbing a graph with 13759 edges
+2026-11-29 10:31:45 -     remove_edges: 20 of 22 candidate edges removed (e.g. [('50665', '7454', 0), ('3662', '50665', 3), ('3662', '50665', 7)])
+2026-11-29 10:31:45 - ==================================================
+
+2026-11-29 10:31:46 - ==================================================
+
+2026-11-29 10:31:46 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:46 -      perturbing a graph with 8982 nodes
+2026-11-29 10:31:46 -      perturbing a graph with 19502 edges
+2026-11-29 10:31:46 -     remove_edges: 9 of 10 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 1), ('3662', '50665', 0)])
+2026-11-29 10:31:46 - ==================================================
+
+2026-11-29 10:31:46 - ==================================================
+
+2026-11-29 10:31:46 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:46 -      perturbing a graph with 7426 nodes
+2026-11-29 10:31:46 -      perturbing a graph with 22206 edges
+2026-11-29 10:31:46 -     remove_edges: 7 of 8 candidate edges removed (e.g. [('3662', '50665', 1), ('50632', '3722', 0), ('3722', '50665', 0)])
+2026-11-29 10:31:46 - ==================================================
+
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:47 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:47 -      perturbing a graph with 8867 nodes
+2026-11-29 10:31:47 -      perturbing a graph with 25780 edges
+2026-11-29 10:31:47 -     remove_edges: 12 of 13 candidate edges removed (e.g. [('50665', '6996', 0), ('50632', '3727', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:47 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:47 -      perturbing a graph with 6890 nodes
+2026-11-29 10:31:47 -      perturbing a graph with 12919 edges
+2026-11-29 10:31:47 -     remove_edges: 15 of 17 candidate edges removed (e.g. [('3702', '50665', 0), ('3718', '50665', 0), ('50632', '3707', 0)])
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:47 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:47 -      perturbing a graph with 9117 nodes
+2026-11-29 10:31:47 -      perturbing a graph with 20631 edges
+2026-11-29 10:31:47 -     remove_edges: 6 of 7 candidate edges removed (e.g. [('50632', '3722', 0), ('81878', '7339', 0), ('3718', '50665', 0)])
+2026-11-29 10:31:47 - ==================================================
+
+2026-11-29 10:31:48 - ==================================================
+
+2026-11-29 10:31:48 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:48 -      perturbing a graph with 6998 nodes
+2026-11-29 10:31:48 -      perturbing a graph with 21159 edges
+2026-11-29 10:31:48 -     remove_edges: 9 of 10 candidate edges removed (e.g. [('3662', '50665', 1), ('3718', '50665', 1), ('3662', '50665', 0)])
+2026-11-29 10:31:48 - ==================================================
+
+2026-11-29 10:31:49 - ==================================================
+
+2026-11-29 10:31:49 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:49 -      perturbing a graph with 9077 nodes
+2026-11-29 10:31:49 -      perturbing a graph with 25767 edges
+2026-11-29 10:31:49 -     remove_edges: 15 of 17 candidate edges removed (e.g. [('3662', '50665', 3), ('3722', '50665', 0), ('3722', '50665', 2)])
+2026-11-29 10:31:49 - ==================================================
+
+2026-11-29 10:31:49 - ==================================================
+
+2026-11-29 10:31:49 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:49 -      perturbing a graph with 7553 nodes
+2026-11-29 10:31:49 -      perturbing a graph with 14257 edges
+2026-11-29 10:31:49 -     remove_edges: 13 of 14 candidate edges removed (e.g. [('50632', '3718', 0), ('3722', '50665', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:49 - ==================================================
+
+2026-11-29 10:31:50 - ==================================================
+
+2026-11-29 10:31:50 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:50 -      perturbing a graph with 8498 nodes
+2026-11-29 10:31:50 -      perturbing a graph with 22406 edges
+2026-11-29 10:31:50 -     remove_edges: 7 of 8 candidate edges removed (e.g. [('3722', '50665', 0), ('81878', '6682', 0), ('50632', '7216', 0)])
+2026-11-29 10:31:50 - ==================================================
+
+2026-11-29 10:31:50 - ==================================================
+
+2026-11-29 10:31:50 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:50 -      perturbing a graph with 8703 nodes
+2026-11-29 10:31:50 -      perturbing a graph with 21774 edges
+2026-11-29 10:31:50 -     remove_edges: 20 of 22 candidate edges removed (e.g. [('50665', '8016', 0), ('3662', '50665', 3), ('3718', '50665', 1)])
+2026-11-29 10:31:50 - ==================================================
+
+2026-11-29 10:31:51 - ==================================================
+
+2026-11-29 10:31:51 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:51 -      perturbing a graph with 9725 nodes
+2026-11-29 10:31:51 -      perturbing a graph with 27280 edges
+2026-11-29 10:31:51 -     remove_edges: 22 of 25 candidate edges removed (e.g. [('50665', '8062', 0), ('50665', '3698', 0), ('3662', '50665', 3)])
+2026-11-29 10:31:51 - ==================================================
+
+2026-11-29 10:31:51 - ==================================================
+
+2026-11-29 10:31:51 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:51 -      perturbing a graph with 8621 nodes
+2026-11-29 10:31:51 -      perturbing a graph with 16798 edges
+2026-11-29 10:31:51 -     remove_edges: 27 of 30 candidate edges removed (e.g. [('50665', '8114', 0), ('50632', '8085', 0), ('50632', '7974', 0)])
+2026-11-29 10:31:51 - ==================================================
+
+2026-11-29 10:31:52 - ==================================================
+
+2026-11-29 10:31:52 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:52 -      perturbing a graph with 9086 nodes
+2026-11-29 10:31:52 -      perturbing a graph with 22536 edges
+2026-11-29 10:31:52 -     remove_edges: 8 of 9 candidate edges removed (e.g. [('3662', '50665', 1), ('3722', '50665', 0), ('3722', '50665', 1)])
+2026-11-29 10:31:52 - ==================================================
+
+2026-11-29 10:31:53 - ==================================================
+
+2026-11-29 10:31:53 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:53 -      perturbing a graph with 7781 nodes
+2026-11-29 10:31:53 -      perturbing a graph with 19832 edges
+2026-11-29 10:31:53 -     remove_edges: 9 of 10 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 1), ('3662', '50665', 0)])
+2026-11-29 10:31:53 - ==================================================
+
+2026-11-29 10:31:53 - ==================================================
+
+2026-11-29 10:31:53 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:53 -      perturbing a graph with 8911 nodes
+2026-11-29 10:31:53 -      perturbing a graph with 25409 edges
+2026-11-29 10:31:53 -     remove_edges: 16 of 18 candidate edges removed (e.g. [('3662', '50665', 3), ('3718', '50665', 0), ('3662', '50665', 2)])
+2026-11-29 10:31:53 - ==================================================
+
+2026-11-29 10:31:54 - ==================================================
+
+2026-11-29 10:31:54 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:54 -      perturbing a graph with 7479 nodes
+2026-11-29 10:31:54 -      perturbing a graph with 15504 edges
+2026-11-29 10:31:54 -     remove_edges: 16 of 18 candidate edges removed (e.g. [('3662', '50665', 3), ('3718', '50665', 1), ('3662', '50665', 2)])
+2026-11-29 10:31:54 - ==================================================
+
+2026-11-29 10:31:54 - ==================================================
+
+2026-11-29 10:31:54 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:54 -      perturbing a graph with 8043 nodes
+2026-11-29 10:31:54 -      perturbing a graph with 21779 edges
+2026-11-29 10:31:54 -     remove_edges: 7 of 8 candidate edges removed (e.g. [('3662', '50665', 1), ('81878', '7691', 0), ('50632', '3710', 0)])
+2026-11-29 10:31:54 - ==================================================
+
+2026-11-29 10:31:55 - ==================================================
+
+2026-11-29 10:31:55 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:55 -      perturbing a graph with 8454 nodes
+2026-11-29 10:31:55 -      perturbing a graph with 22905 edges
+2026-11-29 10:31:55 -     remove_edges: 17 of 19 candidate edges removed (e.g. [('3662', '50665', 3), ('3707', '50665', 2), ('3662', '50665', 2)])
+2026-11-29 10:31:55 - ==================================================
+
+2026-11-29 10:31:55 - ==================================================
+
+2026-11-29 10:31:55 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:55 -      perturbing a graph with 7703 nodes
+2026-11-29 10:31:55 -      perturbing a graph with 21698 edges
+2026-11-29 10:31:55 -     remove_edges: 14 of 16 candidate edges removed (e.g. [('3662', '50665', 3), ('81878', '6680', 0), ('3722', '50665', 0)])
+2026-11-29 10:31:55 - ==================================================
+
+2026-11-29 10:31:55 - ==================================================
+
+2026-11-29 10:31:55 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:55 -      perturbing a graph with 7896 nodes
+2026-11-29 10:31:55 -      perturbing a graph with 14655 edges
+2026-11-29 10:31:56 -     remove_edges: 11 of 12 candidate edges removed (e.g. [('50665', '3718', 0), ('50632', '7350', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:56 - ==================================================
+
+2026-11-29 10:31:56 - ==================================================
+
+2026-11-29 10:31:56 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:56 -      perturbing a graph with 6713 nodes
+2026-11-29 10:31:56 -      perturbing a graph with 19201 edges
+2026-11-29 10:31:56 -     remove_edges: 9 of 10 candidate edges removed (e.g. [('3662', '50665', 1), ('3722', '50665', 0), ('3662', '50665', 0)])
+2026-11-29 10:31:56 - ==================================================
+
+2026-11-29 10:31:57 - ==================================================
+
+2026-11-29 10:31:57 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:57 -      perturbing a graph with 8384 nodes
+2026-11-29 10:31:57 -      perturbing a graph with 24286 edges
+2026-11-29 10:31:57 -     remove_edges: 7 of 8 candidate edges removed (e.g. [('3718', '50665', 0), ('50665', '8542', 0), ('50632', '3722', 0)])
+2026-11-29 10:31:57 - ==================================================
+
+2026-11-29 10:31:57 - ==================================================
+
+2026-11-29 10:31:57 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:57 -      perturbing a graph with 8358 nodes
+2026-11-29 10:31:57 -      perturbing a graph with 21891 edges
+2026-11-29 10:31:58 -     remove_edges: 14 of 16 candidate edges removed (e.g. [('3662', '50665', 3), ('81878', '7600', 0), ('3722', '50665', 0)])
+2026-11-29 10:31:58 - ==================================================
+
+2026-11-29 10:31:58 - ==================================================
+
+2026-11-29 10:31:58 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:58 -      perturbing a graph with 7896 nodes
+2026-11-29 10:31:58 -      perturbing a graph with 14903 edges
+2026-11-29 10:31:58 -     remove_edges: 11 of 12 candidate edges removed (e.g. [('50632', '8652', 0), ('50632', '7144', 0), ('3662', '50665', 1)])
+2026-11-29 10:31:58 - ==================================================
+
+2026-11-29 10:31:58 - ==================================================
+
+2026-11-29 10:31:58 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:58 -      perturbing a graph with 7673 nodes
+2026-11-29 10:31:58 -      perturbing a graph with 20445 edges
+2026-11-29 10:31:58 -     remove_edges: 18 of 20 candidate edges removed (e.g. [('3662', '50665', 3), ('3707', '50665', 2), ('3662', '50665', 2)])
+2026-11-29 10:31:58 - ==================================================
+
+2026-11-29 10:31:59 - ==================================================
+
+2026-11-29 10:31:59 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:31:59 -      perturbing a graph with 8263 nodes
+2026-11-29 10:31:59 -      perturbing a graph with 24916 edges
+2026-11-29 10:31:59 -     remove_edges: 14 of 15 candidate edges removed (e.g. [('50665', '8713', 0), ('50632', '8713', 0), ('50632', '8550', 0)])
+2026-11-29 10:31:59 - ==================================================
+
+2026-11-29 10:32:00 - ==================================================
+
+2026-11-29 10:32:00 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:00 -      perturbing a graph with 8398 nodes
+2026-11-29 10:32:00 -      perturbing a graph with 20903 edges
+2026-11-29 10:32:00 -     remove_edges: 15 of 17 candidate edges removed (e.g. [('3662', '50665', 3), ('3662', '50665', 7), ('3718', '50665', 1)])
+2026-11-29 10:32:00 - ==================================================
+
+2026-11-29 10:32:00 - ==================================================
+
+2026-11-29 10:32:00 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:00 -      perturbing a graph with 8173 nodes
+2026-11-29 10:32:00 -      perturbing a graph with 16539 edges
+2026-11-29 10:32:00 -     remove_edges: 13 of 14 candidate edges removed (e.g. [('50632', '3662', 0), ('8331', '50665', 0), ('3662', '50665', 1)])
+2026-11-29 10:32:00 - ==================================================
+
+2026-11-29 10:32:01 - ==================================================
+
+2026-11-29 10:32:01 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:01 -      perturbing a graph with 8051 nodes
+2026-11-29 10:32:01 -      perturbing a graph with 20175 edges
+2026-11-29 10:32:01 -     remove_edges: 8 of 9 candidate edges removed (e.g. [('3718', '50665', 0), ('3722', '50665', 1), ('3722', '50665', 2)])
+2026-11-29 10:32:01 - ==================================================
+
+2026-11-29 10:32:01 - ==================================================
+
+2026-11-29 10:32:01 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:01 -      perturbing a graph with 8387 nodes
+2026-11-29 10:32:01 -      perturbing a graph with 25522 edges
+2026-11-29 10:32:01 -     remove_edges: 8 of 9 candidate edges removed (e.g. [('3722', '50665', 0), ('3722', '50665', 2), ('3722', '50665', 3)])
+2026-11-29 10:32:01 - ==================================================
+
+2026-11-29 10:32:02 - ==================================================
+
+2026-11-29 10:32:02 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:02 -      perturbing a graph with 7849 nodes
+2026-11-29 10:32:02 -      perturbing a graph with 19682 edges
+2026-11-29 10:32:02 -     remove_edges: 14 of 16 candidate edges removed (e.g. [('3662', '50665', 3), ('81878', '8561', 0), ('3722', '50665', 2)])
+2026-11-29 10:32:02 - ==================================================
+
+2026-11-29 10:32:02 - ==================================================
+
+2026-11-29 10:32:02 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:02 -      perturbing a graph with 7783 nodes
+2026-11-29 10:32:02 -      perturbing a graph with 16337 edges
+2026-11-29 10:32:02 -     remove_edges: 26 of 29 candidate edges removed (e.g. [('50665', '8916', 0), ('3722', '50665', 6), ('3722', '50665', 4)])
+2026-11-29 10:32:02 - ==================================================
+
+2026-11-29 10:32:03 - ==================================================
+
+2026-11-29 10:32:03 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:03 -      perturbing a graph with 8133 nodes
+2026-11-29 10:32:03 -      perturbing a graph with 22933 edges
+2026-11-29 10:32:03 -     remove_edges: 14 of 15 candidate edges removed (e.g. [('81878', '9027', 0), ('50632', '3722', 0), ('50632', '3718', 0)])
+2026-11-29 10:32:03 - ==================================================
+
+2026-11-29 10:32:03 - ==================================================
+
+2026-11-29 10:32:03 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:03 -      perturbing a graph with 7873 nodes
+2026-11-29 10:32:03 -      perturbing a graph with 23173 edges
+2026-11-29 10:32:03 -     remove_edges: 14 of 15 candidate edges removed (e.g. [('50665', '9102', 0), ('50632', '3710', 0), ('3728', '50665', 0)])
+2026-11-29 10:32:03 - ==================================================
+
+2026-11-29 10:32:04 - ==================================================
+
+2026-11-29 10:32:04 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:04 -      perturbing a graph with 21045 nodes
+2026-11-29 10:32:04 -      perturbing a graph with 56489 edges
+2026-11-29 10:32:05 -     remove_edges: 7762 of 8625 candidate edges removed (e.g. [('85580', '9155', 0), ('1308466', '9148', 0), ('9155', '87736', 0)])
+2026-11-29 10:32:05 - ==================================================
+
+2026-11-29 10:32:05 - ==================================================
+
+2026-11-29 10:32:05 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:05 -      perturbing a graph with 12634 nodes
+2026-11-29 10:32:05 -      perturbing a graph with 23486 edges
+2026-11-29 10:32:06 -     remove_edges: 8180 of 9089 candidate edges removed (e.g. [('1312158', '9148', 0), ('1313408', '9148', 0), ('87929', '9155', 0)])
+2026-11-29 10:32:06 - ==================================================
+
+2026-11-29 10:32:06 - ==================================================
+
+2026-11-29 10:32:06 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:06 -      perturbing a graph with 8715 nodes
+2026-11-29 10:32:06 -      perturbing a graph with 26682 edges
+2026-11-29 10:32:06 -     remove_edges: 16983 of 18870 candidate edges removed (e.g. [('434458', '9148', 4), ('434554', '9148', 1), ('434380', '9148', 9)])
+2026-11-29 10:32:06 - ==================================================
+
+2026-11-29 10:32:07 - ==================================================
+
+2026-11-29 10:32:07 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:07 -      perturbing a graph with 9183 nodes
+2026-11-29 10:32:07 -      perturbing a graph with 26009 edges
+2026-11-29 10:32:07 -     remove_edges: 14923 of 16581 candidate edges removed (e.g. [('434499', '9148', 8), ('1322769', '9148', 0), ('434448', '9148', 15)])
+2026-11-29 10:32:07 - ==================================================
+
+2026-11-29 10:32:07 - ==================================================
+
+2026-11-29 10:32:07 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:07 -      perturbing a graph with 10589 nodes
+2026-11-29 10:32:07 -      perturbing a graph with 23935 edges
+2026-11-29 10:32:07 -     remove_edges: 12692 of 14102 candidate edges removed (e.g. [('1333353', '9148', 0), ('1332956', '9148', 0), ('1334044', '9148', 1)])
+2026-11-29 10:32:08 - ==================================================
+
+2026-11-29 10:32:08 - ==================================================
+
+2026-11-29 10:32:08 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:08 -      perturbing a graph with 8583 nodes
+2026-11-29 10:32:08 -      perturbing a graph with 16836 edges
+2026-11-29 10:32:08 -     remove_edges: 7814 of 8682 candidate edges removed (e.g. [('1336152', '9148', 0), ('1337335', '9148', 0), ('1335584', '9148', 0)])
+2026-11-29 10:32:08 - ==================================================
+
+2026-11-29 10:32:09 - ==================================================
+
+2026-11-29 10:32:09 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:09 -      perturbing a graph with 8852 nodes
+2026-11-29 10:32:09 -      perturbing a graph with 29717 edges
+2026-11-29 10:32:09 -     remove_edges: 17676 of 19640 candidate edges removed (e.g. [('434378', '9148', 36), ('434493', '9148', 35), ('434345', '9148', 19)])
+2026-11-29 10:32:09 - ==================================================
+
+2026-11-29 10:32:09 - ==================================================
+
+2026-11-29 10:32:09 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:09 -      perturbing a graph with 8300 nodes
+2026-11-29 10:32:09 -      perturbing a graph with 25418 edges
+2026-11-29 10:32:09 -     remove_edges: 15936 of 17707 candidate edges removed (e.g. [('434446', '9148', 17), ('434542', '9148', 39), ('434368', '9148', 17)])
+2026-11-29 10:32:09 - ==================================================
+
+2026-11-29 10:32:09 - ==================================================
+
+2026-11-29 10:32:09 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:09 -      perturbing a graph with 8685 nodes
+2026-11-29 10:32:09 -      perturbing a graph with 15905 edges
+2026-11-29 10:32:10 -     remove_edges: 8493 of 9437 candidate edges removed (e.g. [('1349966', '9148', 1), ('1351137', '9148', 0), ('1349424', '9148', 0)])
+2026-11-29 10:32:10 - ==================================================
+
+2026-11-29 10:32:10 - ==================================================
+
+2026-11-29 10:32:10 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:10 -      perturbing a graph with 7568 nodes
+2026-11-29 10:32:10 -      perturbing a graph with 15010 edges
+2026-11-29 10:32:10 -     remove_edges: 6822 of 7580 candidate edges removed (e.g. [('1359353', '9148', 0), ('1358348', '9148', 0), ('1358151', '9148', 0)])
+2026-11-29 10:32:10 - ==================================================
+
+2026-11-29 10:32:11 - ==================================================
+
+2026-11-29 10:32:11 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:11 -      perturbing a graph with 7973 nodes
+2026-11-29 10:32:11 -      perturbing a graph with 26919 edges
+2026-11-29 10:32:11 -     remove_edges: 16311 of 18123 candidate edges removed (e.g. [('434456', '9148', 44), ('434552', '9148', 0), ('434379', '9148', 19)])
+2026-11-29 10:32:11 - ==================================================
+
+2026-11-29 10:32:11 - ==================================================
+
+2026-11-29 10:32:11 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:11 -      perturbing a graph with 7736 nodes
+2026-11-29 10:32:11 -      perturbing a graph with 23831 edges
+2026-11-29 10:32:11 -     remove_edges: 16025 of 17806 candidate edges removed (e.g. [('434449', '9148', 36), ('434543', '9148', 38), ('434373', '9148', 0)])
+2026-11-29 10:32:12 - ==================================================
+
+2026-11-29 10:32:12 - ==================================================
+
+2026-11-29 10:32:12 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:12 -      perturbing a graph with 7767 nodes
+2026-11-29 10:32:12 -      perturbing a graph with 14592 edges
+2026-11-29 10:32:12 -     remove_edges: 7228 of 8031 candidate edges removed (e.g. [('1373004', '9148', 1), ('1372024', '9148', 1), ('1371825', '9148', 0)])
+2026-11-29 10:32:12 - ==================================================
+
+2026-11-29 10:32:12 - ==================================================
+
+2026-11-29 10:32:12 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:12 -      perturbing a graph with 8064 nodes
+2026-11-29 10:32:12 -      perturbing a graph with 16034 edges
+2026-11-29 10:32:12 -     remove_edges: 7483 of 8314 candidate edges removed (e.g. [('1374823', '9148', 0), ('1375988', '9148', 1), ('1374264', '9148', 0)])
+2026-11-29 10:32:12 - ==================================================
+
+2026-11-29 10:32:13 - ==================================================
+
+2026-11-29 10:32:13 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:13 -      perturbing a graph with 8218 nodes
+2026-11-29 10:32:13 -      perturbing a graph with 27371 edges
+2026-11-29 10:32:13 -     remove_edges: 17238 of 19153 candidate edges removed (e.g. [('434383', '9148', 45), ('434500', '9148', 24), ('434349', '9148', 43)])
+2026-11-29 10:32:13 - ==================================================
+
+2026-11-29 10:32:13 - ==================================================
+
+2026-11-29 10:32:13 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:13 -      perturbing a graph with 7660 nodes
+2026-11-29 10:32:13 -      perturbing a graph with 34955 edges
+2026-11-29 10:32:13 -     remove_edges: 25549 of 28388 candidate edges removed (e.g. [('1384487', '9148', 1), ('1383688', '9148', 0), ('1385863', '9148', 0)])
+2026-11-29 10:32:13 - ==================================================
+
+2026-11-29 10:32:13 - ==================================================
+
+2026-11-29 10:32:13 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:13 -      perturbing a graph with 8934 nodes
+2026-11-29 10:32:13 -      perturbing a graph with 17892 edges
+2026-11-29 10:32:14 -     remove_edges: 9656 of 10729 candidate edges removed (e.g. [('434552', '9148', 0), ('1388470', '9148', 1), ('1392568', '9148', 1)])
+2026-11-29 10:32:14 - ==================================================
+
+2026-11-29 10:32:15 - ==================================================
+
+2026-11-29 10:32:15 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:15 -      perturbing a graph with 12862 nodes
+2026-11-29 10:32:15 -      perturbing a graph with 33168 edges
+2026-11-29 10:32:15 -     remove_edges: 11175 of 12417 candidate edges removed (e.g. [('1397400', '9148', 0), ('1396937', '9148', 0), ('434431', '9148', 16)])
+2026-11-29 10:32:15 - ==================================================
+
+2026-11-29 10:32:16 - ==================================================
+
+2026-11-29 10:32:16 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:16 -      perturbing a graph with 26171 nodes
+2026-11-29 10:32:16 -      perturbing a graph with 74462 edges
+2026-11-29 10:32:16 -     remove_edges: 28598 of 31775 candidate edges removed (e.g. [('1414064', '9148', 0), ('1409554', '9148', 0), ('1408676', '9148', 0)])
+2026-11-29 10:32:16 - ==================================================
+
+2026-11-29 10:32:17 - ==================================================
+
+2026-11-29 10:32:17 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:17 -      perturbing a graph with 9088 nodes
+2026-11-29 10:32:17 -      perturbing a graph with 18196 edges
+2026-11-29 10:32:17 -     remove_edges: 510 of 567 candidate edges removed (e.g. [('10658', '1418386', 1), ('10694', '1418286', 0), ('10655', '10759', 2)])
+2026-11-29 10:32:17 - ==================================================
+
+2026-11-29 10:32:18 - ==================================================
+
+2026-11-29 10:32:18 -      type of graph: <class 'networkx.classes.multidigraph.MultiDiGraph'>
+2026-11-29 10:32:18 -      perturbing a graph with 3231 nodes
+2026-11-29 10:32:18 -      perturbing a graph with 5885 edges
+2026-11-29 10:32:18 -     remove_edges: 112 of 125 candidate edges removed (e.g. [('96418', '10682', 0), ('82670', '10682', 0), ('82400', '10655', 0)])
+2026-11-29 10:32:18 - ==================================================
+
+2026-11-29 10:32:18 - [mal_perturbation] summary: {'windows_seen': 246, 'candidate_edges': 291221, 'removed_edges': 262102, 'windows_perturbed': 246, 'nodes_before': 2249479, 'nodes_after': 2249479, 'edges_before': 5907548, 'edges_after': 5645446, 'malicious_nodes_before': 831, 'malicious_nodes_after': 462, 'nodes_removed': 0, 'edges_removed': 262102}
+Task done: /home/artifacts/transformation/optc_h051/transformation/8e32726e8c599dbfd8918918455f11bca1e429dc623ec59e781447a6d53ece8b
+
+2026-11-29 10:32:18 - Task featurization: /home/artifacts/featurization/optc_h051/featurization/65ea695c70f3aac4d2cf12a9e618092e9e203fa2a4f495585c2b3cf64c84a383
+2026-11-29 10:32:18 - Task feat_inference: /home/artifacts/feat_inference/optc_h051/feat_inference/114cd1e7fce23ec5351b46f53375f6de60fc6de2bf974d78cb5fea63894d12b3
+2026-11-29 10:32:18 - Computing edge embeddings...
+2026-11-29 10:35:15 - Computing edge embeddings...
+2026-11-29 10:36:16 - Computing edge embeddings...
+Task done: /home/artifacts/feat_inference/optc_h051/feat_inference/114cd1e7fce23ec5351b46f53375f6de60fc6de2bf974d78cb5fea63894d12b3
+
+2026-11-29 10:38:45 - Task batching: /home/artifacts/batching/batching/9ccb925a84d263a97f937693005de9110eeabc42d863f3a927d2752aa964f8aa/optc_h051
+2026-11-29 10:38:45 - Task training: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051
+2026-11-29 10:38:45 - ======= START SUBTASK training.py =======
+2026-11-29 10:38:45 - ======= START SUBTASK training_loop.py =======
+2026-11-29 10:38:45 - Force graphs loading to save storage.
+Max node in optc_h051: 3946007
+2026-11-29 10:42:42 - 
+2026-11-29 10:42:42 - Dataset statistics
+2026-11-29 10:42:45 - Train num graphs: 278
+2026-11-29 10:42:45 - Train edges | mean: 23661 | min: 915 | max: 69344
+2026-11-29 10:42:45 - Train nodes | mean: 9170 | min: 730 | max: 28844
+2026-11-29 10:42:45 - 
+2026-11-29 10:42:46 - Val num graphs: 95
+2026-11-29 10:42:46 - Val edges | mean: 24548 | min: 13397 | max: 38665
+2026-11-29 10:42:46 - Val nodes | mean: 9689 | min: 4327 | max: 15349
+2026-11-29 10:42:46 - 
+2026-11-29 10:42:48 - Test num graphs: 246
+2026-11-29 10:42:48 - Test edges | mean: 22948 | min: 5773 | max: 69548
+2026-11-29 10:42:48 - Test nodes | mean: 8741 | min: 3193 | max: 23919
+2026-11-29 10:42:48 - 
+2026-11-29 10:42:48 - Reindexing graphs...
+2026-11-29 10:42:56 - Reindexing graphs...
+2026-11-29 10:42:58 - Reindexing graphs...
+2026-11-29 10:43:05 - Graph data loaded.
+2026-11-29 10:43:05 - Training...
+2026-11-29 10:44:42 - [@epoch00] Training finished - GPU memory: 1.34 GB | CPU memory: 0.01 GB | Mean Loss: 0.1910
+
+2026-11-29 10:44:42 - Validation...
+2026-11-29 10:50:21 - [@epoch00] Validation finished - Val Loss: 0.0000
+
+2026-11-29 10:50:21 - Testing...
+2026-11-29 10:57:52 - [@epoch00] Test finished - Test Loss: 0.0000
+
+2026-11-29 10:57:52 - Training...
+2026-11-29 10:59:33 - [@epoch01] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.1137
+
+2026-11-29 10:59:33 - Validation...
+2026-11-29 11:04:58 - [@epoch01] Validation finished - Val Loss: 0.0000
+
+2026-11-29 11:04:58 - Testing...
+2026-11-29 11:12:31 - [@epoch01] Test finished - Test Loss: 0.0000
+
+2026-11-29 11:12:31 - Training...
+2026-11-29 11:14:15 - [@epoch02] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.1020
+
+2026-11-29 11:14:15 - Training...
+2026-11-29 11:16:00 - [@epoch03] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.1007
+
+2026-11-29 11:16:00 - Validation...
+2026-11-29 11:22:01 - [@epoch03] Validation finished - Val Loss: 0.0000
+
+2026-11-29 11:22:01 - Testing...
+2026-11-29 11:29:26 - [@epoch03] Test finished - Test Loss: 0.0000
+
+2026-11-29 11:29:26 - Training...
+2026-11-29 11:31:02 - [@epoch04] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0984
+
+2026-11-29 11:31:02 - Training...
+2026-11-29 11:32:43 - [@epoch05] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0982
+
+2026-11-29 11:32:43 - Validation...
+2026-11-29 11:37:53 - [@epoch05] Validation finished - Val Loss: 0.0000
+
+2026-11-29 11:37:53 - Testing...
+2026-11-29 11:45:22 - [@epoch05] Test finished - Test Loss: 0.0000
+
+2026-11-29 11:45:22 - Training...
+2026-11-29 11:47:06 - [@epoch06] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0968
+
+2026-11-29 11:47:06 - Training...
+2026-11-29 11:48:56 - [@epoch07] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0965
+
+2026-11-29 11:48:56 - Validation...
+2026-11-29 11:54:44 - [@epoch07] Validation finished - Val Loss: 0.0000
+
+2026-11-29 11:54:44 - Testing...
+2026-11-29 12:02:40 - [@epoch07] Test finished - Test Loss: 0.0000
+
+2026-11-29 12:02:40 - Training...
+2026-11-29 12:04:18 - [@epoch08] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0958
+
+2026-11-29 12:04:18 - Training...
+2026-11-29 12:06:02 - [@epoch09] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0953
+
+2026-11-29 12:06:02 - Validation...
+2026-11-29 12:10:59 - [@epoch09] Validation finished - Val Loss: 0.0000
+
+2026-11-29 12:10:59 - Testing...
+2026-11-29 12:18:30 - [@epoch09] Test finished - Test Loss: 0.0000
+
+2026-11-29 12:18:30 - Training...
+2026-11-29 12:20:09 - [@epoch10] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0949
+
+2026-11-29 12:20:09 - Training...
+2026-11-29 12:21:56 - [@epoch11] Training finished - GPU memory: 1.37 GB | CPU memory: 0.01 GB | Mean Loss: 0.0946
+
+2026-11-29 12:21:56 - Validation...
+2026-11-29 12:27:44 - [@epoch11] Validation finished - Val Loss: 0.0000
+
+2026-11-29 12:27:44 - Testing...
+2026-11-29 12:35:41 - [@epoch11] Test finished - Test Loss: 0.0000
+
+Task done: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051
+
+2026-11-29 12:35:41 - Task evaluation: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051
+2026-11-29 12:35:55 - Computing time-window labels...
+2026-11-29 12:36:13 - Node GT: found 135928 event timestamps with malicious activity
+2026-11-29 12:36:19 - Matched 113650/135928 event timestamps to test time windows.
+2026-11-29 12:36:19 - TW 230 -> 11 malicious nodes + 11412 malicious edges
+2026-11-29 12:36:19 - TW 231 -> 30 malicious nodes + 18447 malicious edges
+2026-11-29 12:36:19 - TW 232 -> 38 malicious nodes + 31015 malicious edges
+2026-11-29 12:36:19 - TW 233 -> 27 malicious nodes + 15030 malicious edges
+2026-11-29 12:36:19 - TW 234 -> 19 malicious nodes + 11951 malicious edges
+2026-11-29 12:36:19 - TW 235 -> 12 malicious nodes + 33078 malicious edges
+2026-11-29 12:36:20 - TW 236 -> 15 malicious nodes + 32309 malicious edges
+2026-11-29 12:36:20 - TW 237 -> 15 malicious nodes + 12640 malicious edges
+2026-11-29 12:36:20 - TW 238 -> 14 malicious nodes + 12723 malicious edges
+2026-11-29 12:36:20 - TW 239 -> 14 malicious nodes + 12736 malicious edges
+2026-11-29 12:36:20 - TW 240 -> 18 malicious nodes + 62931 malicious edges
+2026-11-29 12:36:20 - TW 241 -> 13 malicious nodes + 7854 malicious edges
+2026-11-29 12:36:20 - TW 242 -> 19 malicious nodes + 9566 malicious edges
+2026-11-29 12:36:20 - TW 243 -> 15 malicious nodes + 49451 malicious edges
+2026-11-29 12:36:20 - TW 244 -> 24 malicious nodes + 4172 malicious edges
+2026-11-29 12:36:20 - Total distinct malicious nodes across time windows: 102 / 114 ground-truth nodes
+
+2026-11-29 12:36:20 - [@model_epoch_0] - Test Evaluation
+2026-11-29 12:36:33 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_0...
+2026-11-29 12:36:35 - Thresholds: MEAN=26.395, STD=7.217, MAX=90.526, 90 Percentile=34.668
+2026-11-29 12:36:35 - Threshold: 26.395
+2026-11-29 12:36:35 - Compute labels...
+2026-11-29 12:38:54 - Analysis of malicious nodes:
+2026-11-29 12:38:54 - -> Malicious node 50632  : loss=53.565 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 12:38:54 - -> Malicious node 50665  : loss=58.740 | is TP: ✅ None
+2026-11-29 12:38:56 - -> Malicious node 81878  : loss=26.876 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 12:38:56 - -> Malicious node 9141   : loss=53.565 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 12:38:56 - -> Malicious node 9144   : loss=79.115 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:38:56 - -> Malicious node 9148   : loss=85.474 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 9155   : loss=61.262 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 9630   : loss=78.072 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 9633   : loss=49.828 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 12:38:56 - -> Malicious node 9709   : loss=59.639 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 9711   : loss=60.338 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9720   : loss=46.576 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9727   : loss=57.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:38:56 - -> Malicious node 9729   : loss=55.444 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9732   : loss=60.338 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9736   : loss=29.581 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9747   : loss=57.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9751   : loss=29.581 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9754   : loss=56.839 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9759   : loss=48.052 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 1342545: loss=46.576 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1343185: loss=46.576 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 9670   : loss=59.639 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 12:38:56 - -> Malicious node 9774   : loss=61.384 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9782   : loss=48.708 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9790   : loss=33.283 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9840   : loss=61.384 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9855   : loss=51.082 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9859   : loss=61.384 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9874   : loss=45.946 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 1345310: loss=50.666 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1345733: loss=50.666 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1346058: loss=50.666 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1349080: loss=74.566 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 9878   : loss=42.671 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9884   : loss=43.594 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9897   : loss=52.830 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:38:56 - -> Malicious node 9904   : loss=44.006 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 1351758: loss=52.830 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1352699: loss=42.024 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1335097: loss=37.054 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 12:38:56 - -> Malicious node 1335120: loss=25.255 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 12:38:56 - -> Malicious node 10205  : loss=52.462 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:38:56 - -> Malicious node 10397  : loss=57.845 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:38:56 - -> Malicious node 9662   : loss=49.763 | is TP: ✅ sc.exe
+2026-11-29 12:38:56 - -> Malicious node 10645  : loss=24.458 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:38:56 - -> Malicious node 10646  : loss=24.458 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 12:38:56 - -> Malicious node 10655  : loss=48.853 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:38:56 - -> Malicious node 10658  : loss=76.706 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:38:56 - -> Malicious node 10682  : loss=57.082 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:38:56 - -> Malicious node 10694  : loss=55.727 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 12:38:56 - -> Malicious node 10736  : loss=43.663 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:38:56 - -> Malicious node 1418296: loss=35.100 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 12:38:56 - -> Malicious node 1418304: loss=24.458 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 12:38:56 - -> Malicious node 10740  : loss=47.323 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:38:56 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+Authorization required, but no authorization protocol specified
+
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 12:40:55 - TPs per attack:
+2026-11-29 12:40:55 - attack 0: 51
+2026-11-29 12:41:27 - [@model_epoch_0] - Stats
+2026-11-29 12:41:27 - precision: 9e-05
+2026-11-29 12:41:27 - recall: 0.92727
+2026-11-29 12:41:27 - fpr: 0.4034748
+2026-11-29 12:41:27 - fscore: 0.00018
+2026-11-29 12:41:27 - ap: 0.00575
+2026-11-29 12:41:27 - accuracy: 0.59654
+2026-11-29 12:41:27 - balanced_acc: 0.7619
+2026-11-29 12:41:27 - auc: 0.93369
+2026-11-29 12:41:27 - lr(+): 2.29822
+2026-11-29 12:41:27 - dor: 18.85049
+2026-11-29 12:41:27 - mcc: nan
+2026-11-29 12:41:27 - tp: 51
+2026-11-29 12:41:27 - fp: 557287
+2026-11-29 12:41:27 - tn: 823932
+2026-11-29 12:41:27 - fn: 4
+2026-11-29 12:41:27 - precision@10: 0.0
+2026-11-29 12:41:27 - recall@10: 0.0
+2026-11-29 12:41:27 - ap@10: 0.0
+2026-11-29 12:41:27 - precision@50: 0.02
+2026-11-29 12:41:27 - recall@50: 0.01818
+2026-11-29 12:41:27 - ap@50: 0.00095
+2026-11-29 12:41:27 - precision@100: 0.04
+2026-11-29 12:41:27 - recall@100: 0.07273
+2026-11-29 12:41:27 - ap@100: 0.00295
+2026-11-29 12:41:27 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 12:41:27 - percent_detected_attacks: 1.0
+2026-11-29 12:41:27 - fps_if_all_attacks_detected: 20
+2026-11-29 12:41:27 - tps_if_all_attacks_detected: 0
+2026-11-29 12:41:27 - precision_if_all_attacks_detected: 0.0
+2026-11-29 12:41:27 - recall_if_all_attacks_detected: 0.0
+2026-11-29 12:41:27 - adp_score: 0.048
+2026-11-29 12:41:27 - threshold: 26.395030573809176
+2026-11-29 12:41:27 - discrim_score_att_0: -0.0384
+2026-11-29 12:41:27 - discrimination: -0.0384
+2026-11-29 12:41:27 - discrim_tp_att_0: 0
+2026-11-29 12:41:27 - discrim_tp_att_sum: 0
+2026-11-29 12:41:27 - tp_att_0: 0
+2026-11-29 12:41:27 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_0.pkl
+2026-11-29 12:41:27 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_0.svg
+2026-11-29 12:41:27 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_0
+
+2026-11-29 12:41:27 - [@model_epoch_1] - Test Evaluation
+2026-11-29 12:41:40 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_1...
+2026-11-29 12:41:43 - Thresholds: MEAN=18.274, STD=5.708, MAX=97.673, 90 Percentile=23.900
+2026-11-29 12:41:43 - Threshold: 18.274
+2026-11-29 12:41:43 - Compute labels...
+2026-11-29 12:43:11 - Analysis of malicious nodes:
+2026-11-29 12:43:11 - -> Malicious node 50632  : loss=42.149 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 12:43:11 - -> Malicious node 50665  : loss=55.572 | is TP: ✅ None
+2026-11-29 12:43:12 - -> Malicious node 81878  : loss=16.923 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 12:43:12 - -> Malicious node 9141   : loss=42.149 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 12:43:12 - -> Malicious node 9144   : loss=85.252 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:43:12 - -> Malicious node 9148   : loss=91.816 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 9155   : loss=73.878 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 9630   : loss=83.989 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 9633   : loss=49.474 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 12:43:12 - -> Malicious node 9709   : loss=58.627 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 9711   : loss=45.504 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9720   : loss=44.759 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9727   : loss=40.763 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:43:12 - -> Malicious node 9729   : loss=44.700 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9732   : loss=48.538 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9736   : loss=18.934 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9747   : loss=80.449 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9751   : loss=18.934 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9754   : loss=42.239 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9759   : loss=40.633 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 1342545: loss=44.759 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1343185: loss=44.759 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 9670   : loss=58.627 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 12:43:12 - -> Malicious node 9774   : loss=45.226 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9782   : loss=37.595 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9790   : loss=22.500 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9840   : loss=45.226 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9855   : loss=38.310 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9859   : loss=45.226 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9874   : loss=39.609 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 1345310: loss=49.139 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1345733: loss=49.139 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1346058: loss=49.139 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1349080: loss=53.970 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 9878   : loss=29.278 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9884   : loss=31.788 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9897   : loss=36.069 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:43:12 - -> Malicious node 9904   : loss=32.843 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 1351758: loss=36.069 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1352699: loss=39.944 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1335097: loss=31.473 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 12:43:12 - -> Malicious node 1335120: loss=16.055 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 12:43:12 - -> Malicious node 10205  : loss=35.695 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:43:12 - -> Malicious node 10397  : loss=56.379 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:43:12 - -> Malicious node 9662   : loss=49.108 | is TP: ✅ sc.exe
+2026-11-29 12:43:12 - -> Malicious node 10645  : loss=15.875 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:43:12 - -> Malicious node 10646  : loss=15.875 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 12:43:12 - -> Malicious node 10655  : loss=48.643 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:43:12 - -> Malicious node 10658  : loss=82.555 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:43:12 - -> Malicious node 10682  : loss=51.991 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:43:12 - -> Malicious node 10694  : loss=54.633 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 12:43:12 - -> Malicious node 10736  : loss=31.440 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:43:12 - -> Malicious node 1418296: loss=23.742 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 12:43:12 - -> Malicious node 1418304: loss=15.875 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 12:43:12 - -> Malicious node 10740  : loss=32.020 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:43:12 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 12:45:10 - TPs per attack:
+2026-11-29 12:45:10 - attack 0: 50
+2026-11-29 12:45:44 - [@model_epoch_1] - Stats
+2026-11-29 12:45:44 - precision: 0.00011
+2026-11-29 12:45:44 - recall: 0.90909
+2026-11-29 12:45:44 - fpr: 0.3395175
+2026-11-29 12:45:44 - fscore: 0.00021
+2026-11-29 12:45:44 - ap: 0.00771
+2026-11-29 12:45:44 - accuracy: 0.66049
+2026-11-29 12:45:44 - balanced_acc: 0.78479
+2026-11-29 12:45:44 - auc: 0.92994
+2026-11-29 12:45:44 - lr(+): 2.6776
+2026-11-29 12:45:44 - dor: 19.45356
+2026-11-29 12:45:44 - mcc: nan
+2026-11-29 12:45:44 - tp: 50
+2026-11-29 12:45:44 - fp: 468948
+2026-11-29 12:45:44 - tn: 912271
+2026-11-29 12:45:44 - fn: 5
+2026-11-29 12:45:44 - precision@10: 0.0
+2026-11-29 12:45:44 - recall@10: 0.0
+2026-11-29 12:45:44 - ap@10: 0.0
+2026-11-29 12:45:44 - precision@50: 0.06
+2026-11-29 12:45:44 - recall@50: 0.05455
+2026-11-29 12:45:44 - ap@50: 0.00323
+2026-11-29 12:45:44 - precision@100: 0.05
+2026-11-29 12:45:44 - recall@100: 0.09091
+2026-11-29 12:45:44 - ap@100: 0.00545
+2026-11-29 12:45:44 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 12:45:44 - percent_detected_attacks: 1.0
+2026-11-29 12:45:44 - fps_if_all_attacks_detected: 18
+2026-11-29 12:45:44 - tps_if_all_attacks_detected: 0
+2026-11-29 12:45:44 - precision_if_all_attacks_detected: 0.0
+2026-11-29 12:45:44 - recall_if_all_attacks_detected: 0.0
+2026-11-29 12:45:44 - adp_score: 0.074
+2026-11-29 12:45:44 - threshold: 18.273792876671077
+2026-11-29 12:45:44 - discrim_score_att_0: -0.0553
+2026-11-29 12:45:44 - discrimination: -0.0553
+2026-11-29 12:45:44 - discrim_tp_att_0: 0
+2026-11-29 12:45:44 - discrim_tp_att_sum: 0
+2026-11-29 12:45:44 - tp_att_0: 0
+2026-11-29 12:45:44 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_1.pkl
+2026-11-29 12:45:44 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_1.svg
+2026-11-29 12:45:44 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_1
+
+2026-11-29 12:45:44 - [@model_epoch_3] - Test Evaluation
+2026-11-29 12:45:57 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_3...
+2026-11-29 12:46:00 - Thresholds: MEAN=21.590, STD=4.760, MAX=91.328, 90 Percentile=26.049
+2026-11-29 12:46:00 - Threshold: 21.590
+2026-11-29 12:46:00 - Compute labels...
+2026-11-29 12:47:25 - Analysis of malicious nodes:
+2026-11-29 12:47:25 - -> Malicious node 50632  : loss=43.341 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 12:47:25 - -> Malicious node 50665  : loss=56.840 | is TP: ✅ None
+2026-11-29 12:47:26 - -> Malicious node 81878  : loss=20.504 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 12:47:26 - -> Malicious node 9141   : loss=43.341 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 12:47:26 - -> Malicious node 9144   : loss=78.171 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:47:26 - -> Malicious node 9148   : loss=84.313 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 9155   : loss=74.452 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 9630   : loss=77.065 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 9633   : loss=44.490 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 12:47:26 - -> Malicious node 9709   : loss=57.220 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 9711   : loss=40.975 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9720   : loss=42.585 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9727   : loss=34.348 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:47:26 - -> Malicious node 9729   : loss=41.489 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9732   : loss=43.668 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9736   : loss=22.076 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9747   : loss=82.500 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9751   : loss=22.076 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9754   : loss=37.153 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9759   : loss=38.679 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 1342545: loss=42.585 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1343185: loss=42.585 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 9670   : loss=53.423 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 12:47:26 - -> Malicious node 9774   : loss=38.885 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9782   : loss=36.647 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9790   : loss=25.214 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9840   : loss=38.885 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9855   : loss=39.068 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9859   : loss=38.885 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9874   : loss=39.137 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 1345310: loss=46.974 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1345733: loss=46.974 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1346058: loss=46.974 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1349080: loss=48.081 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 9878   : loss=29.709 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9884   : loss=29.154 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9897   : loss=29.649 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:47:26 - -> Malicious node 9904   : loss=32.516 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 1351758: loss=29.649 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1352699: loss=37.808 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1335097: loss=29.098 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 12:47:26 - -> Malicious node 1335120: loss=19.852 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 12:47:26 - -> Malicious node 10205  : loss=29.247 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:47:26 - -> Malicious node 10397  : loss=57.023 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:47:26 - -> Malicious node 9662   : loss=43.809 | is TP: ✅ sc.exe
+2026-11-29 12:47:26 - -> Malicious node 10645  : loss=19.891 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:47:26 - -> Malicious node 10646  : loss=19.891 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 12:47:26 - -> Malicious node 10655  : loss=43.655 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:47:26 - -> Malicious node 10658  : loss=75.443 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:47:26 - -> Malicious node 10682  : loss=48.836 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:47:26 - -> Malicious node 10694  : loss=50.749 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 12:47:26 - -> Malicious node 10736  : loss=27.886 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:47:26 - -> Malicious node 1418296: loss=24.605 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 12:47:26 - -> Malicious node 1418304: loss=19.891 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 12:47:26 - -> Malicious node 10740  : loss=25.608 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:47:26 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 12:49:22 - TPs per attack:
+2026-11-29 12:49:22 - attack 0: 50
+2026-11-29 12:49:53 - [@model_epoch_3] - Stats
+2026-11-29 12:49:53 - precision: 0.00011
+2026-11-29 12:49:53 - recall: 0.90909
+2026-11-29 12:49:53 - fpr: 0.3360213
+2026-11-29 12:49:53 - fscore: 0.00022
+2026-11-29 12:49:53 - ap: 0.00666
+2026-11-29 12:49:53 - accuracy: 0.66399
+2026-11-29 12:49:53 - balanced_acc: 0.78653
+2026-11-29 12:49:53 - auc: 0.91682
+2026-11-29 12:49:53 - lr(+): 2.70546
+2026-11-29 12:49:53 - dor: 19.76002
+2026-11-29 12:49:53 - mcc: nan
+2026-11-29 12:49:53 - tp: 50
+2026-11-29 12:49:53 - fp: 464119
+2026-11-29 12:49:53 - tn: 917100
+2026-11-29 12:49:53 - fn: 5
+2026-11-29 12:49:53 - precision@10: 0.0
+2026-11-29 12:49:53 - recall@10: 0.0
+2026-11-29 12:49:53 - ap@10: 0.0
+2026-11-29 12:49:53 - precision@50: 0.04
+2026-11-29 12:49:53 - recall@50: 0.03636
+2026-11-29 12:49:53 - ap@50: 0.00239
+2026-11-29 12:49:53 - precision@100: 0.04
+2026-11-29 12:49:53 - recall@100: 0.07273
+2026-11-29 12:49:53 - ap@100: 0.004
+2026-11-29 12:49:53 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 12:49:53 - percent_detected_attacks: 1.0
+2026-11-29 12:49:53 - fps_if_all_attacks_detected: 18
+2026-11-29 12:49:53 - tps_if_all_attacks_detected: 0
+2026-11-29 12:49:53 - precision_if_all_attacks_detected: 0.0
+2026-11-29 12:49:53 - recall_if_all_attacks_detected: 0.0
+2026-11-29 12:49:53 - adp_score: 0.069
+2026-11-29 12:49:53 - threshold: 21.589716281278477
+2026-11-29 12:49:53 - discrim_score_att_0: -0.0632
+2026-11-29 12:49:53 - discrimination: -0.0632
+2026-11-29 12:49:53 - discrim_tp_att_0: 0
+2026-11-29 12:49:53 - discrim_tp_att_sum: 0
+2026-11-29 12:49:53 - tp_att_0: 0
+2026-11-29 12:49:53 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_3.pkl
+2026-11-29 12:49:53 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_3.svg
+2026-11-29 12:49:53 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_3
+
+2026-11-29 12:49:53 - [@model_epoch_5] - Test Evaluation
+2026-11-29 12:50:05 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_5...
+2026-11-29 12:50:07 - Thresholds: MEAN=22.617, STD=4.038, MAX=79.684, 90 Percentile=26.053
+2026-11-29 12:50:07 - Threshold: 22.617
+2026-11-29 12:50:07 - Compute labels...
+2026-11-29 12:51:31 - Analysis of malicious nodes:
+2026-11-29 12:51:31 - -> Malicious node 50632  : loss=39.843 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 12:51:31 - -> Malicious node 50665  : loss=52.019 | is TP: ✅ None
+2026-11-29 12:51:32 - -> Malicious node 81878  : loss=21.713 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 12:51:32 - -> Malicious node 9141   : loss=39.843 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 12:51:32 - -> Malicious node 9144   : loss=72.025 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:51:32 - -> Malicious node 9148   : loss=73.761 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 9155   : loss=65.234 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 9630   : loss=68.016 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 9633   : loss=38.916 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 12:51:32 - -> Malicious node 9709   : loss=51.616 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 9711   : loss=35.849 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9720   : loss=37.408 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9727   : loss=29.174 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:51:32 - -> Malicious node 9729   : loss=36.255 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9732   : loss=38.446 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9736   : loss=22.610 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9747   : loss=74.354 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9751   : loss=22.610 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9754   : loss=32.249 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9759   : loss=33.568 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 1342545: loss=37.408 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1343185: loss=37.408 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 9670   : loss=46.548 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 12:51:32 - -> Malicious node 9774   : loss=33.528 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9782   : loss=33.060 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9790   : loss=25.415 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9840   : loss=33.528 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9855   : loss=35.594 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9859   : loss=33.528 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9874   : loss=35.530 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 1345310: loss=41.434 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1345733: loss=41.434 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1346058: loss=41.434 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1349080: loss=42.160 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 9878   : loss=26.758 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9884   : loss=25.221 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9897   : loss=24.872 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:51:32 - -> Malicious node 9904   : loss=29.146 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 1351758: loss=24.872 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1352699: loss=33.147 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1335097: loss=25.619 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 12:51:32 - -> Malicious node 1335120: loss=21.036 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 12:51:32 - -> Malicious node 10205  : loss=24.557 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:51:32 - -> Malicious node 10397  : loss=51.856 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:51:32 - -> Malicious node 9662   : loss=38.128 | is TP: ✅ sc.exe
+2026-11-29 12:51:32 - -> Malicious node 10645  : loss=21.474 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:51:32 - -> Malicious node 10646  : loss=21.474 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 12:51:32 - -> Malicious node 10655  : loss=38.283 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:51:32 - -> Malicious node 10658  : loss=66.547 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:51:32 - -> Malicious node 10682  : loss=44.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:51:32 - -> Malicious node 10694  : loss=45.120 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 12:51:32 - -> Malicious node 10736  : loss=23.914 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:51:32 - -> Malicious node 1418296: loss=23.207 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 12:51:32 - -> Malicious node 1418304: loss=21.474 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 12:51:32 - -> Malicious node 10740  : loss=21.374 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:51:32 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 12:53:29 - TPs per attack:
+2026-11-29 12:53:29 - attack 0: 47
+2026-11-29 12:54:02 - [@model_epoch_5] - Stats
+2026-11-29 12:54:02 - precision: 0.0001
+2026-11-29 12:54:02 - recall: 0.85455
+2026-11-29 12:54:02 - fpr: 0.3328509
+2026-11-29 12:54:02 - fscore: 0.0002
+2026-11-29 12:54:02 - ap: 0.00662
+2026-11-29 12:54:02 - accuracy: 0.66716
+2026-11-29 12:54:02 - balanced_acc: 0.76085
+2026-11-29 12:54:02 - auc: 0.89054
+2026-11-29 12:54:02 - lr(+): 2.56735
+2026-11-29 12:54:02 - dor: 11.77555
+2026-11-29 12:54:02 - mcc: nan
+2026-11-29 12:54:02 - tp: 47
+2026-11-29 12:54:02 - fp: 459740
+2026-11-29 12:54:02 - tn: 921479
+2026-11-29 12:54:02 - fn: 8
+2026-11-29 12:54:02 - precision@10: 0.0
+2026-11-29 12:54:02 - recall@10: 0.0
+2026-11-29 12:54:02 - ap@10: 0.0
+2026-11-29 12:54:02 - precision@50: 0.06
+2026-11-29 12:54:02 - recall@50: 0.05455
+2026-11-29 12:54:02 - ap@50: 0.00402
+2026-11-29 12:54:02 - precision@100: 0.04
+2026-11-29 12:54:02 - recall@100: 0.07273
+2026-11-29 12:54:02 - ap@100: 0.00449
+2026-11-29 12:54:02 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 12:54:02 - percent_detected_attacks: 1.0
+2026-11-29 12:54:02 - fps_if_all_attacks_detected: 17
+2026-11-29 12:54:02 - tps_if_all_attacks_detected: 0
+2026-11-29 12:54:02 - precision_if_all_attacks_detected: 0.0
+2026-11-29 12:54:02 - recall_if_all_attacks_detected: 0.0
+2026-11-29 12:54:02 - adp_score: 0.077
+2026-11-29 12:54:02 - threshold: 22.617137306835463
+2026-11-29 12:54:02 - discrim_score_att_0: -0.0541
+2026-11-29 12:54:02 - discrimination: -0.0541
+2026-11-29 12:54:02 - discrim_tp_att_0: 0
+2026-11-29 12:54:02 - discrim_tp_att_sum: 0
+2026-11-29 12:54:02 - tp_att_0: 0
+2026-11-29 12:54:02 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_5.pkl
+2026-11-29 12:54:02 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_5.svg
+2026-11-29 12:54:02 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_5
+
+2026-11-29 12:54:02 - [@model_epoch_7] - Test Evaluation
+2026-11-29 12:54:15 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_7...
+2026-11-29 12:54:17 - Thresholds: MEAN=24.101, STD=3.743, MAX=76.482, 90 Percentile=27.753
+2026-11-29 12:54:17 - Threshold: 24.101
+2026-11-29 12:54:17 - Compute labels...
+2026-11-29 12:55:46 - Analysis of malicious nodes:
+2026-11-29 12:55:46 - -> Malicious node 50632  : loss=41.586 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 12:55:46 - -> Malicious node 50665  : loss=51.753 | is TP: ✅ None
+2026-11-29 12:55:47 - -> Malicious node 81878  : loss=23.362 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 12:55:47 - -> Malicious node 9141   : loss=41.586 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 12:55:47 - -> Malicious node 9144   : loss=76.083 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:55:47 - -> Malicious node 9148   : loss=76.469 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:47 - -> Malicious node 9155   : loss=60.701 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:48 - -> Malicious node 9630   : loss=59.726 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:48 - -> Malicious node 9633   : loss=34.571 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 12:55:48 - -> Malicious node 9709   : loss=51.063 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:48 - -> Malicious node 9711   : loss=33.390 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9720   : loss=34.573 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9727   : loss=28.544 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:55:48 - -> Malicious node 9729   : loss=33.673 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9732   : loss=34.062 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9736   : loss=24.520 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9747   : loss=68.669 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9751   : loss=24.520 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9754   : loss=30.748 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9759   : loss=31.513 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 1342545: loss=34.573 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1343185: loss=34.573 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 9670   : loss=42.055 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 12:55:48 - -> Malicious node 9774   : loss=32.961 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9782   : loss=32.312 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9790   : loss=27.358 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9840   : loss=32.961 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9855   : loss=34.416 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9859   : loss=32.961 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9874   : loss=34.048 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 1345310: loss=38.631 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1345733: loss=38.631 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1346058: loss=38.631 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1349080: loss=39.304 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 9878   : loss=25.418 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9884   : loss=23.830 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9897   : loss=24.276 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 12:55:48 - -> Malicious node 9904   : loss=28.350 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:48 - -> Malicious node 1351758: loss=24.276 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1352699: loss=30.328 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1335097: loss=25.190 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 12:55:48 - -> Malicious node 1335120: loss=22.861 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 12:55:48 - -> Malicious node 10205  : loss=24.011 | is TP: ❌ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:55:48 - -> Malicious node 10397  : loss=51.368 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:55:48 - -> Malicious node 9662   : loss=33.825 | is TP: ✅ sc.exe
+2026-11-29 12:55:48 - -> Malicious node 10645  : loss=23.287 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:55:48 - -> Malicious node 10646  : loss=23.287 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 12:55:48 - -> Malicious node 10655  : loss=33.959 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 12:55:48 - -> Malicious node 10658  : loss=58.390 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 12:55:48 - -> Malicious node 10682  : loss=39.702 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 12:55:48 - -> Malicious node 10694  : loss=40.595 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 12:55:48 - -> Malicious node 10736  : loss=22.777 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:55:48 - -> Malicious node 1418296: loss=22.972 | is TP: ❌ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 12:55:48 - -> Malicious node 1418304: loss=23.287 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 12:55:48 - -> Malicious node 10740  : loss=20.948 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 12:55:48 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 12:57:45 - TPs per attack:
+2026-11-29 12:57:45 - attack 0: 45
+2026-11-29 12:58:19 - [@model_epoch_7] - Stats
+2026-11-29 12:58:19 - precision: 9e-05
+2026-11-29 12:58:19 - recall: 0.81818
+2026-11-29 12:58:19 - fpr: 0.365601
+2026-11-29 12:58:19 - fscore: 0.00018
+2026-11-29 12:58:19 - ap: 0.02107
+2026-11-29 12:58:19 - accuracy: 0.63441
+2026-11-29 12:58:19 - balanced_acc: 0.72629
+2026-11-29 12:58:19 - auc: 0.84795
+2026-11-29 12:58:19 - lr(+): 2.23791
+2026-11-29 12:58:19 - dor: 7.8085
+2026-11-29 12:58:19 - mcc: nan
+2026-11-29 12:58:19 - tp: 45
+2026-11-29 12:58:19 - fp: 504975
+2026-11-29 12:58:19 - tn: 876244
+2026-11-29 12:58:19 - fn: 10
+2026-11-29 12:58:19 - precision@10: 0.2
+2026-11-29 12:58:19 - recall@10: 0.03636
+2026-11-29 12:58:19 - ap@10: 0.09
+2026-11-29 12:58:19 - precision@50: 0.06
+2026-11-29 12:58:19 - recall@50: 0.05455
+2026-11-29 12:58:19 - ap@50: 0.02086
+2026-11-29 12:58:19 - precision@100: 0.03
+2026-11-29 12:58:19 - recall@100: 0.05455
+2026-11-29 12:58:19 - ap@100: 0.01896
+2026-11-29 12:58:19 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 12:58:19 - percent_detected_attacks: 1.0
+2026-11-29 12:58:19 - fps_if_all_attacks_detected: 1
+2026-11-29 12:58:19 - tps_if_all_attacks_detected: 0
+2026-11-29 12:58:19 - precision_if_all_attacks_detected: 0.0
+2026-11-29 12:58:19 - recall_if_all_attacks_detected: 0.0
+2026-11-29 12:58:19 - adp_score: 0.5
+2026-11-29 12:58:19 - threshold: 24.100818046136567
+2026-11-29 12:58:19 - discrim_score_att_0: 0.0577
+2026-11-29 12:58:19 - discrimination: 0.0577
+2026-11-29 12:58:19 - discrim_tp_att_0: 2
+2026-11-29 12:58:19 - discrim_tp_att_sum: 2
+2026-11-29 12:58:19 - tp_att_0: 0
+2026-11-29 12:58:19 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_7.pkl
+2026-11-29 12:58:19 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_7.svg
+2026-11-29 12:58:19 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_7
+
+2026-11-29 12:58:19 - [@model_epoch_9] - Test Evaluation
+2026-11-29 12:58:32 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_9...
+2026-11-29 12:58:35 - Thresholds: MEAN=25.386, STD=3.074, MAX=73.841, 90 Percentile=28.006
+2026-11-29 12:58:35 - Threshold: 25.386
+2026-11-29 12:58:35 - Compute labels...
+2026-11-29 13:00:05 - Analysis of malicious nodes:
+2026-11-29 13:00:05 - -> Malicious node 50632  : loss=40.652 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 13:00:05 - -> Malicious node 50665  : loss=49.378 | is TP: ✅ None
+2026-11-29 13:00:06 - -> Malicious node 81878  : loss=24.832 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 13:00:06 - -> Malicious node 9141   : loss=40.652 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 13:00:06 - -> Malicious node 9144   : loss=73.465 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:00:06 - -> Malicious node 9148   : loss=73.819 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 9155   : loss=57.751 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 9630   : loss=57.163 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 9633   : loss=32.900 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 13:00:06 - -> Malicious node 9709   : loss=48.829 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 9711   : loss=33.222 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9720   : loss=33.293 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9727   : loss=28.037 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:00:06 - -> Malicious node 9729   : loss=33.051 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9732   : loss=33.222 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9736   : loss=25.560 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9747   : loss=65.819 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9751   : loss=25.560 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9754   : loss=30.746 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9759   : loss=30.523 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 1342545: loss=33.293 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1343185: loss=33.293 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 9670   : loss=39.995 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 13:00:06 - -> Malicious node 9774   : loss=32.110 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9782   : loss=31.109 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9790   : loss=27.864 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9840   : loss=32.110 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9855   : loss=32.858 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9859   : loss=32.110 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9874   : loss=32.765 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 1345310: loss=37.138 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1345733: loss=37.138 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1346058: loss=37.138 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1349080: loss=38.576 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 9878   : loss=24.583 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9884   : loss=23.391 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9897   : loss=24.152 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:00:06 - -> Malicious node 9904   : loss=27.410 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 1351758: loss=24.152 | is TP: ❌ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1352699: loss=29.337 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1335097: loss=24.642 | is TP: ❌ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 13:00:06 - -> Malicious node 1335120: loss=24.311 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 13:00:06 - -> Malicious node 10205  : loss=23.889 | is TP: ❌ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:00:06 - -> Malicious node 10397  : loss=49.074 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:00:06 - -> Malicious node 9662   : loss=32.109 | is TP: ✅ sc.exe
+2026-11-29 13:00:06 - -> Malicious node 10645  : loss=24.678 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:00:06 - -> Malicious node 10646  : loss=24.678 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 13:00:06 - -> Malicious node 10655  : loss=32.251 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:00:06 - -> Malicious node 10658  : loss=55.890 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:00:06 - -> Malicious node 10682  : loss=38.129 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:00:06 - -> Malicious node 10694  : loss=39.375 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 13:00:06 - -> Malicious node 10736  : loss=22.785 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 13:00:06 - -> Malicious node 1418296: loss=22.508 | is TP: ❌ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 13:00:06 - -> Malicious node 1418304: loss=24.678 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 13:00:06 - -> Malicious node 10740  : loss=21.229 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 13:00:06 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 13:01:54 - TPs per attack:
+2026-11-29 13:01:54 - attack 0: 41
+2026-11-29 13:02:29 - [@model_epoch_9] - Stats
+2026-11-29 13:02:29 - precision: 8e-05
+2026-11-29 13:02:29 - recall: 0.74545
+2026-11-29 13:02:29 - fpr: 0.3551428
+2026-11-29 13:02:29 - fscore: 0.00017
+2026-11-29 13:02:29 - ap: 0.02111
+2026-11-29 13:02:29 - accuracy: 0.64486
+2026-11-29 13:02:29 - balanced_acc: 0.69516
+2026-11-29 13:02:29 - auc: 0.78518
+2026-11-29 13:02:29 - lr(+): 2.09903
+2026-11-29 13:02:29 - dor: 5.31761
+2026-11-29 13:02:29 - mcc: nan
+2026-11-29 13:02:29 - tp: 41
+2026-11-29 13:02:29 - fp: 490530
+2026-11-29 13:02:29 - tn: 890689
+2026-11-29 13:02:29 - fn: 14
+2026-11-29 13:02:29 - precision@10: 0.2
+2026-11-29 13:02:29 - recall@10: 0.03636
+2026-11-29 13:02:29 - ap@10: 0.09
+2026-11-29 13:02:29 - precision@50: 0.06
+2026-11-29 13:02:29 - recall@50: 0.05455
+2026-11-29 13:02:29 - ap@50: 0.02153
+2026-11-29 13:02:29 - precision@100: 0.03
+2026-11-29 13:02:29 - recall@100: 0.05455
+2026-11-29 13:02:29 - ap@100: 0.01957
+2026-11-29 13:02:29 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 13:02:29 - percent_detected_attacks: 1.0
+2026-11-29 13:02:29 - fps_if_all_attacks_detected: 1
+2026-11-29 13:02:29 - tps_if_all_attacks_detected: 0
+2026-11-29 13:02:29 - precision_if_all_attacks_detected: 0.0
+2026-11-29 13:02:29 - recall_if_all_attacks_detected: 0.0
+2026-11-29 13:02:29 - adp_score: 0.5
+2026-11-29 13:02:29 - threshold: 25.385574196117183
+2026-11-29 13:02:29 - discrim_score_att_0: 0.0649
+2026-11-29 13:02:29 - discrimination: 0.0649
+2026-11-29 13:02:29 - discrim_tp_att_0: 2
+2026-11-29 13:02:29 - discrim_tp_att_sum: 2
+2026-11-29 13:02:29 - tp_att_0: 0
+2026-11-29 13:02:29 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_9.pkl
+2026-11-29 13:02:29 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_9.svg
+2026-11-29 13:02:29 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_9
+
+2026-11-29 13:02:29 - [@model_epoch_11] - Test Evaluation
+2026-11-29 13:02:42 - Loading data from /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/edge_losses/test/model_epoch_11...
+2026-11-29 13:02:44 - Thresholds: MEAN=27.031, STD=2.835, MAX=74.900, 90 Percentile=29.299
+2026-11-29 13:02:44 - Threshold: 27.031
+2026-11-29 13:02:44 - Compute labels...
+2026-11-29 13:04:16 - Analysis of malicious nodes:
+2026-11-29 13:04:16 - -> Malicious node 50632  : loss=42.251 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-11-29 13:04:16 - -> Malicious node 50665  : loss=50.409 | is TP: ✅ None
+2026-11-29 13:04:17 - -> Malicious node 81878  : loss=26.644 | is TP: ❌ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-11-29 13:04:17 - -> Malicious node 9141   : loss=42.251 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-11-29 13:04:17 - -> Malicious node 9144   : loss=73.885 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:04:17 - -> Malicious node 9148   : loss=74.900 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 9155   : loss=57.457 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 9630   : loss=54.363 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 9633   : loss=31.920 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-11-29 13:04:17 - -> Malicious node 9709   : loss=50.077 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 9711   : loss=33.910 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9720   : loss=33.709 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9727   : loss=29.002 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:04:17 - -> Malicious node 9729   : loss=33.681 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9732   : loss=33.910 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9736   : loss=27.561 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9747   : loss=65.383 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9751   : loss=27.561 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9754   : loss=31.546 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9759   : loss=31.278 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 1342545: loss=33.709 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1343185: loss=33.709 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 9670   : loss=39.487 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-11-29 13:04:17 - -> Malicious node 9774   : loss=33.078 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9782   : loss=32.459 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9790   : loss=29.632 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9840   : loss=33.078 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9855   : loss=34.111 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9859   : loss=33.078 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9874   : loss=33.897 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 1345310: loss=37.603 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1345733: loss=37.603 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1346058: loss=37.603 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1349080: loss=38.754 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 9878   : loss=26.119 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9884   : loss=24.794 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9897   : loss=25.004 | is TP: ❌ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-11-29 13:04:17 - -> Malicious node 9904   : loss=28.723 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 1351758: loss=25.004 | is TP: ❌ 142.20.56.52:49882->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1352699: loss=29.704 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1335097: loss=26.382 | is TP: ❌ 142.20.56.52:49803->53.192.68.50:8080
+2026-11-29 13:04:17 - -> Malicious node 1335120: loss=26.277 | is TP: ❌ 53.192.68.50:8080->142.20.56.52:49803
+2026-11-29 13:04:17 - -> Malicious node 10205  : loss=24.671 | is TP: ❌ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:04:17 - -> Malicious node 10397  : loss=50.281 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:04:17 - -> Malicious node 9662   : loss=31.315 | is TP: ✅ sc.exe
+2026-11-29 13:04:17 - -> Malicious node 10645  : loss=26.503 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:04:17 - -> Malicious node 10646  : loss=26.503 | is TP: ❌ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-11-29 13:04:17 - -> Malicious node 10655  : loss=31.166 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-11-29 13:04:17 - -> Malicious node 10658  : loss=53.122 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-11-29 13:04:17 - -> Malicious node 10682  : loss=37.277 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-11-29 13:04:17 - -> Malicious node 10694  : loss=38.672 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-11-29 13:04:17 - -> Malicious node 10736  : loss=23.833 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 13:04:17 - -> Malicious node 1418296: loss=23.821 | is TP: ❌ 142.20.56.52:50254->53.192.68.50:8000
+2026-11-29 13:04:17 - -> Malicious node 1418304: loss=26.503 | is TP: ❌ 53.192.68.50:8000->142.20.56.52:50253
+2026-11-29 13:04:17 - -> Malicious node 10740  : loss=21.747 | is TP: ❌ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-11-29 13:04:17 - Saving figures to /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: overflow encountered in scalar multiply
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:156: RuntimeWarning: invalid value encountered in power
+  denominator = ((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)) ** 0.5
+2026-11-29 13:06:07 - TPs per attack:
+2026-11-29 13:06:07 - attack 0: 41
+2026-11-29 13:06:42 - [@model_epoch_11] - Stats
+2026-11-29 13:06:42 - precision: 8e-05
+2026-11-29 13:06:42 - recall: 0.74545
+2026-11-29 13:06:42 - fpr: 0.3623024
+2026-11-29 13:06:42 - fscore: 0.00016
+2026-11-29 13:06:42 - ap: 0.03234
+2026-11-29 13:06:42 - accuracy: 0.6377
+2026-11-29 13:06:42 - balanced_acc: 0.69158
+2026-11-29 13:06:42 - auc: 0.7693
+2026-11-29 13:06:42 - lr(+): 2.05755
+2026-11-29 13:06:42 - dor: 5.15465
+2026-11-29 13:06:42 - mcc: nan
+2026-11-29 13:06:42 - tp: 41
+2026-11-29 13:06:42 - fp: 500419
+2026-11-29 13:06:42 - tn: 880800
+2026-11-29 13:06:42 - fn: 14
+2026-11-29 13:06:42 - precision@10: 0.3
+2026-11-29 13:06:42 - recall@10: 0.05455
+2026-11-29 13:06:42 - ap@10: 0.17333
+2026-11-29 13:06:42 - precision@50: 0.06
+2026-11-29 13:06:42 - recall@50: 0.05455
+2026-11-29 13:06:42 - ap@50: 0.03467
+2026-11-29 13:06:42 - precision@100: 0.03
+2026-11-29 13:06:42 - recall@100: 0.05455
+2026-11-29 13:06:42 - ap@100: 0.03152
+2026-11-29 13:06:42 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 13:06:42 - percent_detected_attacks: 1.0
+2026-11-29 13:06:42 - fps_if_all_attacks_detected: 0
+2026-11-29 13:06:42 - tps_if_all_attacks_detected: 0
+2026-11-29 13:06:42 - precision_if_all_attacks_detected: 0.0
+2026-11-29 13:06:42 - recall_if_all_attacks_detected: 0.0
+2026-11-29 13:06:42 - adp_score: 1.0
+2026-11-29 13:06:42 - threshold: 27.031309319848543
+2026-11-29 13:06:42 - discrim_score_att_0: 0.0907
+2026-11-29 13:06:42 - discrimination: 0.0907
+2026-11-29 13:06:42 - tps_0: ['/Device/HarddiskVolume1/Windows/system32/svchost.exe-None9148']
+2026-11-29 13:06:42 - discrim_tp_att_0: 2
+2026-11-29 13:06:42 - discrim_tp_att_sum: 2
+2026-11-29 13:06:42 - tp_att_0: 0
+2026-11-29 13:06:42 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-29 13:06:42 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_11.svg
+2026-11-29 13:06:42 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_11
+
+2026-11-29 13:06:42 - Best epoch (11) stats:
+2026-11-29 13:06:42 - precision: 8e-05
+2026-11-29 13:06:42 - recall: 0.74545
+2026-11-29 13:06:42 - fpr: 0.3623024
+2026-11-29 13:06:42 - fscore: 0.00016
+2026-11-29 13:06:42 - ap: 0.03234
+2026-11-29 13:06:42 - accuracy: 0.6377
+2026-11-29 13:06:42 - balanced_acc: 0.69158
+2026-11-29 13:06:42 - auc: 0.7693
+2026-11-29 13:06:42 - lr(+): 2.05755
+2026-11-29 13:06:42 - dor: 5.15465
+2026-11-29 13:06:42 - mcc: nan
+2026-11-29 13:06:42 - tp: 41
+2026-11-29 13:06:42 - fp: 500419
+2026-11-29 13:06:42 - tn: 880800
+2026-11-29 13:06:42 - fn: 14
+2026-11-29 13:06:42 - precision@10: 0.3
+2026-11-29 13:06:42 - recall@10: 0.05455
+2026-11-29 13:06:42 - ap@10: 0.17333
+2026-11-29 13:06:42 - precision@50: 0.06
+2026-11-29 13:06:42 - recall@50: 0.05455
+2026-11-29 13:06:42 - ap@50: 0.03467
+2026-11-29 13:06:42 - precision@100: 0.03
+2026-11-29 13:06:42 - recall@100: 0.05455
+2026-11-29 13:06:42 - ap@100: 0.03152
+2026-11-29 13:06:42 - fp_in_malicious_tw_ratio: 0.0
+2026-11-29 13:06:42 - percent_detected_attacks: 1.0
+2026-11-29 13:06:42 - fps_if_all_attacks_detected: 0
+2026-11-29 13:06:42 - tps_if_all_attacks_detected: 0
+2026-11-29 13:06:42 - precision_if_all_attacks_detected: 0.0
+2026-11-29 13:06:42 - recall_if_all_attacks_detected: 0.0
+2026-11-29 13:06:42 - adp_score: 1.0
+2026-11-29 13:06:42 - threshold: 27.031309319848543
+2026-11-29 13:06:42 - discrim_score_att_0: 0.0907
+2026-11-29 13:06:42 - discrimination: 0.0907
+2026-11-29 13:06:42 - tps_0: ['/Device/HarddiskVolume1/Windows/system32/svchost.exe-None9148']
+2026-11-29 13:06:42 - discrim_tp_att_0: 2
+2026-11-29 13:06:42 - discrim_tp_att_sum: 2
+2026-11-29 13:06:42 - tp_att_0: 0
+2026-11-29 13:06:42 - scores_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-29 13:06:42 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/neat_scores_model_epoch_11.svg
+2026-11-29 13:06:42 - model_path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_11
+2026-11-29 13:06:42 - epoch: 11
+2026-11-29 13:06:42 - nodes_total: 1381274
+2026-11-29 13:06:42 - nodes_malicious: 55
+2026-11-29 13:06:42 - nodes_benign: 1381219
+2026-11-29 13:06:42 - malicious_detected: 41
+2026-11-29 13:06:42 - malicious_undetected: 14
+2026-11-29 13:06:42 - Best scores file: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-29 13:06:42 - Best model path: /home/artifacts/training/training/fe2d90080aa5f991528364af7403990c95076d2d4d4d1464c52f67e2de0c381f/optc_h051/trained_models/model_epoch_11
+Task done: /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051
+
+[viz] Wrote /home/artifacts/evaluation/evaluation/ef2ff7f144ad6b5dddfb610ae7c852cbec057a18517af966187b3cacc1f95c2e/optc_h051/viz_manifest.json
+2026-11-29 13:06:42 - Task triage: /home/artifacts/triage/triage/1891709bd0a5535a37ee4462fe557cc3f91490c9a865012c5ca872f5ec082705/optc_h051
+2026-11-29 13:06:42 - ============================================================
+2026-11-29 13:06:42 - Run finished.
+2026-11-29 13:06:42 - ============================================================

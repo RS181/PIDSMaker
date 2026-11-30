@@ -423,3 +423,24 @@
 2026-11-29 10:27:11 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-18.log | 
 2026-11-29 10:27:11 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-20.log | 
 2026-11-29 10:27:11 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-19.log | 
+2026-11-29 12:58:46 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-19.log | exit code 0
+2026-11-29 12:58:46 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-18.log | 
+2026-11-29 12:58:52 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-18.log | exit code 0
+2026-11-29 12:58:52 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-19.log | 
+2026-11-29 12:59:43 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.3_selection-random_seed-20.log | exit code 0
+2026-11-29 12:59:43 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-20.log | 
+2026-11-29 15:16:49 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-20.log | exit code 0
+2026-11-29 15:16:49 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-18.log | 
+2026-11-29 15:17:09 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-18.log | exit code 0
+2026-11-29 15:17:09 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-19.log | 
+2026-11-29 15:17:27 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.5_selection-random_seed-19.log | exit code 0
+2026-11-29 15:17:27 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-20.log | 
+2026-11-29 17:45:25 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-18.log | exit code 0
+2026-11-29 17:45:25 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-18.log | 
+2026-11-29 17:45:51 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-19.log | exit code 0
+2026-11-29 17:45:51 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-19.log | 
+2026-11-29 17:46:28 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.7_selection-random_seed-20.log | exit code 0
+2026-11-29 17:46:28 | START | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-20.log | 
+2026-11-29 19:42:20 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-18.log | exit code 0
+2026-11-29 19:45:29 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-20.log | exit code 0
+2026-11-29 19:45:54 | DONE  | ./perturbation_tests/logs/magic-optc_h501/split-test_target-all_fraction-0.9_selection-random_seed-19.log | exit code 0

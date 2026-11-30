@@ -1,0 +1,1120 @@
+2026-11-30 08:56:16 - {'split': 'test', 'target': 'none', 'edge_rule': None, 'edge_types': None, 'fraction': 0.0, 'selection': None, 'seed': None}
+2026-11-30 08:56:16 - python pidsmaker/main.py magic CADETS_E3 
+2026-11-30 08:56:25 - Running pipeline in 'Standard' mode.
+2026-11-30 08:56:25 - Task construction: /home/artifacts/construction/CADETS_E3/construction/3ae6567b0c730dcc7ce3d1c8e1cfbbe31ac562372c2d41d557397d62838433fe
+2026-11-30 08:56:25 - ======= START SUBTASK build_default_graphs.py =======
+2026-11-30 08:56:27 - Number of netflow nodes: 155322
+2026-11-30 08:56:29 - Number of process nodes: 224146
+2026-11-30 08:56:47 - Number of file nodes: 2303164
+2026-11-30 08:56:47 - Building graphs...
+2026-11-30 09:04:46 - Check nodes in train set...
+2026-11-30 09:05:10 - Check nodes in val set...
+2026-11-30 09:05:14 - Check nodes in test set...
+2026-11-30 09:05:27 - Saving split2nodes to disk...
+2026-11-30 09:05:30 - Saving indexid2msg to disk...
+Task done: /home/artifacts/construction/CADETS_E3/construction/3ae6567b0c730dcc7ce3d1c8e1cfbbe31ac562372c2d41d557397d62838433fe
+
+2026-11-30 09:05:32 - Task transformation: /home/artifacts/transformation/CADETS_E3/transformation/f004a4f99af9735fe2b44152fbb3e4991a5560f804359cb7730c07521ab7b3f1
+2026-11-30 09:05:32 - ======= START SUBTASK transformation.py =======
+2026-11-30 09:05:32 - Symlinked '/home/artifacts/transformation/CADETS_E3/transformation/f004a4f99af9735fe2b44152fbb3e4991a5560f804359cb7730c07521ab7b3f1/nx' -> '/home/artifacts/construction/CADETS_E3/construction/3ae6567b0c730dcc7ce3d1c8e1cfbbe31ac562372c2d41d557397d62838433fe/nx'.
+Task done: /home/artifacts/transformation/CADETS_E3/transformation/f004a4f99af9735fe2b44152fbb3e4991a5560f804359cb7730c07521ab7b3f1
+
+2026-11-30 09:05:32 - Task featurization: /home/artifacts/featurization/CADETS_E3/featurization/51bf90e6b25af31d9e8eed2bd0f777345014caf63f0596086273fc9e22aae454
+Task done: /home/artifacts/featurization/CADETS_E3/featurization/51bf90e6b25af31d9e8eed2bd0f777345014caf63f0596086273fc9e22aae454
+
+2026-11-30 09:05:32 - Task feat_inference: /home/artifacts/feat_inference/CADETS_E3/feat_inference/ae8ea57eafa1b1e6c0d6eb7efb01025ef723be5cf291e4714fb277757033877a
+2026-11-30 09:05:32 - Computing edge embeddings...
+2026-11-30 09:06:40 - Computing edge embeddings...
+2026-11-30 09:06:51 - Computing edge embeddings...
+Task done: /home/artifacts/feat_inference/CADETS_E3/feat_inference/ae8ea57eafa1b1e6c0d6eb7efb01025ef723be5cf291e4714fb277757033877a
+
+2026-11-30 09:07:30 - Task batching: /home/artifacts/batching/batching/be27bd5fb857addff26a443b7780a487f3b3309ca82de2a7f0275d9fc246e715/CADETS_E3
+2026-11-30 09:07:30 - ======= START SUBTASK batching.py =======
+2026-11-30 09:07:30 - Skipping task to save storage.
+Task done: /home/artifacts/batching/batching/be27bd5fb857addff26a443b7780a487f3b3309ca82de2a7f0275d9fc246e715/CADETS_E3
+
+2026-11-30 09:07:30 - Task training: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3
+2026-11-30 09:07:30 - ======= START SUBTASK training.py =======
+2026-11-30 09:07:30 - ======= START SUBTASK training_loop.py =======
+2026-11-30 09:07:30 - Force graphs loading to save storage.
+Max node in CADETS_E3: 2682632
+2026-11-30 09:07:34 - 
+2026-11-30 09:07:34 - Dataset statistics
+2026-11-30 09:07:34 - Train num graphs: 582
+2026-11-30 09:07:34 - Train edges | mean: 5668 | min: 574 | max: 54930
+2026-11-30 09:07:34 - Train nodes | mean: 1303 | min: 94 | max: 40561
+2026-11-30 09:07:34 - 
+2026-11-30 09:07:34 - Val num graphs: 93
+2026-11-30 09:07:34 - Val edges | mean: 5601 | min: 2574 | max: 55018
+2026-11-30 09:07:34 - Val nodes | mean: 1370 | min: 300 | max: 40492
+2026-11-30 09:07:34 - 
+2026-11-30 09:07:34 - Test num graphs: 337
+2026-11-30 09:07:34 - Test edges | mean: 5902 | min: 646 | max: 53196
+2026-11-30 09:07:34 - Test nodes | mean: 1204 | min: 175 | max: 43173
+2026-11-30 09:07:34 - 
+2026-11-30 09:07:34 - Reindexing graphs...
+2026-11-30 09:07:52 - Reindexing graphs...
+2026-11-30 09:07:55 - Reindexing graphs...
+2026-11-30 09:08:04 - Graph data loaded.
+2026-11-30 09:08:05 - Training...
+2026-11-30 09:09:18 - [@epoch00] Training finished - GPU memory: 1.20 GB | CPU memory: 0.01 GB | Mean Loss: 0.2970
+
+2026-11-30 09:09:18 - Validation...
+2026-11-30 09:10:07 - [@epoch00] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:10:07 - Testing...
+2026-11-30 09:13:01 - [@epoch00] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:13:01 - Training...
+2026-11-30 09:14:20 - [@epoch01] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2353
+
+2026-11-30 09:14:20 - Validation...
+2026-11-30 09:15:10 - [@epoch01] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:15:10 - Testing...
+2026-11-30 09:18:18 - [@epoch01] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:18:18 - Training...
+2026-11-30 09:19:43 - [@epoch02] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2244
+
+2026-11-30 09:19:43 - Training...
+2026-11-30 09:21:08 - [@epoch03] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2194
+
+2026-11-30 09:21:08 - Validation...
+2026-11-30 09:22:01 - [@epoch03] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:22:01 - Testing...
+2026-11-30 09:25:19 - [@epoch03] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:25:19 - Training...
+2026-11-30 09:26:40 - [@epoch04] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2169
+
+2026-11-30 09:26:40 - Training...
+2026-11-30 09:28:01 - [@epoch05] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2129
+
+2026-11-30 09:28:01 - Validation...
+2026-11-30 09:28:51 - [@epoch05] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:28:51 - Testing...
+2026-11-30 09:32:00 - [@epoch05] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:32:00 - Training...
+2026-11-30 09:33:22 - [@epoch06] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2106
+
+2026-11-30 09:33:22 - Training...
+2026-11-30 09:34:44 - [@epoch07] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2086
+
+2026-11-30 09:34:44 - Validation...
+2026-11-30 09:35:33 - [@epoch07] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:35:33 - Testing...
+2026-11-30 09:38:32 - [@epoch07] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:38:32 - Training...
+2026-11-30 09:39:53 - [@epoch08] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2083
+
+2026-11-30 09:39:53 - Training...
+2026-11-30 09:41:15 - [@epoch09] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2073
+
+2026-11-30 09:41:15 - Validation...
+2026-11-30 09:42:04 - [@epoch09] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:42:04 - Testing...
+2026-11-30 09:45:05 - [@epoch09] Test finished - Test Loss: 0.0000
+
+2026-11-30 09:45:05 - Training...
+2026-11-30 09:46:33 - [@epoch10] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2066
+
+2026-11-30 09:46:33 - Training...
+2026-11-30 09:48:01 - [@epoch11] Training finished - GPU memory: 1.21 GB | CPU memory: 0.01 GB | Mean Loss: 0.2063
+
+2026-11-30 09:48:01 - Validation...
+2026-11-30 09:48:55 - [@epoch11] Validation finished - Val Loss: 0.0000
+
+2026-11-30 09:48:55 - Testing...
+2026-11-30 09:52:16 - [@epoch11] Test finished - Test Loss: 0.0000
+
+Task done: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3
+
+2026-11-30 09:52:16 - Task evaluation: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3
+2026-11-30 09:52:22 - Computing time-window labels...
+2026-11-30 09:52:37 - Node GT: found 4889 event timestamps with malicious activity
+2026-11-30 09:52:38 - Matched 4886/4889 event timestamps to test time windows.
+2026-11-30 09:52:38 - TW 43 -> 4 malicious nodes + 427 malicious edges
+2026-11-30 09:52:38 - TW 44 -> 6 malicious nodes + 534 malicious edges
+2026-11-30 09:52:38 - TW 45 -> 2 malicious nodes + 34 malicious edges
+2026-11-30 09:52:38 - TW 46 -> 3 malicious nodes + 797 malicious edges
+2026-11-30 09:52:38 - TW 229 -> 21 malicious nodes + 15613 malicious edges
+2026-11-30 09:52:38 - TW 230 -> 19 malicious nodes + 4667 malicious edges
+2026-11-30 09:52:38 - TW 231 -> 18 malicious nodes + 16059 malicious edges
+2026-11-30 09:52:38 - TW 302 -> 4 malicious nodes + 394 malicious edges
+2026-11-30 09:52:38 - TW 303 -> 24 malicious nodes + 3760 malicious edges
+2026-11-30 09:52:38 - Total distinct malicious nodes across time windows: 72 / 72 ground-truth nodes
+
+2026-11-30 09:52:38 - [@model_epoch_0] - Test Evaluation
+2026-11-30 09:52:45 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_0...
+2026-11-30 09:52:46 - Thresholds: MEAN=11.949, STD=7.122, MAX=92.168, 90 Percentile=19.705
+2026-11-30 09:52:46 - Threshold: 11.949
+2026-11-30 09:52:46 - Compute labels...
+2026-11-30 09:54:01 - Analysis of malicious nodes:
+2026-11-30 09:54:01 - -> Malicious node 379482 : loss=21.706 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 379506 : loss=34.040 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 380024 : loss=21.706 | is TP: ✅ /dev/random
+2026-11-30 09:54:01 - -> Malicious node 381102 : loss=23.753 | is TP: ✅ /var/log/salt/minion
+2026-11-30 09:54:01 - -> Malicious node 211776 : loss=37.875 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 26254  : loss=29.109 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 09:54:01 - -> Malicious node 26277  : loss=29.109 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 09:54:01 - -> Malicious node 26281  : loss=29.109 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 09:54:01 - -> Malicious node 26318  : loss=23.431 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 09:54:01 - -> Malicious node 26357  : loss=17.039 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 09:54:01 - -> Malicious node 228725 : loss=27.968 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 418674 : loss=17.640 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 1219519: loss=18.252 | is TP: ✅ /tmp/vUgefal
+2026-11-30 09:54:01 - -> Malicious node 336472 : loss=20.961 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 337550 : loss=45.662 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 140956 : loss=14.545 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 09:54:01 - -> Malicious node 140957 : loss=14.545 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 09:54:01 - -> Malicious node 140960 : loss=39.887 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 09:54:01 - -> Malicious node 354877 : loss=19.436 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 354933 : loss=17.983 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 354935 : loss=17.885 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 354938 : loss=16.695 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 354940 : loss=16.695 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 354975 : loss=19.372 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355056 : loss=19.372 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 2442623: loss=14.545 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 09:54:01 - -> Malicious node 2442683: loss=12.709 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 09:54:01 - -> Malicious node 2444455: loss=14.545 | is TP: ✅ /tmp/minions
+2026-11-30 09:54:01 - -> Malicious node 141147 : loss=12.700 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 09:54:01 - -> Malicious node 141183 : loss=27.954 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 09:54:01 - -> Malicious node 355176 : loss=16.202 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355247 : loss=16.202 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355316 : loss=25.513 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355357 : loss=30.127 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355439 : loss=20.274 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355447 : loss=20.243 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 2445298: loss=27.634 | is TP: ✅ /tmp/font
+2026-11-30 09:54:01 - -> Malicious node 2445651: loss=27.634 | is TP: ✅ /tmp/XIM
+2026-11-30 09:54:01 - -> Malicious node 2446308: loss=16.915 | is TP: ✅ /var/log/netlog
+2026-11-30 09:54:01 - -> Malicious node 2446677: loss=16.915 | is TP: ✅ /var/log/sendmail
+2026-11-30 09:54:01 - -> Malicious node 141285 : loss=17.004 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 09:54:01 - -> Malicious node 355470 : loss=24.096 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355502 : loss=15.942 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355507 : loss=15.942 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355535 : loss=24.096 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355572 : loss=24.132 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355640 : loss=24.489 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355641 : loss=24.096 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 355657 : loss=24.859 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 2446982: loss=27.954 | is TP: ✅ /tmp/main
+2026-11-30 09:54:01 - -> Malicious node 2447478: loss=27.954 | is TP: ✅ /tmp/test
+2026-11-30 09:54:01 - -> Malicious node 356868 : loss=41.730 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 147459 : loss=24.321 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 09:54:01 - -> Malicious node 147460 : loss=24.321 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 09:54:01 - -> Malicious node 147461 : loss=24.321 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 09:54:01 - -> Malicious node 147515 : loss=12.971 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 09:54:01 - -> Malicious node 370873 : loss=16.259 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370875 : loss=17.984 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370876 : loss=17.984 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370896 : loss=16.259 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370898 : loss=17.984 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370899 : loss=17.984 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370903 : loss=17.984 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370904 : loss=18.618 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 370961 : loss=21.690 | is TP: ✅ None
+2026-11-30 09:54:01 - -> Malicious node 2609543: loss=24.321 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 09:54:01 - -> Malicious node 2609587: loss=10.907 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 09:54:01 - -> Malicious node 2609590: loss=17.340 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 09:54:01 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+Authorization required, but no authorization protocol specified
+
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 09:54:33 - TPs per attack:
+2026-11-30 09:54:33 - attack 1: 41
+2026-11-30 09:54:33 - attack 2: 21
+2026-11-30 09:54:33 - attack 0: 8
+2026-11-30 09:54:43 - [@model_epoch_0] - Stats
+2026-11-30 09:54:43 - precision: 0.00046
+2026-11-30 09:54:43 - recall: 0.98529
+2026-11-30 09:54:43 - fpr: 0.5117133
+2026-11-30 09:54:43 - fscore: 0.00093
+2026-11-30 09:54:43 - ap: 0.00099
+2026-11-30 09:54:43 - accuracy: 0.48841
+2026-11-30 09:54:43 - balanced_acc: 0.73679
+2026-11-30 09:54:43 - auc: 0.83774
+2026-11-30 09:54:43 - lr(+): 1.92548
+2026-11-30 09:54:43 - dor: 63.93269
+2026-11-30 09:54:43 - mcc: 0.01472
+2026-11-30 09:54:43 - tp: 67
+2026-11-30 09:54:43 - fp: 144056
+2026-11-30 09:54:43 - tn: 137461
+2026-11-30 09:54:43 - fn: 1
+2026-11-30 09:54:43 - precision@10: 0.0
+2026-11-30 09:54:43 - recall@10: 0.0
+2026-11-30 09:54:43 - ap@10: 0.0
+2026-11-30 09:54:43 - precision@50: 0.0
+2026-11-30 09:54:43 - recall@50: 0.0
+2026-11-30 09:54:43 - ap@50: 0.0
+2026-11-30 09:54:43 - precision@100: 0.0
+2026-11-30 09:54:43 - recall@100: 0.0
+2026-11-30 09:54:43 - ap@100: 0.0
+2026-11-30 09:54:43 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 09:54:43 - percent_detected_attacks: 1.0
+2026-11-30 09:54:43 - fps_if_all_attacks_detected: 3107
+2026-11-30 09:54:43 - tps_if_all_attacks_detected: 3
+2026-11-30 09:54:43 - precision_if_all_attacks_detected: 0.0009646302250803856
+2026-11-30 09:54:43 - recall_if_all_attacks_detected: 0.03999999999999947
+2026-11-30 09:54:43 - adp_score: 0.004
+2026-11-30 09:54:43 - threshold: 11.94882498868533
+2026-11-30 09:54:43 - discrim_score_att_0: -0.572
+2026-11-30 09:54:43 - discrim_score_att_1: -0.4875
+2026-11-30 09:54:43 - discrim_score_att_2: -0.5302
+2026-11-30 09:54:43 - discrimination: -0.5299
+2026-11-30 09:54:43 - discrim_tp_att_0: 0
+2026-11-30 09:54:43 - discrim_tp_att_1: 0
+2026-11-30 09:54:43 - discrim_tp_att_2: 0
+2026-11-30 09:54:43 - discrim_tp_att_sum: 0
+2026-11-30 09:54:43 - tp_att_0: 0
+2026-11-30 09:54:43 - tp_att_1: 0
+2026-11-30 09:54:43 - tp_att_2: 0
+2026-11-30 09:54:43 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_0.pkl
+2026-11-30 09:54:43 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_0.svg
+2026-11-30 09:54:43 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_0
+
+2026-11-30 09:54:44 - [@model_epoch_1] - Test Evaluation
+2026-11-30 09:54:51 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_1...
+2026-11-30 09:54:51 - Thresholds: MEAN=13.609, STD=10.320, MAX=109.741, 90 Percentile=25.143
+2026-11-30 09:54:51 - Threshold: 13.609
+2026-11-30 09:54:51 - Compute labels...
+2026-11-30 09:55:30 - Analysis of malicious nodes:
+2026-11-30 09:55:30 - -> Malicious node 379482 : loss=19.830 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 379506 : loss=45.976 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 380024 : loss=19.830 | is TP: ✅ /dev/random
+2026-11-30 09:55:30 - -> Malicious node 381102 : loss=35.372 | is TP: ✅ /var/log/salt/minion
+2026-11-30 09:55:30 - -> Malicious node 211776 : loss=41.291 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 26254  : loss=38.966 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 09:55:30 - -> Malicious node 26277  : loss=38.966 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 09:55:30 - -> Malicious node 26281  : loss=38.966 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 09:55:30 - -> Malicious node 26318  : loss=35.897 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 09:55:30 - -> Malicious node 26357  : loss=24.834 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 09:55:30 - -> Malicious node 228725 : loss=33.434 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 418674 : loss=17.099 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 1219519: loss=26.028 | is TP: ✅ /tmp/vUgefal
+2026-11-30 09:55:30 - -> Malicious node 336472 : loss=18.844 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 337550 : loss=51.717 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 140956 : loss=23.033 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 09:55:30 - -> Malicious node 140957 : loss=23.033 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 09:55:30 - -> Malicious node 140960 : loss=54.669 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 09:55:30 - -> Malicious node 354877 : loss=19.579 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 354933 : loss=19.137 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 354935 : loss=18.438 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 354938 : loss=17.777 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 354940 : loss=17.777 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 354975 : loss=21.480 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355056 : loss=21.480 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 2442623: loss=23.033 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 09:55:30 - -> Malicious node 2442683: loss=19.851 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 09:55:30 - -> Malicious node 2444455: loss=23.033 | is TP: ✅ /tmp/minions
+2026-11-30 09:55:30 - -> Malicious node 141147 : loss=19.954 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 09:55:30 - -> Malicious node 141183 : loss=39.353 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 09:55:30 - -> Malicious node 355176 : loss=16.805 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355247 : loss=16.805 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355316 : loss=28.100 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355357 : loss=35.203 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355439 : loss=23.401 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355447 : loss=23.337 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 2445298: loss=37.073 | is TP: ✅ /tmp/font
+2026-11-30 09:55:30 - -> Malicious node 2445651: loss=37.073 | is TP: ✅ /tmp/XIM
+2026-11-30 09:55:30 - -> Malicious node 2446308: loss=24.445 | is TP: ✅ /var/log/netlog
+2026-11-30 09:55:30 - -> Malicious node 2446677: loss=24.445 | is TP: ✅ /var/log/sendmail
+2026-11-30 09:55:30 - -> Malicious node 141285 : loss=25.106 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 09:55:30 - -> Malicious node 355470 : loss=25.440 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355502 : loss=18.270 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355507 : loss=18.270 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355535 : loss=25.440 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355572 : loss=25.511 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355640 : loss=27.151 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355641 : loss=25.440 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 355657 : loss=26.137 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 2446982: loss=39.353 | is TP: ✅ /tmp/main
+2026-11-30 09:55:30 - -> Malicious node 2447478: loss=39.353 | is TP: ✅ /tmp/test
+2026-11-30 09:55:30 - -> Malicious node 356868 : loss=44.795 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 147459 : loss=31.294 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 09:55:30 - -> Malicious node 147460 : loss=31.294 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 09:55:30 - -> Malicious node 147461 : loss=31.294 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 09:55:30 - -> Malicious node 147515 : loss=19.271 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 09:55:30 - -> Malicious node 370873 : loss=18.226 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370875 : loss=18.884 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370876 : loss=18.884 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370896 : loss=18.231 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370898 : loss=18.884 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370899 : loss=18.884 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370903 : loss=18.884 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370904 : loss=21.803 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 370961 : loss=25.452 | is TP: ✅ None
+2026-11-30 09:55:30 - -> Malicious node 2609543: loss=31.294 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 09:55:30 - -> Malicious node 2609587: loss=10.376 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 09:55:30 - -> Malicious node 2609590: loss=24.194 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 09:55:30 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 09:56:02 - TPs per attack:
+2026-11-30 09:56:02 - attack 1: 41
+2026-11-30 09:56:02 - attack 2: 21
+2026-11-30 09:56:02 - attack 0: 8
+2026-11-30 09:56:14 - [@model_epoch_1] - Stats
+2026-11-30 09:56:14 - precision: 0.00046
+2026-11-30 09:56:14 - recall: 0.98529
+2026-11-30 09:56:14 - fpr: 0.5181747
+2026-11-30 09:56:14 - fscore: 0.00092
+2026-11-30 09:56:14 - ap: 0.00074
+2026-11-30 09:56:14 - accuracy: 0.48195
+2026-11-30 09:56:14 - balanced_acc: 0.73356
+2026-11-30 09:56:14 - auc: 0.8266
+2026-11-30 09:56:14 - lr(+): 1.90147
+2026-11-30 09:56:14 - dor: 62.30001
+2026-11-30 09:56:14 - mcc: 0.01453
+2026-11-30 09:56:14 - tp: 67
+2026-11-30 09:56:14 - fp: 145875
+2026-11-30 09:56:14 - tn: 135642
+2026-11-30 09:56:14 - fn: 1
+2026-11-30 09:56:14 - precision@10: 0.0
+2026-11-30 09:56:14 - recall@10: 0.0
+2026-11-30 09:56:14 - ap@10: 0.0
+2026-11-30 09:56:14 - precision@50: 0.0
+2026-11-30 09:56:14 - recall@50: 0.0
+2026-11-30 09:56:14 - ap@50: 0.0
+2026-11-30 09:56:14 - precision@100: 0.0
+2026-11-30 09:56:14 - recall@100: 0.0
+2026-11-30 09:56:14 - ap@100: 0.0
+2026-11-30 09:56:14 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 09:56:14 - percent_detected_attacks: 1.0
+2026-11-30 09:56:14 - fps_if_all_attacks_detected: 14833
+2026-11-30 09:56:14 - tps_if_all_attacks_detected: 4
+2026-11-30 09:56:14 - precision_if_all_attacks_detected: 0.00026959627957134186
+2026-11-30 09:56:14 - recall_if_all_attacks_detected: 0.05333333333333263
+2026-11-30 09:56:14 - adp_score: 0.001
+2026-11-30 09:56:14 - threshold: 13.609111027699269
+2026-11-30 09:56:14 - discrim_score_att_0: -0.5905
+2026-11-30 09:56:14 - discrim_score_att_1: -0.4686
+2026-11-30 09:56:14 - discrim_score_att_2: -0.5586
+2026-11-30 09:56:14 - discrimination: -0.5393
+2026-11-30 09:56:14 - discrim_tp_att_0: 0
+2026-11-30 09:56:14 - discrim_tp_att_1: 0
+2026-11-30 09:56:14 - discrim_tp_att_2: 0
+2026-11-30 09:56:14 - discrim_tp_att_sum: 0
+2026-11-30 09:56:14 - tp_att_0: 0
+2026-11-30 09:56:14 - tp_att_1: 0
+2026-11-30 09:56:14 - tp_att_2: 0
+2026-11-30 09:56:14 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_1.pkl
+2026-11-30 09:56:14 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_1.svg
+2026-11-30 09:56:14 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_1
+
+2026-11-30 09:56:14 - [@model_epoch_3] - Test Evaluation
+2026-11-30 09:56:20 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_3...
+2026-11-30 09:56:21 - Thresholds: MEAN=18.268, STD=15.480, MAX=131.624, 90 Percentile=38.019
+2026-11-30 09:56:21 - Threshold: 18.268
+2026-11-30 09:56:21 - Compute labels...
+2026-11-30 09:56:59 - Analysis of malicious nodes:
+2026-11-30 09:56:59 - -> Malicious node 379482 : loss=20.455 | is TP: ✅ None
+2026-11-30 09:56:59 - -> Malicious node 379506 : loss=61.485 | is TP: ✅ None
+2026-11-30 09:56:59 - -> Malicious node 380024 : loss=20.455 | is TP: ✅ /dev/random
+2026-11-30 09:56:59 - -> Malicious node 381102 : loss=57.287 | is TP: ✅ /var/log/salt/minion
+2026-11-30 09:56:59 - -> Malicious node 211776 : loss=50.517 | is TP: ✅ None
+2026-11-30 09:56:59 - -> Malicious node 26254  : loss=57.141 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 09:56:59 - -> Malicious node 26277  : loss=57.141 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 09:56:59 - -> Malicious node 26281  : loss=57.141 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 09:56:59 - -> Malicious node 26318  : loss=57.118 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 09:56:59 - -> Malicious node 26357  : loss=36.966 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 09:56:59 - -> Malicious node 228725 : loss=49.672 | is TP: ✅ None
+2026-11-30 09:56:59 - -> Malicious node 418674 : loss=18.724 | is TP: ✅ None
+2026-11-30 09:56:59 - -> Malicious node 1219519: loss=40.271 | is TP: ✅ /tmp/vUgefal
+2026-11-30 09:57:00 - -> Malicious node 336472 : loss=20.132 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 337550 : loss=66.118 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 140956 : loss=37.589 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 09:57:00 - -> Malicious node 140957 : loss=37.589 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 09:57:00 - -> Malicious node 140960 : loss=83.555 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 09:57:00 - -> Malicious node 354877 : loss=23.869 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 354933 : loss=23.831 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 354935 : loss=23.968 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 354938 : loss=23.430 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 354940 : loss=23.430 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 354975 : loss=26.233 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355056 : loss=26.233 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 2442623: loss=37.589 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 09:57:00 - -> Malicious node 2442683: loss=33.450 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 09:57:00 - -> Malicious node 2444455: loss=37.589 | is TP: ✅ /tmp/minions
+2026-11-30 09:57:00 - -> Malicious node 141147 : loss=33.458 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 09:57:00 - -> Malicious node 141183 : loss=62.127 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 09:57:00 - -> Malicious node 355176 : loss=24.480 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355247 : loss=24.480 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355316 : loss=36.251 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355357 : loss=50.512 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355439 : loss=27.404 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355447 : loss=27.392 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 2445298: loss=61.037 | is TP: ✅ /tmp/font
+2026-11-30 09:57:00 - -> Malicious node 2445651: loss=61.037 | is TP: ✅ /tmp/XIM
+2026-11-30 09:57:00 - -> Malicious node 2446308: loss=40.271 | is TP: ✅ /var/log/netlog
+2026-11-30 09:57:00 - -> Malicious node 2446677: loss=40.271 | is TP: ✅ /var/log/sendmail
+2026-11-30 09:57:00 - -> Malicious node 141285 : loss=43.190 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 09:57:00 - -> Malicious node 355470 : loss=35.295 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355502 : loss=26.174 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355507 : loss=26.174 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355535 : loss=35.295 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355572 : loss=35.258 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355640 : loss=40.014 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355641 : loss=35.295 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 355657 : loss=39.225 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 2446982: loss=62.127 | is TP: ✅ /tmp/main
+2026-11-30 09:57:00 - -> Malicious node 2447478: loss=62.127 | is TP: ✅ /tmp/test
+2026-11-30 09:57:00 - -> Malicious node 356868 : loss=51.568 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 147459 : loss=50.532 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 09:57:00 - -> Malicious node 147460 : loss=50.532 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 09:57:00 - -> Malicious node 147461 : loss=50.532 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 09:57:00 - -> Malicious node 147515 : loss=29.112 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 09:57:00 - -> Malicious node 370873 : loss=23.237 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370875 : loss=21.471 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370876 : loss=21.471 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370896 : loss=23.266 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370898 : loss=21.471 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370899 : loss=21.471 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370903 : loss=21.471 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370904 : loss=30.850 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 370961 : loss=31.969 | is TP: ✅ None
+2026-11-30 09:57:00 - -> Malicious node 2609543: loss=50.532 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 09:57:00 - -> Malicious node 2609587: loss=17.272 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 09:57:00 - -> Malicious node 2609590: loss=38.891 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 09:57:00 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 09:57:31 - TPs per attack:
+2026-11-30 09:57:31 - attack 1: 41
+2026-11-30 09:57:31 - attack 2: 21
+2026-11-30 09:57:31 - attack 0: 8
+2026-11-30 09:57:43 - [@model_epoch_3] - Stats
+2026-11-30 09:57:43 - precision: 0.00045
+2026-11-30 09:57:43 - recall: 0.98529
+2026-11-30 09:57:43 - fpr: 0.5262062
+2026-11-30 09:57:43 - fscore: 0.0009
+2026-11-30 09:57:43 - ap: 0.00091
+2026-11-30 09:57:43 - accuracy: 0.47392
+2026-11-30 09:57:43 - balanced_acc: 0.72954
+2026-11-30 09:57:43 - auc: 0.81315
+2026-11-30 09:57:43 - lr(+): 1.87245
+2026-11-30 09:57:43 - dor: 60.3265
+2026-11-30 09:57:43 - mcc: 0.01429
+2026-11-30 09:57:43 - tp: 67
+2026-11-30 09:57:43 - fp: 148136
+2026-11-30 09:57:43 - tn: 133381
+2026-11-30 09:57:43 - fn: 1
+2026-11-30 09:57:43 - precision@10: 0.0
+2026-11-30 09:57:43 - recall@10: 0.0
+2026-11-30 09:57:43 - ap@10: 0.0
+2026-11-30 09:57:43 - precision@50: 0.0
+2026-11-30 09:57:43 - recall@50: 0.0
+2026-11-30 09:57:43 - ap@50: 0.0
+2026-11-30 09:57:43 - precision@100: 0.01
+2026-11-30 09:57:43 - recall@100: 0.01471
+2026-11-30 09:57:43 - ap@100: 0.00023
+2026-11-30 09:57:43 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 09:57:43 - percent_detected_attacks: 1.0
+2026-11-30 09:57:43 - fps_if_all_attacks_detected: 18530
+2026-11-30 09:57:43 - tps_if_all_attacks_detected: 9
+2026-11-30 09:57:43 - precision_if_all_attacks_detected: 0.0004854630778359135
+2026-11-30 09:57:43 - recall_if_all_attacks_detected: 0.11999999999999841
+2026-11-30 09:57:43 - adp_score: 0.006
+2026-11-30 09:57:43 - threshold: 18.267857377659375
+2026-11-30 09:57:43 - discrim_score_att_0: -0.5069
+2026-11-30 09:57:43 - discrim_score_att_1: -0.3062
+2026-11-30 09:57:43 - discrim_score_att_2: -0.469
+2026-11-30 09:57:43 - discrimination: -0.4274
+2026-11-30 09:57:43 - discrim_tp_att_0: 0
+2026-11-30 09:57:43 - discrim_tp_att_1: 0
+2026-11-30 09:57:43 - discrim_tp_att_2: 0
+2026-11-30 09:57:43 - discrim_tp_att_sum: 0
+2026-11-30 09:57:43 - tp_att_0: 0
+2026-11-30 09:57:43 - tp_att_1: 0
+2026-11-30 09:57:43 - tp_att_2: 0
+2026-11-30 09:57:43 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_3.pkl
+2026-11-30 09:57:43 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_3.svg
+2026-11-30 09:57:43 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_3
+
+2026-11-30 09:57:43 - [@model_epoch_5] - Test Evaluation
+2026-11-30 09:57:50 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_5...
+2026-11-30 09:57:51 - Thresholds: MEAN=20.105, STD=17.404, MAX=128.399, 90 Percentile=44.813
+2026-11-30 09:57:51 - Threshold: 20.105
+2026-11-30 09:57:51 - Compute labels...
+2026-11-30 09:58:27 - Analysis of malicious nodes:
+2026-11-30 09:58:27 - -> Malicious node 379482 : loss=21.950 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 379506 : loss=65.318 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 380024 : loss=21.950 | is TP: ✅ /dev/random
+2026-11-30 09:58:27 - -> Malicious node 381102 : loss=68.410 | is TP: ✅ /var/log/salt/minion
+2026-11-30 09:58:27 - -> Malicious node 211776 : loss=52.881 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 26254  : loss=63.004 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 09:58:27 - -> Malicious node 26277  : loss=63.004 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 09:58:27 - -> Malicious node 26281  : loss=63.004 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 09:58:27 - -> Malicious node 26318  : loss=63.254 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 09:58:27 - -> Malicious node 26357  : loss=43.493 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 09:58:27 - -> Malicious node 228725 : loss=54.566 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 418674 : loss=18.933 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 1219519: loss=48.335 | is TP: ✅ /tmp/vUgefal
+2026-11-30 09:58:27 - -> Malicious node 336472 : loss=20.690 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 337550 : loss=66.468 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 140956 : loss=47.364 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 09:58:27 - -> Malicious node 140957 : loss=47.364 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 09:58:27 - -> Malicious node 140960 : loss=89.714 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 09:58:27 - -> Malicious node 354877 : loss=28.946 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 354933 : loss=27.976 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 354935 : loss=28.384 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 354938 : loss=27.142 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 354940 : loss=27.142 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 354975 : loss=33.135 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355056 : loss=33.135 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 2442623: loss=47.364 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 09:58:27 - -> Malicious node 2442683: loss=40.170 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 09:58:27 - -> Malicious node 2444455: loss=47.364 | is TP: ✅ /tmp/minions
+2026-11-30 09:58:27 - -> Malicious node 141147 : loss=40.627 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 09:58:27 - -> Malicious node 141183 : loss=68.506 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 09:58:27 - -> Malicious node 355176 : loss=21.989 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355247 : loss=21.989 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355316 : loss=43.324 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355357 : loss=53.664 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355439 : loss=32.429 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355447 : loss=32.383 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 2445298: loss=67.924 | is TP: ✅ /tmp/font
+2026-11-30 09:58:27 - -> Malicious node 2445651: loss=67.924 | is TP: ✅ /tmp/XIM
+2026-11-30 09:58:27 - -> Malicious node 2446308: loss=46.107 | is TP: ✅ /var/log/netlog
+2026-11-30 09:58:27 - -> Malicious node 2446677: loss=46.107 | is TP: ✅ /var/log/sendmail
+2026-11-30 09:58:27 - -> Malicious node 141285 : loss=48.987 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 09:58:27 - -> Malicious node 355470 : loss=41.789 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355502 : loss=29.753 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355507 : loss=29.753 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355535 : loss=41.789 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355572 : loss=41.839 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355640 : loss=43.185 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355641 : loss=41.789 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 355657 : loss=45.483 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 2446982: loss=68.506 | is TP: ✅ /tmp/main
+2026-11-30 09:58:27 - -> Malicious node 2447478: loss=68.506 | is TP: ✅ /tmp/test
+2026-11-30 09:58:27 - -> Malicious node 356868 : loss=52.414 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 147459 : loss=57.087 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 09:58:27 - -> Malicious node 147460 : loss=57.087 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 09:58:27 - -> Malicious node 147461 : loss=57.087 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 09:58:27 - -> Malicious node 147515 : loss=34.729 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 09:58:27 - -> Malicious node 370873 : loss=28.264 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 370875 : loss=19.661 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 370876 : loss=19.661 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 370896 : loss=28.299 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 370898 : loss=19.661 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 370899 : loss=19.661 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 370903 : loss=19.661 | is TP: ❌ None
+2026-11-30 09:58:27 - -> Malicious node 370904 : loss=37.322 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 370961 : loss=40.803 | is TP: ✅ None
+2026-11-30 09:58:27 - -> Malicious node 2609543: loss=57.087 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 09:58:27 - -> Malicious node 2609587: loss=16.227 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 09:58:27 - -> Malicious node 2609590: loss=43.559 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 09:58:27 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 09:58:59 - TPs per attack:
+2026-11-30 09:58:59 - attack 1: 41
+2026-11-30 09:58:59 - attack 2: 15
+2026-11-30 09:58:59 - attack 0: 8
+2026-11-30 09:59:11 - [@model_epoch_5] - Stats
+2026-11-30 09:59:11 - precision: 0.00049
+2026-11-30 09:59:11 - recall: 0.89706
+2026-11-30 09:59:11 - fpr: 0.4425346
+2026-11-30 09:59:11 - fscore: 0.00098
+2026-11-30 09:59:11 - ap: 0.00089
+2026-11-30 09:59:11 - accuracy: 0.55755
+2026-11-30 09:59:11 - balanced_acc: 0.72726
+2026-11-30 09:59:11 - auc: 0.80547
+2026-11-30 09:59:11 - lr(+): 2.02709
+2026-11-30 09:59:11 - dor: 10.97748
+2026-11-30 09:59:11 - mcc: 0.01422
+2026-11-30 09:59:11 - tp: 61
+2026-11-30 09:59:11 - fp: 124581
+2026-11-30 09:59:11 - tn: 156936
+2026-11-30 09:59:11 - fn: 7
+2026-11-30 09:59:11 - precision@10: 0.0
+2026-11-30 09:59:11 - recall@10: 0.0
+2026-11-30 09:59:11 - ap@10: 0.0
+2026-11-30 09:59:11 - precision@50: 0.0
+2026-11-30 09:59:11 - recall@50: 0.0
+2026-11-30 09:59:11 - ap@50: 0.0
+2026-11-30 09:59:11 - precision@100: 0.01
+2026-11-30 09:59:11 - recall@100: 0.01471
+2026-11-30 09:59:11 - ap@100: 0.00023
+2026-11-30 09:59:11 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 09:59:11 - percent_detected_attacks: 1.0
+2026-11-30 09:59:11 - fps_if_all_attacks_detected: 17572
+2026-11-30 09:59:11 - tps_if_all_attacks_detected: 9
+2026-11-30 09:59:11 - precision_if_all_attacks_detected: 0.0005119162732495307
+2026-11-30 09:59:11 - recall_if_all_attacks_detected: 0.11999999999999841
+2026-11-30 09:59:11 - adp_score: 0.006
+2026-11-30 09:59:11 - threshold: 20.10529219533726
+2026-11-30 09:59:11 - discrim_score_att_0: -0.4545
+2026-11-30 09:59:11 - discrim_score_att_1: -0.2484
+2026-11-30 09:59:11 - discrim_score_att_2: -0.4136
+2026-11-30 09:59:11 - discrimination: -0.3721
+2026-11-30 09:59:11 - discrim_tp_att_0: 0
+2026-11-30 09:59:11 - discrim_tp_att_1: 0
+2026-11-30 09:59:11 - discrim_tp_att_2: 0
+2026-11-30 09:59:11 - discrim_tp_att_sum: 0
+2026-11-30 09:59:11 - tp_att_0: 0
+2026-11-30 09:59:11 - tp_att_1: 0
+2026-11-30 09:59:11 - tp_att_2: 0
+2026-11-30 09:59:11 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_5.pkl
+2026-11-30 09:59:11 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_5.svg
+2026-11-30 09:59:11 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_5
+
+2026-11-30 09:59:11 - [@model_epoch_7] - Test Evaluation
+2026-11-30 09:59:18 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_7...
+2026-11-30 09:59:18 - Thresholds: MEAN=21.321, STD=18.771, MAX=129.910, 90 Percentile=49.575
+2026-11-30 09:59:18 - Threshold: 21.321
+2026-11-30 09:59:18 - Compute labels...
+2026-11-30 09:59:53 - Analysis of malicious nodes:
+2026-11-30 09:59:53 - -> Malicious node 379482 : loss=21.138 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 379506 : loss=68.344 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 380024 : loss=21.138 | is TP: ❌ /dev/random
+2026-11-30 09:59:53 - -> Malicious node 381102 : loss=73.815 | is TP: ✅ /var/log/salt/minion
+2026-11-30 09:59:53 - -> Malicious node 211776 : loss=59.259 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 26254  : loss=68.292 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 09:59:53 - -> Malicious node 26277  : loss=68.292 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 09:59:53 - -> Malicious node 26281  : loss=68.292 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 09:59:53 - -> Malicious node 26318  : loss=70.040 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 09:59:53 - -> Malicious node 26357  : loss=47.341 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 09:59:53 - -> Malicious node 228725 : loss=59.141 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 418674 : loss=17.627 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 1219519: loss=54.643 | is TP: ✅ /tmp/vUgefal
+2026-11-30 09:59:53 - -> Malicious node 336472 : loss=20.434 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 337550 : loss=73.522 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 140956 : loss=53.428 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 09:59:53 - -> Malicious node 140957 : loss=53.428 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 09:59:53 - -> Malicious node 140960 : loss=97.018 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 09:59:53 - -> Malicious node 354877 : loss=31.596 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 354933 : loss=30.095 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 354935 : loss=31.559 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 354938 : loss=28.847 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 354940 : loss=28.847 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 354975 : loss=35.464 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355056 : loss=35.464 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 2442623: loss=53.428 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 09:59:53 - -> Malicious node 2442683: loss=45.472 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 09:59:53 - -> Malicious node 2444455: loss=53.428 | is TP: ✅ /tmp/minions
+2026-11-30 09:59:53 - -> Malicious node 141147 : loss=45.188 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 09:59:53 - -> Malicious node 141183 : loss=74.441 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 09:59:53 - -> Malicious node 355176 : loss=22.279 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355247 : loss=22.279 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355316 : loss=46.351 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355357 : loss=58.359 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355439 : loss=34.560 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355447 : loss=34.500 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 2445298: loss=73.743 | is TP: ✅ /tmp/font
+2026-11-30 09:59:53 - -> Malicious node 2445651: loss=73.743 | is TP: ✅ /tmp/XIM
+2026-11-30 09:59:53 - -> Malicious node 2446308: loss=51.680 | is TP: ✅ /var/log/netlog
+2026-11-30 09:59:53 - -> Malicious node 2446677: loss=51.680 | is TP: ✅ /var/log/sendmail
+2026-11-30 09:59:53 - -> Malicious node 141285 : loss=54.347 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 09:59:53 - -> Malicious node 355470 : loss=46.266 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355502 : loss=34.967 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355507 : loss=34.967 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355535 : loss=46.266 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355572 : loss=46.321 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355640 : loss=45.961 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355641 : loss=46.266 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 355657 : loss=49.914 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 2446982: loss=74.441 | is TP: ✅ /tmp/main
+2026-11-30 09:59:53 - -> Malicious node 2447478: loss=74.441 | is TP: ✅ /tmp/test
+2026-11-30 09:59:53 - -> Malicious node 356868 : loss=57.694 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 147459 : loss=62.626 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 09:59:53 - -> Malicious node 147460 : loss=62.626 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 09:59:53 - -> Malicious node 147461 : loss=62.626 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 09:59:53 - -> Malicious node 147515 : loss=39.636 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 09:59:53 - -> Malicious node 370873 : loss=31.837 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 370875 : loss=20.614 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 370876 : loss=20.614 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 370896 : loss=31.874 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 370898 : loss=20.614 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 370899 : loss=20.614 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 370903 : loss=20.614 | is TP: ❌ None
+2026-11-30 09:59:53 - -> Malicious node 370904 : loss=40.922 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 370961 : loss=45.720 | is TP: ✅ None
+2026-11-30 09:59:53 - -> Malicious node 2609543: loss=62.626 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 09:59:53 - -> Malicious node 2609587: loss=15.263 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 09:59:53 - -> Malicious node 2609590: loss=48.068 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 09:59:53 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 10:00:23 - TPs per attack:
+2026-11-30 10:00:23 - attack 1: 38
+2026-11-30 10:00:23 - attack 0: 8
+2026-11-30 10:00:23 - attack 2: 14
+2026-11-30 10:00:36 - [@model_epoch_7] - Stats
+2026-11-30 10:00:36 - precision: 0.0005
+2026-11-30 10:00:36 - recall: 0.85294
+2026-11-30 10:00:36 - fpr: 0.4132646
+2026-11-30 10:00:36 - fscore: 0.001
+2026-11-30 10:00:36 - ap: 0.00097
+2026-11-30 10:00:36 - accuracy: 0.5868
+2026-11-30 10:00:36 - balanced_acc: 0.71984
+2026-11-30 10:00:36 - auc: 0.80522
+2026-11-30 10:00:36 - lr(+): 2.06391
+2026-11-30 10:00:36 - dor: 8.23459
+2026-11-30 10:00:36 - mcc: 0.01387
+2026-11-30 10:00:36 - tp: 58
+2026-11-30 10:00:36 - fp: 116341
+2026-11-30 10:00:36 - tn: 165176
+2026-11-30 10:00:36 - fn: 10
+2026-11-30 10:00:36 - precision@10: 0.0
+2026-11-30 10:00:36 - recall@10: 0.0
+2026-11-30 10:00:36 - ap@10: 0.0
+2026-11-30 10:00:36 - precision@50: 0.0
+2026-11-30 10:00:36 - recall@50: 0.0
+2026-11-30 10:00:36 - ap@50: 0.0
+2026-11-30 10:00:36 - precision@100: 0.01
+2026-11-30 10:00:36 - recall@100: 0.01471
+2026-11-30 10:00:36 - ap@100: 0.00029
+2026-11-30 10:00:36 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 10:00:36 - percent_detected_attacks: 1.0
+2026-11-30 10:00:36 - fps_if_all_attacks_detected: 16096
+2026-11-30 10:00:36 - tps_if_all_attacks_detected: 8
+2026-11-30 10:00:36 - precision_if_all_attacks_detected: 0.0004967709885742672
+2026-11-30 10:00:36 - recall_if_all_attacks_detected: 0.10666666666666526
+2026-11-30 10:00:36 - adp_score: 0.007
+2026-11-30 10:00:36 - threshold: 21.320787202184714
+2026-11-30 10:00:36 - discrim_score_att_0: -0.4147
+2026-11-30 10:00:36 - discrim_score_att_1: -0.2071
+2026-11-30 10:00:36 - discrim_score_att_2: -0.3809
+2026-11-30 10:00:36 - discrimination: -0.3342
+2026-11-30 10:00:36 - discrim_tp_att_0: 0
+2026-11-30 10:00:36 - discrim_tp_att_1: 0
+2026-11-30 10:00:36 - discrim_tp_att_2: 0
+2026-11-30 10:00:36 - discrim_tp_att_sum: 0
+2026-11-30 10:00:36 - tp_att_0: 0
+2026-11-30 10:00:36 - tp_att_1: 0
+2026-11-30 10:00:36 - tp_att_2: 0
+2026-11-30 10:00:36 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_7.pkl
+2026-11-30 10:00:36 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_7.svg
+2026-11-30 10:00:36 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_7
+
+2026-11-30 10:00:36 - [@model_epoch_9] - Test Evaluation
+2026-11-30 10:00:43 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_9...
+2026-11-30 10:00:44 - Thresholds: MEAN=21.959, STD=19.452, MAX=127.544, 90 Percentile=52.254
+2026-11-30 10:00:44 - Threshold: 21.959
+2026-11-30 10:00:44 - Compute labels...
+2026-11-30 10:01:17 - Analysis of malicious nodes:
+2026-11-30 10:01:17 - -> Malicious node 379482 : loss=19.595 | is TP: ❌ None
+2026-11-30 10:01:17 - -> Malicious node 379506 : loss=68.250 | is TP: ✅ None
+2026-11-30 10:01:17 - -> Malicious node 380024 : loss=19.595 | is TP: ❌ /dev/random
+2026-11-30 10:01:17 - -> Malicious node 381102 : loss=75.157 | is TP: ✅ /var/log/salt/minion
+2026-11-30 10:01:17 - -> Malicious node 211776 : loss=60.912 | is TP: ✅ None
+2026-11-30 10:01:17 - -> Malicious node 26254  : loss=70.724 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 10:01:17 - -> Malicious node 26277  : loss=70.724 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 10:01:17 - -> Malicious node 26281  : loss=70.724 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 10:01:17 - -> Malicious node 26318  : loss=72.792 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 10:01:17 - -> Malicious node 26357  : loss=51.090 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 10:01:17 - -> Malicious node 228725 : loss=61.830 | is TP: ✅ None
+2026-11-30 10:01:17 - -> Malicious node 418674 : loss=16.179 | is TP: ❌ None
+2026-11-30 10:01:17 - -> Malicious node 1219519: loss=58.555 | is TP: ✅ /tmp/vUgefal
+2026-11-30 10:01:18 - -> Malicious node 336472 : loss=19.570 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 337550 : loss=74.583 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 140956 : loss=56.644 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 10:01:18 - -> Malicious node 140957 : loss=56.644 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 10:01:18 - -> Malicious node 140960 : loss=99.808 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 10:01:18 - -> Malicious node 354877 : loss=34.474 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 354933 : loss=33.206 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 354935 : loss=34.739 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 354938 : loss=31.794 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 354940 : loss=31.794 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 354975 : loss=39.664 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355056 : loss=39.664 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 2442623: loss=56.644 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 10:01:18 - -> Malicious node 2442683: loss=48.655 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 10:01:18 - -> Malicious node 2444455: loss=56.644 | is TP: ✅ /tmp/minions
+2026-11-30 10:01:18 - -> Malicious node 141147 : loss=48.645 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 10:01:18 - -> Malicious node 141183 : loss=77.411 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 10:01:18 - -> Malicious node 355176 : loss=22.462 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355247 : loss=22.462 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355316 : loss=48.694 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355357 : loss=60.518 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355439 : loss=38.120 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355447 : loss=38.100 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 2445298: loss=77.010 | is TP: ✅ /tmp/font
+2026-11-30 10:01:18 - -> Malicious node 2445651: loss=77.010 | is TP: ✅ /tmp/XIM
+2026-11-30 10:01:18 - -> Malicious node 2446308: loss=55.814 | is TP: ✅ /var/log/netlog
+2026-11-30 10:01:18 - -> Malicious node 2446677: loss=55.814 | is TP: ✅ /var/log/sendmail
+2026-11-30 10:01:18 - -> Malicious node 141285 : loss=57.700 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 10:01:18 - -> Malicious node 355470 : loss=49.089 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355502 : loss=37.879 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355507 : loss=37.879 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355535 : loss=49.089 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355572 : loss=49.094 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355640 : loss=49.390 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355641 : loss=49.089 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 355657 : loss=52.362 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 2446982: loss=77.411 | is TP: ✅ /tmp/main
+2026-11-30 10:01:18 - -> Malicious node 2447478: loss=77.411 | is TP: ✅ /tmp/test
+2026-11-30 10:01:18 - -> Malicious node 356868 : loss=57.497 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 147459 : loss=66.637 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 10:01:18 - -> Malicious node 147460 : loss=66.637 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 10:01:18 - -> Malicious node 147461 : loss=66.637 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 10:01:18 - -> Malicious node 147515 : loss=41.582 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 10:01:18 - -> Malicious node 370873 : loss=34.633 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 370875 : loss=21.399 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 370876 : loss=21.399 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 370896 : loss=34.668 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 370898 : loss=21.399 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 370899 : loss=21.399 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 370903 : loss=21.399 | is TP: ❌ None
+2026-11-30 10:01:18 - -> Malicious node 370904 : loss=43.668 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 370961 : loss=48.449 | is TP: ✅ None
+2026-11-30 10:01:18 - -> Malicious node 2609543: loss=66.637 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 10:01:18 - -> Malicious node 2609587: loss=13.913 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 10:01:18 - -> Malicious node 2609590: loss=51.875 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 10:01:18 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 10:01:49 - TPs per attack:
+2026-11-30 10:01:49 - attack 1: 38
+2026-11-30 10:01:49 - attack 0: 8
+2026-11-30 10:01:49 - attack 2: 14
+2026-11-30 10:01:59 - [@model_epoch_9] - Stats
+2026-11-30 10:01:59 - precision: 0.00051
+2026-11-30 10:01:59 - recall: 0.85294
+2026-11-30 10:01:59 - fpr: 0.4062454
+2026-11-30 10:01:59 - fscore: 0.00101
+2026-11-30 10:01:59 - ap: 0.00104
+2026-11-30 10:01:59 - accuracy: 0.59382
+2026-11-30 10:01:59 - balanced_acc: 0.72335
+2026-11-30 10:01:59 - auc: 0.80535
+2026-11-30 10:01:59 - lr(+): 2.09957
+2026-11-30 10:01:59 - dor: 8.47708
+2026-11-30 10:01:59 - mcc: 0.01413
+2026-11-30 10:01:59 - tp: 58
+2026-11-30 10:01:59 - fp: 114365
+2026-11-30 10:01:59 - tn: 167152
+2026-11-30 10:01:59 - fn: 10
+2026-11-30 10:01:59 - precision@10: 0.0
+2026-11-30 10:01:59 - recall@10: 0.0
+2026-11-30 10:01:59 - ap@10: 0.0
+2026-11-30 10:01:59 - precision@50: 0.02
+2026-11-30 10:01:59 - recall@50: 0.01471
+2026-11-30 10:01:59 - ap@50: 0.00045
+2026-11-30 10:01:59 - precision@100: 0.01
+2026-11-30 10:01:59 - recall@100: 0.01471
+2026-11-30 10:01:59 - ap@100: 0.00033
+2026-11-30 10:01:59 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 10:01:59 - percent_detected_attacks: 1.0
+2026-11-30 10:01:59 - fps_if_all_attacks_detected: 13846
+2026-11-30 10:01:59 - tps_if_all_attacks_detected: 8
+2026-11-30 10:01:59 - precision_if_all_attacks_detected: 0.0005774505557961599
+2026-11-30 10:01:59 - recall_if_all_attacks_detected: 0.10666666666666526
+2026-11-30 10:01:59 - adp_score: 0.008
+2026-11-30 10:01:59 - threshold: 21.95875774795533
+2026-11-30 10:01:59 - discrim_score_att_0: -0.3883
+2026-11-30 10:01:59 - discrim_score_att_1: -0.1765
+2026-11-30 10:01:59 - discrim_score_att_2: -0.3521
+2026-11-30 10:01:59 - discrimination: -0.3056
+2026-11-30 10:01:59 - discrim_tp_att_0: 0
+2026-11-30 10:01:59 - discrim_tp_att_1: 0
+2026-11-30 10:01:59 - discrim_tp_att_2: 0
+2026-11-30 10:01:59 - discrim_tp_att_sum: 0
+2026-11-30 10:01:59 - tp_att_0: 0
+2026-11-30 10:01:59 - tp_att_1: 0
+2026-11-30 10:01:59 - tp_att_2: 0
+2026-11-30 10:01:59 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_9.pkl
+2026-11-30 10:01:59 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_9.svg
+2026-11-30 10:01:59 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_9
+
+2026-11-30 10:01:59 - [@model_epoch_11] - Test Evaluation
+2026-11-30 10:02:06 - Loading data from /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/edge_losses/test/model_epoch_11...
+2026-11-30 10:02:08 - Thresholds: MEAN=22.974, STD=20.589, MAX=129.256, 90 Percentile=55.679
+2026-11-30 10:02:08 - Threshold: 22.974
+2026-11-30 10:02:08 - Compute labels...
+2026-11-30 10:02:40 - Analysis of malicious nodes:
+2026-11-30 10:02:40 - -> Malicious node 379482 : loss=19.842 | is TP: ❌ None
+2026-11-30 10:02:40 - -> Malicious node 379506 : loss=69.608 | is TP: ✅ None
+2026-11-30 10:02:40 - -> Malicious node 380024 : loss=19.842 | is TP: ❌ /dev/random
+2026-11-30 10:02:40 - -> Malicious node 381102 : loss=77.838 | is TP: ✅ /var/log/salt/minion
+2026-11-30 10:02:40 - -> Malicious node 211776 : loss=64.054 | is TP: ✅ None
+2026-11-30 10:02:40 - -> Malicious node 26254  : loss=75.449 | is TP: ✅ 128.55.12.73:80->81.49.200.166:44623
+2026-11-30 10:02:40 - -> Malicious node 26277  : loss=75.449 | is TP: ✅ 128.55.12.73:80->81.49.200.166:43530
+2026-11-30 10:02:40 - -> Malicious node 26281  : loss=75.449 | is TP: ✅ 128.55.12.73:38265->200.36.109.214:80
+2026-11-30 10:02:40 - -> Malicious node 26318  : loss=78.116 | is TP: ✅ 128.55.12.73:19857->139.123.0.113:80
+2026-11-30 10:02:40 - -> Malicious node 26357  : loss=57.290 | is TP: ✅ 128.55.12.73:17330->61.167.39.128:80
+2026-11-30 10:02:40 - -> Malicious node 228725 : loss=64.933 | is TP: ✅ None
+2026-11-30 10:02:40 - -> Malicious node 418674 : loss=16.635 | is TP: ❌ None
+2026-11-30 10:02:40 - -> Malicious node 1219519: loss=64.756 | is TP: ✅ /tmp/vUgefal
+2026-11-30 10:02:41 - -> Malicious node 336472 : loss=18.861 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 337550 : loss=77.758 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 140956 : loss=61.474 | is TP: ✅ 128.55.12.73:80->25.159.96.207:45203
+2026-11-30 10:02:41 - -> Malicious node 140957 : loss=61.474 | is TP: ✅ 128.55.12.73:46517->76.56.184.25:80
+2026-11-30 10:02:41 - -> Malicious node 140960 : loss=105.712 | is TP: ✅ 128.55.12.73:12680->155.162.39.48:80
+2026-11-30 10:02:41 - -> Malicious node 354877 : loss=36.589 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 354933 : loss=36.103 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 354935 : loss=37.661 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 354938 : loss=35.111 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 354940 : loss=35.111 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 354975 : loss=43.378 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355056 : loss=43.378 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 2442623: loss=61.474 | is TP: ✅ /tmp/tmux-1002
+2026-11-30 10:02:41 - -> Malicious node 2442683: loss=53.069 | is TP: ✅ /var/cache/salt/minion/proc/20180412180113291397
+2026-11-30 10:02:41 - -> Malicious node 2444455: loss=61.474 | is TP: ✅ /tmp/minions
+2026-11-30 10:02:41 - -> Malicious node 141147 : loss=53.289 | is TP: ✅ 128.55.12.73:60746->53.158.101.118:80
+2026-11-30 10:02:41 - -> Malicious node 141183 : loss=82.431 | is TP: ✅ 128.55.12.73:39242->53.158.101.118:80
+2026-11-30 10:02:41 - -> Malicious node 355176 : loss=19.177 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 355247 : loss=19.177 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 355316 : loss=51.865 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355357 : loss=64.031 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355439 : loss=41.200 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355447 : loss=41.216 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 2445298: loss=82.039 | is TP: ✅ /tmp/font
+2026-11-30 10:02:41 - -> Malicious node 2445651: loss=82.039 | is TP: ✅ /tmp/XIM
+2026-11-30 10:02:41 - -> Malicious node 2446308: loss=60.868 | is TP: ✅ /var/log/netlog
+2026-11-30 10:02:41 - -> Malicious node 2446677: loss=60.868 | is TP: ✅ /var/log/sendmail
+2026-11-30 10:02:41 - -> Malicious node 141285 : loss=62.737 | is TP: ✅ 128.55.12.73:34345->192.113.144.28:80
+2026-11-30 10:02:41 - -> Malicious node 355470 : loss=52.384 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355502 : loss=41.449 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355507 : loss=41.449 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355535 : loss=52.384 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355572 : loss=52.352 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355640 : loss=53.502 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355641 : loss=52.384 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 355657 : loss=55.705 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 2446982: loss=82.431 | is TP: ✅ /tmp/main
+2026-11-30 10:02:41 - -> Malicious node 2447478: loss=82.431 | is TP: ✅ /tmp/test
+2026-11-30 10:02:41 - -> Malicious node 356868 : loss=60.468 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 147459 : loss=72.863 | is TP: ✅ 128.55.12.73:80->25.159.96.207:58625
+2026-11-30 10:02:41 - -> Malicious node 147460 : loss=72.863 | is TP: ✅ 128.55.12.73:49722->76.56.184.25:80
+2026-11-30 10:02:41 - -> Malicious node 147461 : loss=72.863 | is TP: ✅ 128.55.12.73:27115->155.162.39.48:80
+2026-11-30 10:02:41 - -> Malicious node 147515 : loss=45.343 | is TP: ✅ 128.55.12.73:63341->53.158.101.118:80
+2026-11-30 10:02:41 - -> Malicious node 370873 : loss=36.451 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 370875 : loss=18.621 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 370876 : loss=18.621 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 370896 : loss=36.494 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 370898 : loss=18.621 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 370899 : loss=18.621 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 370903 : loss=18.621 | is TP: ❌ None
+2026-11-30 10:02:41 - -> Malicious node 370904 : loss=47.276 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 370961 : loss=51.706 | is TP: ✅ None
+2026-11-30 10:02:41 - -> Malicious node 2609543: loss=72.863 | is TP: ✅ /tmp/pEja72mA
+2026-11-30 10:02:41 - -> Malicious node 2609587: loss=14.450 | is TP: ❌ /usr/home/user/eraseme
+2026-11-30 10:02:41 - -> Malicious node 2609590: loss=57.652 | is TP: ✅ /usr/home/user/eraseme/index.html
+2026-11-30 10:02:41 - Saving figures to /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-11-30 10:03:12 - TPs per attack:
+2026-11-30 10:03:12 - attack 1: 36
+2026-11-30 10:03:12 - attack 0: 8
+2026-11-30 10:03:12 - attack 2: 14
+2026-11-30 10:03:23 - [@model_epoch_11] - Stats
+2026-11-30 10:03:23 - precision: 0.00054
+2026-11-30 10:03:23 - recall: 0.82353
+2026-11-30 10:03:23 - fpr: 0.3693667
+2026-11-30 10:03:23 - fscore: 0.00108
+2026-11-30 10:03:23 - ap: 0.00121
+2026-11-30 10:03:23 - accuracy: 0.63068
+2026-11-30 10:03:23 - balanced_acc: 0.72708
+2026-11-30 10:03:23 - auc: 0.80476
+2026-11-30 10:03:23 - lr(+): 2.22957
+2026-11-30 10:03:23 - dor: 7.96757
+2026-11-30 10:03:23 - mcc: 0.01462
+2026-11-30 10:03:23 - tp: 56
+2026-11-30 10:03:23 - fp: 103983
+2026-11-30 10:03:23 - tn: 177534
+2026-11-30 10:03:23 - fn: 12
+2026-11-30 10:03:23 - precision@10: 0.0
+2026-11-30 10:03:23 - recall@10: 0.0
+2026-11-30 10:03:23 - ap@10: 0.0
+2026-11-30 10:03:23 - precision@50: 0.02
+2026-11-30 10:03:23 - recall@50: 0.01471
+2026-11-30 10:03:23 - ap@50: 0.00054
+2026-11-30 10:03:23 - precision@100: 0.01
+2026-11-30 10:03:23 - recall@100: 0.01471
+2026-11-30 10:03:23 - ap@100: 0.0004
+2026-11-30 10:03:23 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 10:03:23 - percent_detected_attacks: 1.0
+2026-11-30 10:03:23 - fps_if_all_attacks_detected: 10464
+2026-11-30 10:03:23 - tps_if_all_attacks_detected: 6
+2026-11-30 10:03:23 - precision_if_all_attacks_detected: 0.0005730659025787964
+2026-11-30 10:03:23 - recall_if_all_attacks_detected: 0.07999999999999893
+2026-11-30 10:03:23 - adp_score: 0.01
+2026-11-30 10:03:23 - threshold: 22.973911977452346
+2026-11-30 10:03:23 - discrim_score_att_0: -0.3589
+2026-11-30 10:03:23 - discrim_score_att_1: -0.1454
+2026-11-30 10:03:23 - discrim_score_att_2: -0.3255
+2026-11-30 10:03:23 - discrimination: -0.2766
+2026-11-30 10:03:23 - discrim_tp_att_0: 0
+2026-11-30 10:03:23 - discrim_tp_att_1: 0
+2026-11-30 10:03:23 - discrim_tp_att_2: 0
+2026-11-30 10:03:23 - discrim_tp_att_sum: 0
+2026-11-30 10:03:23 - tp_att_0: 0
+2026-11-30 10:03:23 - tp_att_1: 0
+2026-11-30 10:03:23 - tp_att_2: 0
+2026-11-30 10:03:23 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-30 10:03:23 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_11.svg
+2026-11-30 10:03:23 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_11
+
+2026-11-30 10:03:23 - Best epoch (11) stats:
+2026-11-30 10:03:23 - precision: 0.00054
+2026-11-30 10:03:23 - recall: 0.82353
+2026-11-30 10:03:23 - fpr: 0.3693667
+2026-11-30 10:03:23 - fscore: 0.00108
+2026-11-30 10:03:23 - ap: 0.00121
+2026-11-30 10:03:23 - accuracy: 0.63068
+2026-11-30 10:03:23 - balanced_acc: 0.72708
+2026-11-30 10:03:23 - auc: 0.80476
+2026-11-30 10:03:23 - lr(+): 2.22957
+2026-11-30 10:03:23 - dor: 7.96757
+2026-11-30 10:03:23 - mcc: 0.01462
+2026-11-30 10:03:23 - tp: 56
+2026-11-30 10:03:23 - fp: 103983
+2026-11-30 10:03:23 - tn: 177534
+2026-11-30 10:03:23 - fn: 12
+2026-11-30 10:03:23 - precision@10: 0.0
+2026-11-30 10:03:23 - recall@10: 0.0
+2026-11-30 10:03:23 - ap@10: 0.0
+2026-11-30 10:03:23 - precision@50: 0.02
+2026-11-30 10:03:23 - recall@50: 0.01471
+2026-11-30 10:03:23 - ap@50: 0.00054
+2026-11-30 10:03:23 - precision@100: 0.01
+2026-11-30 10:03:23 - recall@100: 0.01471
+2026-11-30 10:03:23 - ap@100: 0.0004
+2026-11-30 10:03:23 - fp_in_malicious_tw_ratio: 0.0
+2026-11-30 10:03:23 - percent_detected_attacks: 1.0
+2026-11-30 10:03:23 - fps_if_all_attacks_detected: 10464
+2026-11-30 10:03:23 - tps_if_all_attacks_detected: 6
+2026-11-30 10:03:23 - precision_if_all_attacks_detected: 0.0005730659025787964
+2026-11-30 10:03:23 - recall_if_all_attacks_detected: 0.07999999999999893
+2026-11-30 10:03:23 - adp_score: 0.01
+2026-11-30 10:03:23 - threshold: 22.973911977452346
+2026-11-30 10:03:23 - discrim_score_att_0: -0.3589
+2026-11-30 10:03:23 - discrim_score_att_1: -0.1454
+2026-11-30 10:03:23 - discrim_score_att_2: -0.3255
+2026-11-30 10:03:23 - discrimination: -0.2766
+2026-11-30 10:03:23 - discrim_tp_att_0: 0
+2026-11-30 10:03:23 - discrim_tp_att_1: 0
+2026-11-30 10:03:23 - discrim_tp_att_2: 0
+2026-11-30 10:03:23 - discrim_tp_att_sum: 0
+2026-11-30 10:03:23 - tp_att_0: 0
+2026-11-30 10:03:23 - tp_att_1: 0
+2026-11-30 10:03:23 - tp_att_2: 0
+2026-11-30 10:03:23 - scores_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-30 10:03:23 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/neat_scores_model_epoch_11.svg
+2026-11-30 10:03:23 - model_path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_11
+2026-11-30 10:03:23 - epoch: 11
+2026-11-30 10:03:23 - nodes_total: 281585
+2026-11-30 10:03:23 - nodes_malicious: 68
+2026-11-30 10:03:23 - nodes_benign: 281517
+2026-11-30 10:03:23 - malicious_detected: 56
+2026-11-30 10:03:23 - malicious_undetected: 12
+2026-11-30 10:03:23 - Best scores file: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/precision_recall_dir/scores_model_epoch_11.pkl
+2026-11-30 10:03:23 - Best model path: /home/artifacts/training/training/46b4a88fb2e4e1a87e1881b3e70961b2c01bd58f6b027e288b0b3d88295cc1ad/CADETS_E3/trained_models/model_epoch_11
+Task done: /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3
+
+[viz] Wrote /home/artifacts/evaluation/evaluation/60cbbc0678168a810d7e6364bba5bd4adf5b71f883e385ba56acc64d372aed00/CADETS_E3/viz_manifest.json
+2026-11-30 10:03:23 - Task triage: /home/artifacts/triage/triage/8cf739436e997070cc03b5ba16debbaf353784897fab0ab424afc84ad5f0c6da/CADETS_E3
+2026-11-30 10:03:23 - ============================================================
+2026-11-30 10:03:23 - Run finished.
+2026-11-30 10:03:23 - ============================================================

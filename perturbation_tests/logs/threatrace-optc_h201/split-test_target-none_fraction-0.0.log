@@ -1,0 +1,13 @@
+2026-11-30 11:35:24 - {'split': 'test', 'target': 'none', 'edge_rule': None, 'edge_types': None, 'fraction': 0.0, 'selection': None, 'seed': None}
+2026-11-30 11:35:24 - python pidsmaker/main.py threatrace optc_h201 
+2026-11-30 11:35:33 - Running pipeline in 'Standard' mode.
+2026-11-30 11:35:33 - Task construction: /home/artifacts/construction/optc_h201/construction/4c7378b0d4297ec14c0d75edb2803e771f821a86788e1ba27ee05b834bf96b4d
+2026-11-30 11:35:33 - Task transformation: /home/artifacts/transformation/optc_h201/transformation/f7af5a19b8566f289fc3f42ec4845723a7eb7381f891abe156d2d335f2397f22
+2026-11-30 11:35:33 - ======= START SUBTASK transformation.py =======
+2026-11-30 11:35:33 - Symlinked '/home/artifacts/transformation/optc_h201/transformation/f7af5a19b8566f289fc3f42ec4845723a7eb7381f891abe156d2d335f2397f22/nx' -> '/home/artifacts/construction/optc_h201/construction/4c7378b0d4297ec14c0d75edb2803e771f821a86788e1ba27ee05b834bf96b4d/nx'.
+Task done: /home/artifacts/transformation/optc_h201/transformation/f7af5a19b8566f289fc3f42ec4845723a7eb7381f891abe156d2d335f2397f22
+
+2026-11-30 11:35:33 - Task featurization: /home/artifacts/featurization/optc_h201/featurization/a14ffc0f4050b624cb0e2a817504ff9898f33dad740b336c18d9b098409f525f
+2026-11-30 11:35:33 - Task feat_inference: /home/artifacts/feat_inference/optc_h201/feat_inference/4b381c75fc6c88261c09b04d53ea0b4ae7e641e0d03f222d8c174d6d58d9c141
+2026-11-30 11:35:33 - Computing edge embeddings...
+2026-11-30 11:38:10 - Computing edge embeddings...
