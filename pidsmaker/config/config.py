@@ -1163,7 +1163,7 @@ TASK_ARGS = {
         "mal_perturbation": {
             "split" : Arg(str,vals=OR(["train","val","train_val","test"])),
             "target": Arg(str, vals=OR(["benign", "malicious", "all"]),desc="Which edges can be lost"),
-            "operation": Arg(str, vals=OR(["remove_neighbors", "remove_edges", "shift_time","remove_network_nodes", "remove_subject_and_network", "remove_random_nodes"])),
+            "operation": Arg(str, vals=OR(["remove_edges", "shift_time"])),
             "selection": Arg(str, vals=OR(["random", "burst", "degree","betweenness", "event_type", "rarity"])),
             "edge_rule": Arg(str, vals=OR(["src_node", "dst_node","both_nodes", "either_node"]),desc="Which edges count as malicious (target=malicious)"),
             "direction": Arg(str, vals=OR(["out", "in", "both"])),

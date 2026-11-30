@@ -540,186 +540,10 @@ SCORERS = {
 }
 
 
-# =============================================================================
-# 7. Operations: node removal
-# =============================================================================
-
-def _remove_neighbors(G, mal_nodes, p, rng) -> nx.Graph: 
-    """
-        Removes neighours of malicious nodes from a graph. For the same <DATASET, MODEL, CONFIG> 
-        the neighbours that are removed are the same.
-
-        Args:
-            G: MultiDiGraph instance
-            mal_nodes: List of malicous nodes present in the dataset 
-            p: Arguments that are going to be used has 'parameters' for the pertubations. The only 
-            pertubation value used in this function are:  p.fraction (percantage of neighbours that
-            are going to be removed) and p.seed (seed used for Random class to ensure reproducibility).
-            rng: Random instance created with the p.seed 
-
-        Returns:
-            A graph with p.fraction of neighbours removed. 
-    
-    """
-    log("*"*50 +"\n")
-    log(f"    Removing malicious nodes neigbors (i.e. sucessors ) with the folowing config:\n{p}")
-    candidate_neighbours = set()
-    # Get candidate neigbours ids
-    for node_id in mal_nodes:
-        try:
-            # log(f"Malicious Node with id [{node_id}] has attrs = {G.nodes[str(node_id)]}")
-            for neighbor in G.neighbors(node_id):
-                if neighbor not in mal_nodes:
-                    candidate_neighbours.add(neighbor)
-        except Exception as e:
-            continue 
-    
-    if len(candidate_neighbours) == 0:
-        log("*"*50 +"\n")
-        return G
-    
-    # Sort list, so that the same seed always starts from the same order
-    log(f"    Total number of candidate neighbours : {len(candidate_neighbours)}")
-    log(f"    Ids of candidate neighbours : {candidate_neighbours}")
-    s_candidate_neighbours = sorted(candidate_neighbours)
-
-    # Calculate how many nodes we are going to remove
-    k = round(len(s_candidate_neighbours) * p.fraction)
-
-    # Remove the k random, distinct candidates (using the seed the rng to ensure seed reproducibility)
-    neighbor_to_remove = rng.sample(s_candidate_neighbours,k)
-    log(f"    Removing the following candidate neighbours = {neighbor_to_remove}")
-    G.remove_nodes_from(neighbor_to_remove)
-    log("*"*50 +"\n")
-
-    return G
-
-
-def _remove_network_nodes(G, mal_nodes, p, rng) -> nx.Graph:
-    """Removes a p.fraction of non malicious network nodes from a graph"""
-    log("*"*50 +"\n")
-    log(f"    Removing network nodes from graph with the folowing config:\n{p}")
-    network_nodes = []
-
-    # E.g. of tuple ('221452', {'node_type': 'subject', 'label': 'None lsof'})
-    # Get network nodes  ids
-    for tuple in G.nodes.data():
-        node_id = tuple[0]
-        node_type = tuple[1]["node_type"] 
-        if node_type == "netflow" and node_id not in mal_nodes:
-            network_nodes.append(node_id)
-
-    if len(network_nodes) == 0:
-        log("*"*50 +"\n")
-        return G
-
-
-    # Sort list, so that the same seed always starts from the same order
-    log(f"    Total number of networks nodes : {len(network_nodes)}")
-    log(f"    Ids of network nodes : {network_nodes}")
-    s_network_nodes = sorted(network_nodes)
-
-    # Calculate how many nodes we are going to remove
-    k = round(len(s_network_nodes) * p.fraction)
-
-    # Remove the k random, distinct candidates (using the seed the rng to ensure seed reproducibility)
-    nodes_to_remove = rng.sample(s_network_nodes,k)
-    log(f"    Removing the following candidate neighbours = {nodes_to_remove}")
-    G.remove_nodes_from(nodes_to_remove)
-    log("*"*50 +"\n")
-    return G
-
-
-def _remove_subject_and_network(G, mal_nodes, p, rng) -> nx.Graph:
-    """Removes a p.fraction of subject nodes that have an edge with a network node"""
-    log("*"*50 +"\n")
-    log(f"    Removing network nodes and first sucessor from graph with the folowing config:\n{p}")
-    network_nodes = []
-
-    # E.g. of tuple ('221452', {'node_type': 'subject', 'label': 'None lsof'})
-    # Get network nodes  ids
-    for tuple in G.nodes.data():
-        node_id = tuple[0]
-        node_type = tuple[1]["node_type"] 
-        if node_type == "netflow" and node_id not in mal_nodes:
-            network_nodes.append(node_id)
-
-    if(len(network_nodes) == 0):
-        log("*"*50 +"\n")
-        return G 
-
-    # Remove first successors of network nodes (i.e. remove subject nodes, except the malicious ones)
-    for id in network_nodes:
-        first_sucessors = [x for x in sorted(list(G.successors(id))) if x not in mal_nodes]
-
-
-        if (len(first_sucessors) == 0):
-            continue
-
-        # Calculate how many nodes we are going to remove
-        k = round(len(first_sucessors) * p.fraction)
-       
-        
-        # Remove the k random, distinct candidates (using the seed the rng to ensure seed reproducibility)
-        nodes_to_remove = rng.sample(first_sucessors,k)
-        log(f"    Removing the following successors (a.k.a subject nodes) = {nodes_to_remove}")
-        G.remove_nodes_from(nodes_to_remove)
-
-    # Removing the network nodes
-    log(f"    Removing the following network nodes = {network_nodes}")
-    G.remove_nodes_from(network_nodes)
-
-
-    log("*"*50 +"\n")
-
-    return G 
-
-
-def _remove_random_nodes(G, mal_nodes, p, rng) -> nx.Graph:
-    """
-    Removes a p.fraction of nodes that are of p.node_types (could remove more than one type, and
-    tipicaly there are three types of node: subject, file, netflow.
-
-    """
-    log("*"*50 +"\n")
-    log(f"    Removing random nodes with the folowing config:\n{p}")
-
-    aux = {}    
-    
-    if p.node_types is not None:
-        node_types = p.node_types.split(",")
-        for type in node_types:
-            aux[type] = []
-    else: 
-        aux = {"subject" : [], "file" : [], "netflow" : []}
-
-
-    # Get ids of node types we want to remove
-    for tuple in G.nodes.data():
-        node_id = tuple[0]
-        node_type = tuple[1]["node_type"] 
-        if node_type not in aux or node_id in mal_nodes:
-            continue  
-        aux[node_type].append(node_id)
-
-
-    # Remove p.fraction nodes from the selected nodes_type       
-    for type, node_list in aux.items():
-        # Calculate how many nodes we are going to remove
-        k = round(len(node_list) * p.fraction)    
-
-        # Remove the k random, distinct candidates (using the seed the rng to ensure seed reproducibility)
-        nodes_to_remove = rng.sample(node_list,k)
-        log(f"    Removing the following {type} nodes = {nodes_to_remove}")
-        G.remove_nodes_from(nodes_to_remove)
-
-    log("*"*50 +"\n")
-
-    return G 
 
 
 # =============================================================================
-# 8. Operations: edges and time
+# 7. Operations: edges and time
 # =============================================================================
 
 def _remove_edges(G: nx.MultiDiGraph, mal_nodes: set[str], p, rng: random.Random) -> nx.Graph: 
@@ -773,7 +597,7 @@ def _shift_time(G, mal_nodes, p, rng) -> nx.Graph:
 
 
 # =============================================================================
-# 9. Entry point
+# 8. Entry point
 # =============================================================================
 
 def main(G: nx.Graph, cfg) ->nx.Graph:
@@ -795,20 +619,10 @@ def main(G: nx.Graph, cfg) ->nx.Graph:
 
     rng = random.Random(p.seed)
 
-    if p.operation == "remove_neighbors" :
-        nr_nodes = len(G.nodes)
-        G = _remove_neighbors(G,mal_nodes,p,rng)
-        log(f"     Original graph had [{nr_nodes}] nodes after removing neighbours it has [{len(G.nodes)}] nodes")
-    elif p.operation == "remove_edges":
+    if p.operation == "remove_edges":
         G = _remove_edges(G, mal_nodes, p, rng)
     elif p.operation == "shift_time":
         G = _shift_time(G, mal_nodes, p, rng)
-    elif p.operation == "remove_network_nodes":
-        G = _remove_network_nodes(G, mal_nodes, p, rng)
-    elif p.operation == "remove_subject_and_network":
-        G = _remove_subject_and_network(G, mal_nodes, p, rng)
-    elif p.operation == "remove_random_nodes":
-        G = _remove_random_nodes(G, mal_nodes, p, rng) 
     else:
         log("Operation doesnt exist, returning unperturbed graph")
     #log(f"    {G.nodes(data=True)}")
