@@ -1,28 +1,96 @@
-2026-11-30 11:31:56 - {'split': 'test', 'target': 'none', 'edge_rule': None, 'edge_types': None, 'fraction': 0.0, 'selection': None, 'seed': None}
-2026-11-30 11:31:56 - python pidsmaker/main.py kairos CADETS_E3 
-2026-11-30 11:32:05 - Running pipeline in 'Standard' mode.
-2026-11-30 11:32:05 - Task construction: /home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037
-2026-11-30 11:32:05 - Task transformation: /home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124
-2026-11-30 11:32:05 - ======= START SUBTASK transformation.py =======
-2026-11-30 11:32:05 - Symlinked '/home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124/nx' -> '/home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037/nx'.
+2026-12-02 23:50:28 - {'split': 'test', 'target': 'none', 'edge_rule': None, 'edge_types': None, 'fraction': 0.0, 'selection': None, 'seed': None}
+2026-12-02 23:50:28 - python pidsmaker/main.py kairos CADETS_E3 
+2026-12-02 23:50:37 - Running pipeline in 'Standard' mode.
+2026-12-02 23:50:37 - Task construction: /home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037
+2026-12-02 23:50:37 - Task transformation: /home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124
+2026-12-02 23:50:37 - ======= START SUBTASK transformation.py =======
+2026-12-02 23:50:37 - Symlinked '/home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124/nx' -> '/home/artifacts/construction/CADETS_E3/construction/f81fa2de3df4c9563902ee22217bfb69bb4f5e5474ce0f60006a0d891cbb3037/nx'.
 Task done: /home/artifacts/transformation/CADETS_E3/transformation/362092f49aec412faf550bc4d44d5d692aebbb9bb856dcca3ced57e32caad124
 
-2026-11-30 11:32:05 - Task featurization: /home/artifacts/featurization/CADETS_E3/featurization/99b0773f089dcef33ae9aaddaf4352a72aef2925240f7169e353a4dcd08fbba6
-2026-11-30 11:32:05 - Task feat_inference: /home/artifacts/feat_inference/CADETS_E3/feat_inference/addcd2c208678f80ce5ad67d2df12176fd1a618fcd86ca6b50c3637314534518
-2026-11-30 11:32:05 - ======= START SUBTASK feat_inference_HFH.py =======
-2026-11-30 11:32:10 - Embedding all nodes in the dataset...
-2026-11-30 11:34:09 - Computing edge embeddings...
-2026-11-30 11:36:06 - Computing edge embeddings...
-2026-11-30 11:36:27 - Computing edge embeddings...
+2026-12-02 23:50:37 - Task featurization: /home/artifacts/featurization/CADETS_E3/featurization/99b0773f089dcef33ae9aaddaf4352a72aef2925240f7169e353a4dcd08fbba6
+2026-12-02 23:50:37 - Task feat_inference: /home/artifacts/feat_inference/CADETS_E3/feat_inference/addcd2c208678f80ce5ad67d2df12176fd1a618fcd86ca6b50c3637314534518
+2026-12-02 23:50:37 - ======= START SUBTASK feat_inference_HFH.py =======
+2026-12-02 23:50:42 - Embedding all nodes in the dataset...
+2026-12-02 23:52:40 - Computing edge embeddings...
+2026-12-02 23:54:12 - Computing edge embeddings...
+2026-12-02 23:54:27 - Computing edge embeddings...
 Task done: /home/artifacts/feat_inference/CADETS_E3/feat_inference/addcd2c208678f80ce5ad67d2df12176fd1a618fcd86ca6b50c3637314534518
 
-2026-11-30 11:37:44 - Task batching: /home/artifacts/batching/batching/9aee49fe33cb4bf52f2e23d78d1cf0f61842fc26d9f092a7b7aa0e9f348e8a6f/CADETS_E3
-2026-11-30 11:37:44 - Task training: /home/artifacts/training/training/efda10d4573510e929253ef11dbfe7d4ffafc3397221e1a03bd7e4d4d88c48d2/CADETS_E3
-2026-11-30 11:37:44 - ======= START SUBTASK training.py =======
-2026-11-30 11:37:44 - ======= START SUBTASK training_loop.py =======
-2026-11-30 11:37:44 - Force graphs loading to save storage.
+2026-12-02 23:55:25 - Task batching: /home/artifacts/batching/batching/9aee49fe33cb4bf52f2e23d78d1cf0f61842fc26d9f092a7b7aa0e9f348e8a6f/CADETS_E3
+2026-12-02 23:55:25 - Task training: /home/artifacts/training/training/efda10d4573510e929253ef11dbfe7d4ffafc3397221e1a03bd7e4d4d88c48d2/CADETS_E3
+2026-12-02 23:55:25 - ======= START SUBTASK training.py =======
+2026-12-02 23:55:25 - ======= START SUBTASK training_loop.py =======
+2026-12-02 23:55:25 - Force graphs loading to save storage.
 Max node in CADETS_E3: 2682632
-2026-11-30 11:38:02 - Creating TGN batches...
-2026-11-30 11:38:05 - Creating TGN batches...
-2026-11-30 11:38:05 - Creating TGN batches...
-2026-11-30 11:38:07 - Computing TGN last neighbor graphs...
+2026-12-02 23:55:35 - Creating TGN batches...
+2026-12-02 23:55:38 - Creating TGN batches...
+2026-12-02 23:55:38 - Creating TGN batches...
+2026-12-02 23:55:40 - Computing TGN last neighbor graphs...
+2026-12-02 23:59:51 - Computing TGN last neighbor graphs...
+2026-12-03 00:00:34 - Computing TGN last neighbor graphs...
+2026-12-03 00:03:12 - 
+2026-12-03 00:03:12 - Dataset statistics
+2026-12-03 00:03:13 - Train num graphs: 3549
+2026-12-03 00:03:13 - Train edges | mean: 929 | min: 1 | max: 1024
+2026-12-03 00:03:13 - Train nodes | mean: 308 | min: 2 | max: 1030
+2026-12-03 00:03:13 - 
+2026-12-03 00:03:13 - Val num graphs: 566
+2026-12-03 00:03:13 - Val edges | mean: 920 | min: 1 | max: 1024
+2026-12-03 00:03:13 - Val nodes | mean: 300 | min: 2 | max: 1030
+2026-12-03 00:03:13 - 
+2026-12-03 00:03:13 - Test num graphs: 2126
+2026-12-03 00:03:13 - Test edges | mean: 935 | min: 3 | max: 1024
+2026-12-03 00:03:13 - Test nodes | mean: 292 | min: 6 | max: 1030
+2026-12-03 00:03:13 - 
+2026-12-03 00:03:13 - Reindexing graphs...
+2026-12-03 00:06:09 - Reindexing graphs...
+2026-12-03 00:06:36 - Reindexing graphs...
+2026-12-03 00:08:20 - Graph data loaded.
+2026-12-03 00:08:51 - Training...
+2026-12-03 00:18:28 - [@epoch00] Training finished - GPU memory: 2.37 GB | CPU memory: 1.01 GB | Mean Loss: 1.2024
+
+2026-12-03 00:18:28 - Validation...
+Traceback (most recent call last):
+  File "/home/pids/pidsmaker/main.py", line 343, in <module>
+    main(cfg, project=args.project, exp=exp_name, sweep_id=args.sweep_id)
+  File "/home/pids/pidsmaker/main.py", line 288, in main
+    run_pipeline_with_experiments(cfg)
+  File "/home/pids/pidsmaker/main.py", line 202, in run_pipeline_with_experiments
+    metrics, times = run_pipeline(cfg)
+  File "/home/pids/pidsmaker/main.py", line 175, in run_pipeline
+    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
+  File "/home/pids/pidsmaker/main.py", line 175, in <dictcomp>
+    task_results = {task: run_task(task, cfg, method, iteration) for task in tasks}
+  File "/home/pids/pidsmaker/main.py", line 158, in run_task
+    return_value = module.main(cfg)
+  File "/home/pids/pidsmaker/tasks/training.py", line 11, in main
+    return training_loop.main(cfg)
+  File "/home/pids/pidsmaker/detection/training_methods/training_loop.py", line 274, in main
+    test_stats = inference_loop.main(
+  File "/home/pids/pidsmaker/detection/training_methods/inference_loop.py", line 303, in main
+    losses = test_fn(
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/pids/pidsmaker/detection/training_methods/inference_loop.py", line 31, in test_edge_level
+    model.eval()
+  File "/home/pids/pidsmaker/model.py", line 251, in eval
+    super().eval()
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/module.py", line 2417, in eval
+    return self.train(False)
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/module.py", line 2398, in train
+    module.train(mode)
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/module.py", line 2398, in train
+    module.train(mode)
+  File "/home/pids/pidsmaker/tgn.py", line 190, in train
+    self._update_memory(torch.arange(self.num_nodes, device=self.memory.device))
+  File "/home/pids/pidsmaker/tgn.py", line 128, in _update_memory
+    memory, last_update = self._get_updated_memory(n_id)
+  File "/home/pids/pidsmaker/tgn.py", line 148, in _get_updated_memory
+    memory = self.gru(aggr, self.memory[n_id])
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/pids/lib/python3.9/site-packages/torch/nn/modules/rnn.py", line 1439, in forward
+    ret = _VF.gru_cell(
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.00 GiB. GPU 0 has a total capacty of 31.73 GiB of which 4.27 GiB is free. Process 182793 has 1018.00 MiB memory in use. Process 2561167 has 1.61 GiB memory in use. Process 3117342 has 428.00 MiB memory in use. Process 1879677 has 1.27 GiB memory in use. Process 1567924 has 1.27 GiB memory in use. Process 161967 has 3.50 GiB memory in use. Process 2684427 has 1.56 GiB memory in use. Process 2882583 has 16.82 GiB memory in use. Of the allocated memory 16.35 GiB is allocated by PyTorch, and 95.04 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF

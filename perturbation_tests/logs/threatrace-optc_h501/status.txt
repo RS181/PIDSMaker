@@ -1,1 +1,11 @@
 2026-11-30 11:36:52 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-none_fraction-0.0.log | 
+2026-12-01 11:57:11 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-none_fraction-0.0.log | exit code 0
+2026-12-01 11:57:11 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-15.log | 
+2026-12-01 11:57:11 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-16.log | 
+2026-12-01 11:57:11 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-17.log | 
+2026-12-03 09:11:08 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-16.log | exit code 0
+2026-12-03 09:11:08 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.3_selection-random_seed-15.log | 
+2026-12-03 09:13:55 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-15.log | exit code 0
+2026-12-03 09:13:55 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.3_selection-random_seed-16.log | 
+2026-12-03 09:14:30 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.1_selection-random_seed-17.log | exit code 0
+2026-12-03 09:14:30 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.3_selection-random_seed-17.log | 
