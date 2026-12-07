@@ -1275,3 +1275,347 @@
 2026-12-03 08:26:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | 
 2026-12-03 08:57:06 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | exit code 1
 2026-12-03 08:57:06 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | 
+2026-12-03 09:27:28 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-03 09:27:28 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | 
+2026-12-03 09:57:58 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-03 09:57:58 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-03 10:28:18 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-03 10:28:18 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-03 10:59:22 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-03 10:59:22 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | 
+2026-12-03 11:28:10 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-03 11:28:10 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | 
+2026-12-03 11:57:50 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-03 11:57:50 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-03 12:28:17 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-03 12:28:17 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-03 12:57:33 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-03 12:57:33 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | 
+2026-12-03 13:26:37 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-03 13:26:37 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | 
+2026-12-03 13:57:13 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-03 13:57:13 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | 
+2026-12-03 14:27:33 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-03 14:27:33 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | 
+2026-12-03 14:57:11 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-03 14:57:11 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | 
+2026-12-03 15:27:02 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-03 15:27:02 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | 
+2026-12-03 15:57:31 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-03 15:57:31 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | 
+2026-12-03 16:27:07 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-03 16:27:07 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | 
+2026-12-03 16:56:17 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-03 16:56:17 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | 
+2026-12-03 17:25:58 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-03 17:25:58 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | 
+2026-12-03 17:55:16 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-03 17:55:16 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | 
+2026-12-03 18:24:48 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-03 18:24:48 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | 
+2026-12-03 18:54:07 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-03 18:54:07 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | 
+2026-12-03 19:22:32 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-03 19:22:32 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | 
+2026-12-03 19:50:14 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-03 19:50:14 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | 
+2026-12-03 20:18:50 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-03 20:18:50 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | 
+2026-12-03 20:47:19 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-03 20:47:19 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | 
+2026-12-03 21:13:11 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-03 21:13:11 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | 
+2026-12-03 21:40:47 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-03 21:40:47 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | 
+2026-12-03 22:07:19 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-03 22:07:19 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | 
+2026-12-03 22:33:51 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-03 22:33:51 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | 
+2026-12-03 22:59:50 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-03 22:59:50 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | 
+2026-12-03 23:26:20 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-04 08:52:54 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | 
+2026-12-04 09:28:25 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | exit code 1
+2026-12-04 09:28:25 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-04 10:06:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-04 10:06:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-04 10:46:51 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-04 10:46:51 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-04 11:27:13 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-04 11:27:13 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-04 12:06:56 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-04 12:06:56 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | 
+2026-12-04 12:46:27 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-04 12:46:27 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | 
+2026-12-04 13:22:31 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-04 13:22:31 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | 
+2026-12-04 14:00:25 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-04 14:00:25 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | 
+2026-12-04 14:36:43 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-04 14:36:43 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | 
+2026-12-04 15:09:45 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-04 15:09:45 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | 
+2026-12-04 15:42:22 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-04 15:42:22 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | 
+2026-12-04 16:16:01 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-04 16:16:01 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | 
+2026-12-04 16:49:52 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-04 16:49:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | 
+2026-12-04 17:22:19 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-04 17:22:19 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | 
+2026-12-04 17:52:55 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-04 17:52:55 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | 
+2026-12-04 18:22:57 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-04 18:22:57 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | 
+2026-12-04 18:52:42 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-04 18:52:42 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | 
+2026-12-04 19:21:34 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-04 19:21:34 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | 
+2026-12-04 19:50:33 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-04 19:50:33 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | 
+2026-12-04 20:21:20 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-04 20:21:20 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-04 20:50:19 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-04 20:50:19 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-04 21:18:58 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-04 21:18:58 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | 
+2026-12-04 21:47:15 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-04 21:47:15 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | 
+2026-12-04 22:14:37 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-04 22:14:37 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-04 22:41:32 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-04 22:41:32 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-04 23:08:08 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-04 23:08:08 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | 
+2026-12-04 23:34:46 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-04 23:34:46 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | 
+2026-12-05 00:02:12 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-05 00:02:12 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | 
+2026-12-05 00:29:29 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-05 00:29:29 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | 
+2026-12-05 00:56:30 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-05 00:56:30 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | 
+2026-12-05 01:22:48 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-05 01:22:48 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | 
+2026-12-05 01:23:42 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-05 01:23:42 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | 
+2026-12-05 01:23:51 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-05 01:23:51 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | 
+2026-12-05 01:24:01 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-05 01:24:01 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | 
+2026-12-05 01:24:11 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-05 01:24:11 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | 
+2026-12-05 01:24:22 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-05 01:24:22 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | 
+2026-12-05 01:24:32 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-05 01:24:32 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | 
+2026-12-05 01:24:43 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-05 01:24:43 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | 
+2026-12-05 01:24:53 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-05 01:24:53 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | 
+2026-12-05 01:25:01 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-05 01:25:01 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | 
+2026-12-05 01:25:10 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-05 01:25:10 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | 
+2026-12-05 01:25:19 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-05 01:25:19 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | 
+2026-12-05 01:25:29 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-05 01:25:29 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | 
+2026-12-05 01:25:39 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-05 01:25:39 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | 
+2026-12-05 01:25:48 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-05 01:25:48 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | 
+2026-12-05 01:25:57 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-05 01:25:57 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | 
+2026-12-05 01:26:07 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-05 01:26:07 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | 
+2026-12-05 01:26:15 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-05 09:22:54 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | 
+2026-12-05 09:57:25 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | exit code 1
+2026-12-05 09:57:25 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-05 10:25:37 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-05 10:25:37 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-05 10:53:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-05 10:53:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-05 11:21:04 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-05 11:21:04 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-05 11:48:38 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-05 11:48:38 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | 
+2026-12-05 12:15:53 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-05 12:15:53 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | 
+2026-12-05 12:43:41 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-05 12:43:41 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | 
+2026-12-05 13:11:10 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-05 13:11:10 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | 
+2026-12-05 13:38:26 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-05 13:38:26 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | 
+2026-12-05 14:06:20 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-05 14:06:20 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | 
+2026-12-05 14:33:40 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-05 14:33:40 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | 
+2026-12-05 15:01:38 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-05 15:01:38 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | 
+2026-12-05 15:29:43 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-05 15:29:43 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | 
+2026-12-05 15:56:54 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-05 15:56:54 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | 
+2026-12-05 16:25:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-05 16:25:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | 
+2026-12-05 16:53:36 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-05 16:53:36 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | 
+2026-12-05 17:21:37 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-05 17:21:37 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | 
+2026-12-05 17:49:39 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-05 17:49:39 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | 
+2026-12-05 18:17:38 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-05 18:17:38 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | 
+2026-12-05 18:45:05 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-05 18:45:05 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-05 19:12:29 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-05 19:12:29 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-05 19:39:46 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-05 19:39:46 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | 
+2026-12-05 20:07:01 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-05 20:07:01 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | 
+2026-12-05 20:35:34 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-05 20:35:34 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-05 21:02:32 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-05 21:02:32 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-05 21:29:40 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-05 21:29:40 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | 
+2026-12-05 21:57:17 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-05 21:57:17 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | 
+2026-12-05 22:24:02 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-05 22:24:02 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | 
+2026-12-05 22:51:30 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-05 22:51:30 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | 
+2026-12-05 23:19:08 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-05 23:19:08 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | 
+2026-12-05 23:22:54 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-05 23:22:54 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | 
+2026-12-05 23:49:31 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-05 23:49:31 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | 
+2026-12-06 00:16:36 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-06 00:16:36 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | 
+2026-12-06 00:43:11 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-06 00:43:11 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | 
+2026-12-06 01:09:52 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-06 01:09:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | 
+2026-12-06 01:36:38 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-06 01:36:38 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | 
+2026-12-06 02:01:56 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-06 02:01:56 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | 
+2026-12-06 02:27:52 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-06 02:27:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | 
+2026-12-06 02:54:22 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-06 02:54:22 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | 
+2026-12-06 03:19:09 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-06 03:19:09 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | 
+2026-12-06 03:44:09 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-06 03:44:09 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | 
+2026-12-06 04:09:20 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-06 04:09:20 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | 
+2026-12-06 04:33:20 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-06 04:33:20 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | 
+2026-12-06 04:57:07 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-06 04:57:07 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | 
+2026-12-06 05:20:55 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-06 05:20:55 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | 
+2026-12-06 05:44:03 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-06 05:44:03 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | 
+2026-12-06 06:07:49 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-06 06:07:49 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | 
+2026-12-06 06:31:00 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-06 14:27:00 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | 
+2026-12-06 14:52:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-none_fraction-0.0.log | exit code 1
+2026-12-06 14:52:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-06 15:19:52 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-06 15:19:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-06 15:47:14 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-06 15:47:14 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-06 16:14:18 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-06 16:14:18 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-06 16:41:54 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-06 16:41:54 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | 
+2026-12-06 17:09:18 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-dst_node_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-06 17:09:18 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | 
+2026-12-06 17:36:46 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-06 17:36:46 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | 
+2026-12-06 18:04:52 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-06 18:04:52 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | 
+2026-12-06 18:32:39 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-06 18:32:39 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | 
+2026-12-06 19:00:33 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-06 19:00:33 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | 
+2026-12-06 19:28:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-06 19:28:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | 
+2026-12-06 19:56:10 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-06 19:56:10 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | 
+2026-12-06 20:23:34 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-06 20:23:34 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | 
+2026-12-06 20:51:40 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-06 20:51:40 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | 
+2026-12-06 21:19:24 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-06 21:19:24 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | 
+2026-12-06 21:46:55 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-06 21:46:55 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | 
+2026-12-06 22:14:26 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-06 22:14:26 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | 
+2026-12-06 22:42:31 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-06 22:42:31 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | 
+2026-12-06 23:09:27 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-both_nodes_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-06 23:09:27 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | 
+2026-12-06 23:37:11 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-06 23:37:11 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-07 00:04:08 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-07 00:04:08 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | 
+2026-12-07 00:31:22 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-07 00:31:22 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | 
+2026-12-07 00:58:15 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-07 00:58:15 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | 
+2026-12-07 01:25:02 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-07 01:25:02 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | 
+2026-12-07 01:52:09 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-07 01:52:09 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | 
+2026-12-07 02:19:23 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-07 02:19:23 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | 
+2026-12-07 02:46:53 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-07 02:46:53 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | 
+2026-12-07 03:13:55 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-07 03:13:55 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | 
+2026-12-07 03:40:46 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-07 03:40:46 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | 
+2026-12-07 04:07:42 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-07 04:07:42 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | 
+2026-12-07 04:34:44 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-07 04:34:44 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | 
+2026-12-07 05:01:37 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-16.log | exit code 1
+2026-12-07 05:01:37 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | 
+2026-12-07 05:28:24 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-malicious_edge_rule-either_node_fraction-0.9_selection-random_seed-17.log | exit code 1
+2026-12-07 05:28:24 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | 
+2026-12-07 05:55:05 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-15.log | exit code 1
+2026-12-07 05:55:05 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | 
+2026-12-07 06:22:03 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-16.log | exit code 1
+2026-12-07 06:22:03 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | 
+2026-12-07 06:49:01 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.1_selection-random_seed-17.log | exit code 1
+2026-12-07 06:49:01 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | 
+2026-12-07 07:14:50 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-15.log | exit code 1
+2026-12-07 07:14:50 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | 
+2026-12-07 07:40:35 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-16.log | exit code 1
+2026-12-07 07:40:35 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | 
+2026-12-07 08:06:18 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.3_selection-random_seed-17.log | exit code 1
+2026-12-07 08:06:18 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | 
+2026-12-07 08:32:08 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-15.log | exit code 1
+2026-12-07 08:32:08 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | 
+2026-12-07 08:57:12 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-16.log | exit code 1
+2026-12-07 08:57:12 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | 
+2026-12-07 09:22:23 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.5_selection-random_seed-17.log | exit code 1
+2026-12-07 09:22:23 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | 
+2026-12-07 09:46:28 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-15.log | exit code 1
+2026-12-07 09:46:28 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | 
+2026-12-07 10:11:41 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-16.log | exit code 1
+2026-12-07 10:11:41 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | 
+2026-12-07 10:36:04 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.7_selection-random_seed-17.log | exit code 1
+2026-12-07 10:36:04 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | 
+2026-12-07 10:59:36 | FAIL  | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-15.log | exit code 1
+2026-12-07 10:59:36 | START | ./perturbation_tests/logs/kairos-CADETS_E3/split-test_target-all_fraction-0.9_selection-random_seed-16.log | 
