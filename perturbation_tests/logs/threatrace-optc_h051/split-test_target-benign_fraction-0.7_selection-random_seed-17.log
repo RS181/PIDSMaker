@@ -2404,3 +2404,1312 @@ Max node in optc_h051: 3946007
 2026-12-07 09:10:03 - [@epoch01] Validation finished - Val Loss: 0.0003
 
 2026-12-07 09:10:03 - Testing...
+2026-12-07 11:48:17 - [@epoch01] Test finished - Test Loss: 0.0006
+
+2026-12-07 11:48:17 - Training...
+2026-12-07 11:48:22 - [@epoch02] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0035
+
+2026-12-07 11:48:22 - Training...
+2026-12-07 11:48:26 - [@epoch03] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0034
+
+2026-12-07 11:48:26 - Validation...
+2026-12-07 13:54:13 - [@epoch03] Validation finished - Val Loss: 0.0003
+
+2026-12-07 13:54:13 - Testing...
+2026-12-07 16:30:46 - [@epoch03] Test finished - Test Loss: 0.0006
+
+2026-12-07 16:30:46 - Training...
+2026-12-07 16:30:51 - [@epoch04] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0032
+
+2026-12-07 16:30:51 - Training...
+2026-12-07 16:30:55 - [@epoch05] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0031
+
+2026-12-07 16:30:55 - Validation...
+2026-12-07 18:36:52 - [@epoch05] Validation finished - Val Loss: 0.0003
+
+2026-12-07 18:36:52 - Testing...
+2026-12-07 21:14:59 - [@epoch05] Test finished - Test Loss: 0.0006
+
+2026-12-07 21:14:59 - Training...
+2026-12-07 21:15:03 - [@epoch06] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0029
+
+2026-12-07 21:15:03 - Training...
+2026-12-07 21:15:08 - [@epoch07] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0030
+
+2026-12-07 21:15:08 - Validation...
+2026-12-07 23:20:29 - [@epoch07] Validation finished - Val Loss: 0.0003
+
+2026-12-07 23:20:29 - Testing...
+2026-12-08 01:56:14 - [@epoch07] Test finished - Test Loss: 0.0006
+
+2026-12-08 01:56:14 - Training...
+2026-12-08 01:56:19 - [@epoch08] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0029
+
+2026-12-08 01:56:19 - Training...
+2026-12-08 01:56:23 - [@epoch09] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0029
+
+2026-12-08 01:56:23 - Validation...
+2026-12-08 03:54:02 - [@epoch09] Validation finished - Val Loss: 0.0003
+
+2026-12-08 03:54:02 - Testing...
+2026-12-08 06:30:12 - [@epoch09] Test finished - Test Loss: 0.0006
+
+2026-12-08 06:30:12 - Training...
+2026-12-08 06:30:17 - [@epoch10] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0028
+
+2026-12-08 06:30:17 - Training...
+2026-12-08 06:30:21 - [@epoch11] Training finished - GPU memory: 0.08 GB | CPU memory: 0.00 GB | Mean Loss: 0.0028
+
+2026-12-08 06:30:21 - Validation...
+2026-12-08 08:35:20 - [@epoch11] Validation finished - Val Loss: 0.0004
+
+2026-12-08 08:35:21 - Testing...
+2026-12-08 11:11:48 - [@epoch11] Test finished - Test Loss: 0.0006
+
+Task done: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051
+
+2026-12-08 11:11:48 - Task evaluation: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051
+2026-12-08 11:11:59 - Computing time-window labels...
+2026-12-08 11:12:13 - Node GT: found 135928 event timestamps with malicious activity
+2026-12-08 11:12:17 - Matched 135623/135928 event timestamps to test time windows.
+2026-12-08 11:12:17 - TW 230 -> 12 malicious nodes + 12694 malicious edges
+2026-12-08 11:12:17 - TW 231 -> 33 malicious nodes + 34162 malicious edges
+2026-12-08 11:12:17 - TW 232 -> 48 malicious nodes + 33473 malicious edges
+2026-12-08 11:12:17 - TW 233 -> 25 malicious nodes + 14871 malicious edges
+2026-12-08 11:12:17 - TW 234 -> 19 malicious nodes + 11995 malicious edges
+2026-12-08 11:12:17 - TW 235 -> 12 malicious nodes + 33321 malicious edges
+2026-12-08 11:12:17 - TW 236 -> 15 malicious nodes + 32358 malicious edges
+2026-12-08 11:12:17 - TW 237 -> 15 malicious nodes + 12769 malicious edges
+2026-12-08 11:12:17 - TW 238 -> 14 malicious nodes + 12726 malicious edges
+2026-12-08 11:12:17 - TW 239 -> 14 malicious nodes + 33798 malicious edges
+2026-12-08 11:12:17 - TW 240 -> 17 malicious nodes + 62561 malicious edges
+2026-12-08 11:12:17 - TW 241 -> 13 malicious nodes + 16284 malicious edges
+2026-12-08 11:12:17 - TW 242 -> 22 malicious nodes + 21299 malicious edges
+2026-12-08 11:12:18 - TW 243 -> 15 malicious nodes + 49450 malicious edges
+2026-12-08 11:12:18 - TW 244 -> 24 malicious nodes + 4172 malicious edges
+2026-12-08 11:12:18 - Total distinct malicious nodes across time windows: 114 / 114 ground-truth nodes
+
+2026-12-08 11:12:18 - [@model_epoch_0] - Test Evaluation
+2026-12-08 11:12:28 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_0...
+2026-12-08 11:12:28 - Threshold: 1.500
+2026-12-08 11:12:28 - Compute labels...
+2026-12-08 11:14:16 - Analysis of malicious nodes:
+2026-12-08 11:14:16 - -> Malicious node 50632  : loss=12.931 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:14:16 - -> Malicious node 50665  : loss=10.383 | is TP: ✅ None
+2026-12-08 11:14:17 - -> Malicious node 81878  : loss=12.931 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:14:17 - -> Malicious node 7260   : loss=4.883 | is TP: ✅ gpupdate.exe
+2026-12-08 11:14:17 - -> Malicious node 9141   : loss=8.269 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:14:17 - -> Malicious node 9144   : loss=9.961 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 9148   : loss=4.801 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 9155   : loss=8.882 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 9630   : loss=8.153 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 9633   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:14:17 - -> Malicious node 9662   : loss=6.485 | is TP: ✅ sc.exe
+2026-12-08 11:14:17 - -> Malicious node 9670   : loss=6.192 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:14:17 - -> Malicious node 1335097: loss=7.335 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1335120: loss=10.166 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:14:17 - -> Malicious node 9709   : loss=7.361 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 9711   : loss=4.880 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9720   : loss=5.094 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9727   : loss=4.814 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:14:17 - -> Malicious node 9729   : loss=4.928 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9732   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9736   : loss=7.324 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9741   : loss=5.075 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:14:17 - -> Malicious node 9743   : loss=4.872 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9747   : loss=7.638 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9751   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9754   : loss=5.017 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9759   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 1341595: loss=7.325 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1341892: loss=7.293 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1342165: loss=7.316 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1342437: loss=7.293 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1342545: loss=6.776 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1342687: loss=7.322 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1342882: loss=6.293 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1343185: loss=7.308 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1343861: loss=7.308 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1344490: loss=7.325 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 9765   : loss=5.045 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9771   : loss=4.844 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9774   : loss=5.019 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9778   : loss=4.789 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9782   : loss=8.944 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9790   : loss=5.077 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9798   : loss=5.019 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9806   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9820   : loss=4.779 | is TP: ✅ cmd.exe
+2026-12-08 11:14:17 - -> Malicious node 9826   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9840   : loss=5.019 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9846   : loss=4.580 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9855   : loss=11.338 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9859   : loss=4.801 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9870   : loss=4.621 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 9874   : loss=6.262 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 92445  : loss=7.241 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:14:17 - -> Malicious node 1344971: loss=7.363 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1345109: loss=7.303 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1345310: loss=7.290 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1345457: loss=7.322 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1345733: loss=7.274 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1346058: loss=7.232 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1346387: loss=7.280 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1346956: loss=7.290 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1347532: loss=7.037 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1347958: loss=7.037 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1348379: loss=8.675 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:14:17 - -> Malicious node 1348380: loss=10.166 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:14:17 - -> Malicious node 1348444: loss=7.290 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1348777: loss=7.347 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1349080: loss=7.306 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1349249: loss=7.321 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1349391: loss=7.343 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 9878   : loss=4.864 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9884   : loss=4.803 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9887   : loss=4.981 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9897   : loss=8.269 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9901   : loss=6.198 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:14:17 - -> Malicious node 9904   : loss=8.153 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 1349752: loss=7.318 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1350207: loss=7.299 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1350770: loss=7.299 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1351279: loss=6.791 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1351758: loss=7.032 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1352341: loss=7.032 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1352699: loss=7.389 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1352718: loss=10.166 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:14:17 - -> Malicious node 9964   : loss=5.184 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:14:17 - -> Malicious node 10199  : loss=7.047 | is TP: ✅ gpupdate.exe
+2026-12-08 11:14:17 - -> Malicious node 10205  : loss=5.264 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:14:17 - -> Malicious node 10204  : loss=5.132 | is TP: ✅ gpupdate.exe
+2026-12-08 11:14:17 - -> Malicious node 10301  : loss=3.896 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 10397  : loss=3.936 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 10437  : loss=3.851 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 1396226: loss=10.166 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:14:17 - -> Malicious node 1396266: loss=8.676 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:14:17 - -> Malicious node 10645  : loss=7.324 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 10646  : loss=8.082 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:14:17 - -> Malicious node 10655  : loss=6.079 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:14:17 - -> Malicious node 10658  : loss=6.328 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:14:17 - -> Malicious node 10682  : loss=6.350 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:14:17 - -> Malicious node 10694  : loss=6.219 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:14:17 - -> Malicious node 10736  : loss=4.652 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:14:17 - -> Malicious node 10740  : loss=5.074 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:14:17 - -> Malicious node 96561  : loss=9.310 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:14:17 - -> Malicious node 96564  : loss=8.781 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:14:17 - -> Malicious node 1418289: loss=7.372 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:14:17 - -> Malicious node 1418294: loss=7.372 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:14:17 - -> Malicious node 1418295: loss=7.372 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:14:17 - -> Malicious node 1418296: loss=7.372 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:14:17 - -> Malicious node 1418303: loss=10.166 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:14:17 - -> Malicious node 1418304: loss=10.166 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:14:17 - -> Malicious node 1418307: loss=10.166 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:14:17 - -> Malicious node 1418373: loss=10.166 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:14:17 - -> Malicious node 1418426: loss=7.181 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:14:17 - -> Malicious node 1418429: loss=10.166 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:14:17 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+Authorization required, but no authorization protocol specified
+
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:15:17 - TPs per attack:
+2026-12-08 11:15:17 - attack 0: 114
+2026-12-08 11:15:36 - [@model_epoch_0] - Stats
+2026-12-08 11:15:36 - precision: 0.00016
+2026-12-08 11:15:36 - recall: 1.0
+2026-12-08 11:15:36 - fpr: 0.99873
+2026-12-08 11:15:36 - fscore: 0.00032
+2026-12-08 11:15:36 - ap: 0.00087
+2026-12-08 11:15:36 - accuracy: 0.00143
+2026-12-08 11:15:36 - balanced_acc: 0.50064
+2026-12-08 11:15:36 - auc: 0.1086
+2026-12-08 11:15:36 - lr(+): 1.00127
+2026-12-08 11:15:36 - dor: 1.03854e+17
+2026-12-08 11:15:36 - mcc: 0.00045
+2026-12-08 11:15:36 - tp: 114
+2026-12-08 11:15:36 - fp: 716389
+2026-12-08 11:15:36 - tn: 911
+2026-12-08 11:15:36 - fn: 0
+2026-12-08 11:15:36 - precision@10: 0.1
+2026-12-08 11:15:36 - recall@10: 0.00877
+2026-12-08 11:15:36 - ap@10: 0.03333
+2026-12-08 11:15:36 - precision@50: 0.02
+2026-12-08 11:15:36 - recall@50: 0.00877
+2026-12-08 11:15:36 - ap@50: 0.00667
+2026-12-08 11:15:36 - precision@100: 0.01
+2026-12-08 11:15:36 - recall@100: 0.00877
+2026-12-08 11:15:36 - ap@100: 0.00333
+2026-12-08 11:15:36 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:15:36 - percent_detected_attacks: 1.0
+2026-12-08 11:15:36 - fps_if_all_attacks_detected: 11
+2026-12-08 11:15:36 - tps_if_all_attacks_detected: 0
+2026-12-08 11:15:36 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:15:36 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:15:36 - adp_score: 0.083
+2026-12-08 11:15:36 - threshold: 1.5
+2026-12-08 11:15:36 - discrim_score_att_0: -0.0
+2026-12-08 11:15:36 - discrimination: -0.0
+2026-12-08 11:15:36 - discrim_tp_att_0: 0
+2026-12-08 11:15:36 - discrim_tp_att_sum: 0
+2026-12-08 11:15:36 - tp_att_0: 0
+2026-12-08 11:15:36 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_0.pkl
+2026-12-08 11:15:36 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_0.svg
+2026-12-08 11:15:36 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_0
+
+2026-12-08 11:15:36 - [@model_epoch_1] - Test Evaluation
+2026-12-08 11:15:46 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_1...
+2026-12-08 11:15:46 - Threshold: 1.500
+2026-12-08 11:15:46 - Compute labels...
+2026-12-08 11:16:56 - Analysis of malicious nodes:
+2026-12-08 11:16:56 - -> Malicious node 50632  : loss=13.143 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:16:56 - -> Malicious node 50665  : loss=10.523 | is TP: ✅ None
+2026-12-08 11:16:57 - -> Malicious node 81878  : loss=13.143 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:16:57 - -> Malicious node 7260   : loss=5.419 | is TP: ✅ gpupdate.exe
+2026-12-08 11:16:57 - -> Malicious node 9141   : loss=7.653 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:16:57 - -> Malicious node 9144   : loss=9.074 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 9148   : loss=5.033 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 9155   : loss=8.538 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 9630   : loss=8.092 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 9633   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:16:57 - -> Malicious node 9662   : loss=6.289 | is TP: ✅ sc.exe
+2026-12-08 11:16:57 - -> Malicious node 9670   : loss=6.038 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:16:57 - -> Malicious node 1335097: loss=7.871 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1335120: loss=10.375 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:16:57 - -> Malicious node 9709   : loss=7.108 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 9711   : loss=5.401 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9720   : loss=5.599 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9727   : loss=5.336 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:16:57 - -> Malicious node 9729   : loss=5.454 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9732   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9736   : loss=7.830 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9741   : loss=5.585 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:16:57 - -> Malicious node 9743   : loss=5.396 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9747   : loss=7.307 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9751   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9754   : loss=5.519 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9759   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 1341595: loss=7.670 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1341892: loss=7.634 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1342165: loss=7.658 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1342437: loss=7.634 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1342545: loss=7.159 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1342687: loss=7.669 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1342882: loss=6.752 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1343185: loss=7.653 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1343861: loss=7.653 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1344490: loss=7.664 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 9765   : loss=5.512 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9771   : loss=5.403 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9774   : loss=5.549 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9778   : loss=5.340 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9782   : loss=8.421 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9790   : loss=5.599 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9798   : loss=5.549 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9806   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9820   : loss=5.380 | is TP: ✅ cmd.exe
+2026-12-08 11:16:57 - -> Malicious node 9826   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9840   : loss=5.549 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9846   : loss=5.158 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9855   : loss=10.678 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9859   : loss=5.348 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9870   : loss=5.182 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 9874   : loss=6.662 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 92445  : loss=7.774 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:16:57 - -> Malicious node 1344971: loss=7.729 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1345109: loss=7.649 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1345310: loss=7.631 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1345457: loss=7.669 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1345733: loss=7.620 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1346058: loss=7.594 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1346387: loss=7.615 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1346956: loss=7.631 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1347532: loss=7.408 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1347958: loss=7.408 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1348379: loss=8.708 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:16:57 - -> Malicious node 1348380: loss=10.375 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:16:57 - -> Malicious node 1348444: loss=7.631 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1348777: loss=7.694 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1349080: loss=7.651 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1349249: loss=7.668 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1349391: loss=7.692 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 9878   : loss=5.388 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9884   : loss=5.293 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9887   : loss=5.528 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9897   : loss=7.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9901   : loss=6.589 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:16:57 - -> Malicious node 9904   : loss=8.092 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 1349752: loss=7.666 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1350207: loss=7.664 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1350770: loss=7.638 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1351279: loss=7.152 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1351758: loss=7.405 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1352341: loss=7.405 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1352699: loss=7.693 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1352718: loss=10.375 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:16:57 - -> Malicious node 9964   : loss=5.660 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:16:57 - -> Malicious node 10199  : loss=7.118 | is TP: ✅ gpupdate.exe
+2026-12-08 11:16:57 - -> Malicious node 10205  : loss=5.700 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:16:57 - -> Malicious node 10204  : loss=5.612 | is TP: ✅ gpupdate.exe
+2026-12-08 11:16:57 - -> Malicious node 10301  : loss=4.511 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 10397  : loss=4.518 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 10437  : loss=4.475 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 1396226: loss=10.375 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:16:57 - -> Malicious node 1396266: loss=8.709 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:16:57 - -> Malicious node 10645  : loss=7.830 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 10646  : loss=8.272 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:16:57 - -> Malicious node 10655  : loss=6.205 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:16:57 - -> Malicious node 10658  : loss=6.636 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:16:57 - -> Malicious node 10682  : loss=6.211 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:16:57 - -> Malicious node 10694  : loss=6.115 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:16:57 - -> Malicious node 10736  : loss=5.205 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:16:57 - -> Malicious node 10740  : loss=5.522 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:16:57 - -> Malicious node 96561  : loss=9.473 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:16:57 - -> Malicious node 96564  : loss=8.864 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:16:57 - -> Malicious node 1418289: loss=7.959 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:16:57 - -> Malicious node 1418294: loss=7.959 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:16:57 - -> Malicious node 1418295: loss=7.959 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:16:57 - -> Malicious node 1418296: loss=7.959 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:16:57 - -> Malicious node 1418303: loss=10.375 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:16:57 - -> Malicious node 1418304: loss=10.375 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:16:57 - -> Malicious node 1418307: loss=10.375 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:16:57 - -> Malicious node 1418373: loss=10.375 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:16:57 - -> Malicious node 1418426: loss=7.677 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:16:57 - -> Malicious node 1418429: loss=10.375 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:16:57 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:17:51 - TPs per attack:
+2026-12-08 11:17:51 - attack 0: 114
+2026-12-08 11:18:12 - [@model_epoch_1] - Stats
+2026-12-08 11:18:12 - precision: 0.00016
+2026-12-08 11:18:12 - recall: 1.0
+2026-12-08 11:18:12 - fpr: 1.0
+2026-12-08 11:18:12 - fscore: 0.00032
+2026-12-08 11:18:12 - ap: 0.00013
+2026-12-08 11:18:12 - accuracy: 0.00016
+2026-12-08 11:18:12 - balanced_acc: 0.5
+2026-12-08 11:18:12 - auc: 0.09941
+2026-12-08 11:18:12 - lr(+): 1.0
+2026-12-08 11:18:12 - dor: 0.0
+2026-12-08 11:18:12 - mcc: 0
+2026-12-08 11:18:12 - tp: 114
+2026-12-08 11:18:12 - fp: 717300
+2026-12-08 11:18:12 - tn: 0
+2026-12-08 11:18:12 - fn: 0
+2026-12-08 11:18:12 - precision@10: 0.0
+2026-12-08 11:18:12 - recall@10: 0.0
+2026-12-08 11:18:12 - ap@10: 0.0
+2026-12-08 11:18:12 - precision@50: 0.0
+2026-12-08 11:18:12 - recall@50: 0.0
+2026-12-08 11:18:12 - ap@50: 0.0
+2026-12-08 11:18:12 - precision@100: 0.0
+2026-12-08 11:18:12 - recall@100: 0.0
+2026-12-08 11:18:12 - ap@100: 0.0
+2026-12-08 11:18:12 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:18:12 - percent_detected_attacks: 1.0
+2026-12-08 11:18:12 - fps_if_all_attacks_detected: 604
+2026-12-08 11:18:12 - tps_if_all_attacks_detected: 0
+2026-12-08 11:18:12 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:18:12 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:18:12 - adp_score: 0.002
+2026-12-08 11:18:12 - threshold: 1.5
+2026-12-08 11:18:12 - discrim_score_att_0: -0.0002
+2026-12-08 11:18:12 - discrimination: -0.0002
+2026-12-08 11:18:12 - discrim_tp_att_0: 0
+2026-12-08 11:18:12 - discrim_tp_att_sum: 0
+2026-12-08 11:18:12 - tp_att_0: 0
+2026-12-08 11:18:12 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_1.pkl
+2026-12-08 11:18:12 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_1.svg
+2026-12-08 11:18:12 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_1
+
+2026-12-08 11:18:12 - [@model_epoch_3] - Test Evaluation
+2026-12-08 11:18:22 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_3...
+2026-12-08 11:18:22 - Threshold: 1.500
+2026-12-08 11:18:22 - Compute labels...
+2026-12-08 11:19:33 - Analysis of malicious nodes:
+2026-12-08 11:19:33 - -> Malicious node 50632  : loss=12.752 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:19:33 - -> Malicious node 50665  : loss=10.155 | is TP: ✅ None
+2026-12-08 11:19:33 - -> Malicious node 81878  : loss=12.751 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:19:33 - -> Malicious node 7260   : loss=5.313 | is TP: ✅ gpupdate.exe
+2026-12-08 11:19:33 - -> Malicious node 9141   : loss=6.772 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:19:33 - -> Malicious node 9144   : loss=7.919 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 9148   : loss=4.834 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 9155   : loss=8.265 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 9630   : loss=7.217 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 9633   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:19:33 - -> Malicious node 9662   : loss=5.733 | is TP: ✅ sc.exe
+2026-12-08 11:19:33 - -> Malicious node 9670   : loss=5.592 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:19:33 - -> Malicious node 1335097: loss=8.170 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1335120: loss=10.706 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:19:33 - -> Malicious node 9709   : loss=6.441 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 9711   : loss=5.290 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9720   : loss=5.470 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9727   : loss=5.246 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:19:33 - -> Malicious node 9729   : loss=5.354 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9732   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9736   : loss=7.142 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9741   : loss=5.467 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:19:33 - -> Malicious node 9743   : loss=5.288 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9747   : loss=6.603 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9751   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9754   : loss=5.376 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9759   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 1341595: loss=8.133 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1341892: loss=8.096 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1342165: loss=8.119 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1342437: loss=8.096 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1342545: loss=7.637 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1342687: loss=8.132 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1342882: loss=7.290 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1343185: loss=8.116 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1343861: loss=8.116 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1344490: loss=8.122 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 9765   : loss=5.361 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9771   : loss=5.343 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9774   : loss=5.456 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9778   : loss=5.270 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9782   : loss=7.415 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9790   : loss=5.500 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9798   : loss=5.456 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9806   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9820   : loss=5.242 | is TP: ✅ cmd.exe
+2026-12-08 11:19:33 - -> Malicious node 9826   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9840   : loss=5.456 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9846   : loss=5.124 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9855   : loss=9.208 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9859   : loss=5.275 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9870   : loss=5.109 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 9874   : loss=6.417 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 92445  : loss=7.371 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:19:33 - -> Malicious node 1344971: loss=8.170 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1345109: loss=8.114 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1345310: loss=8.095 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1345457: loss=8.132 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1345733: loss=8.090 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1346058: loss=8.077 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1346387: loss=8.072 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1346956: loss=8.095 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1347532: loss=7.892 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1347958: loss=7.892 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1348379: loss=8.740 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:19:33 - -> Malicious node 1348380: loss=10.706 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:19:33 - -> Malicious node 1348444: loss=8.095 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1348777: loss=8.160 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1349080: loss=8.115 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1349249: loss=8.132 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1349391: loss=8.162 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 9878   : loss=5.288 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9884   : loss=5.171 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9887   : loss=5.444 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9897   : loss=6.772 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9901   : loss=6.461 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:19:33 - -> Malicious node 9904   : loss=7.217 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 1349752: loss=8.130 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1350207: loss=8.147 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1350770: loss=8.098 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1351279: loss=7.599 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1351758: loss=7.890 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1352341: loss=7.890 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1352699: loss=8.111 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1352718: loss=10.706 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:19:33 - -> Malicious node 9964   : loss=5.528 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:19:33 - -> Malicious node 10199  : loss=6.591 | is TP: ✅ gpupdate.exe
+2026-12-08 11:19:33 - -> Malicious node 10205  : loss=5.548 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:19:33 - -> Malicious node 10204  : loss=5.410 | is TP: ✅ gpupdate.exe
+2026-12-08 11:19:33 - -> Malicious node 10301  : loss=4.629 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 10397  : loss=4.655 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 10437  : loss=4.614 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 1396226: loss=10.706 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:19:33 - -> Malicious node 1396266: loss=8.741 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:19:33 - -> Malicious node 10645  : loss=7.142 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 10646  : loss=7.783 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:19:33 - -> Malicious node 10655  : loss=5.814 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:19:33 - -> Malicious node 10658  : loss=6.331 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:19:33 - -> Malicious node 10682  : loss=5.712 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:19:33 - -> Malicious node 10694  : loss=5.923 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:19:33 - -> Malicious node 10736  : loss=5.162 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:19:33 - -> Malicious node 10740  : loss=5.374 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:19:33 - -> Malicious node 96561  : loss=9.192 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:19:33 - -> Malicious node 96564  : loss=8.561 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:19:33 - -> Malicious node 1418289: loss=8.249 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:19:33 - -> Malicious node 1418294: loss=8.249 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:19:33 - -> Malicious node 1418295: loss=8.249 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:19:33 - -> Malicious node 1418296: loss=8.249 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:19:33 - -> Malicious node 1418303: loss=10.706 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:19:33 - -> Malicious node 1418304: loss=10.706 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:19:33 - -> Malicious node 1418307: loss=10.706 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:19:33 - -> Malicious node 1418373: loss=10.706 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:19:33 - -> Malicious node 1418426: loss=8.092 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:19:33 - -> Malicious node 1418429: loss=10.706 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:19:33 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:20:27 - TPs per attack:
+2026-12-08 11:20:27 - attack 0: 114
+2026-12-08 11:20:45 - [@model_epoch_3] - Stats
+2026-12-08 11:20:45 - precision: 0.00016
+2026-12-08 11:20:45 - recall: 1.0
+2026-12-08 11:20:45 - fpr: 1.0
+2026-12-08 11:20:45 - fscore: 0.00032
+2026-12-08 11:20:45 - ap: 0.00889
+2026-12-08 11:20:45 - accuracy: 0.00016
+2026-12-08 11:20:45 - balanced_acc: 0.5
+2026-12-08 11:20:45 - auc: 0.09649
+2026-12-08 11:20:45 - lr(+): 1.0
+2026-12-08 11:20:45 - dor: 0.0
+2026-12-08 11:20:45 - mcc: 0
+2026-12-08 11:20:45 - tp: 114
+2026-12-08 11:20:45 - fp: 717300
+2026-12-08 11:20:45 - tn: 0
+2026-12-08 11:20:45 - fn: 0
+2026-12-08 11:20:45 - precision@10: 0.1
+2026-12-08 11:20:45 - recall@10: 0.00877
+2026-12-08 11:20:45 - ap@10: 0.1
+2026-12-08 11:20:45 - precision@50: 0.02
+2026-12-08 11:20:45 - recall@50: 0.00877
+2026-12-08 11:20:45 - ap@50: 0.02
+2026-12-08 11:20:45 - precision@100: 0.01
+2026-12-08 11:20:45 - recall@100: 0.00877
+2026-12-08 11:20:45 - ap@100: 0.01
+2026-12-08 11:20:45 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:20:45 - percent_detected_attacks: 1.0
+2026-12-08 11:20:45 - fps_if_all_attacks_detected: 0
+2026-12-08 11:20:45 - tps_if_all_attacks_detected: 0
+2026-12-08 11:20:45 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:20:45 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:20:45 - adp_score: 1.0
+2026-12-08 11:20:45 - threshold: 1.5
+2026-12-08 11:20:45 - discrim_score_att_0: 0.0
+2026-12-08 11:20:45 - discrimination: 0.0
+2026-12-08 11:20:45 - tps_0: ['/Device/HarddiskVolume1/$Extend/$UsnJrnl:$J50632']
+2026-12-08 11:20:45 - discrim_tp_att_0: 1
+2026-12-08 11:20:45 - discrim_tp_att_sum: 1
+2026-12-08 11:20:45 - tp_att_0: 0
+2026-12-08 11:20:45 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_3.pkl
+2026-12-08 11:20:45 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_3.svg
+2026-12-08 11:20:45 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_3
+
+2026-12-08 11:20:45 - [@model_epoch_5] - Test Evaluation
+2026-12-08 11:20:56 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_5...
+2026-12-08 11:20:56 - Threshold: 1.500
+2026-12-08 11:20:56 - Compute labels...
+2026-12-08 11:22:12 - Analysis of malicious nodes:
+2026-12-08 11:22:12 - -> Malicious node 50632  : loss=12.975 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:22:12 - -> Malicious node 50665  : loss=10.280 | is TP: ✅ None
+2026-12-08 11:22:12 - -> Malicious node 81878  : loss=12.975 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:22:12 - -> Malicious node 7260   : loss=5.314 | is TP: ✅ gpupdate.exe
+2026-12-08 11:22:12 - -> Malicious node 9141   : loss=6.317 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:22:12 - -> Malicious node 9144   : loss=7.392 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:12 - -> Malicious node 9148   : loss=4.643 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:12 - -> Malicious node 9155   : loss=8.210 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:13 - -> Malicious node 9630   : loss=6.793 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:13 - -> Malicious node 9633   : loss=6.317 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:22:13 - -> Malicious node 9662   : loss=5.428 | is TP: ✅ sc.exe
+2026-12-08 11:22:13 - -> Malicious node 9670   : loss=5.588 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:22:13 - -> Malicious node 1335097: loss=8.415 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1335120: loss=10.962 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:22:13 - -> Malicious node 9709   : loss=6.099 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:13 - -> Malicious node 9711   : loss=5.258 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9720   : loss=5.399 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9727   : loss=5.244 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:22:13 - -> Malicious node 9729   : loss=5.304 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9732   : loss=6.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9736   : loss=6.872 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9741   : loss=5.424 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:22:13 - -> Malicious node 9743   : loss=5.265 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9747   : loss=6.194 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9751   : loss=6.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9754   : loss=5.331 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9759   : loss=6.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 1341595: loss=8.461 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1341892: loss=8.419 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1342165: loss=8.444 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1342437: loss=8.419 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1342545: loss=7.913 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1342687: loss=8.460 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1342882: loss=7.556 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1343185: loss=8.443 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1343861: loss=8.443 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1344490: loss=8.446 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 9765   : loss=5.241 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9771   : loss=5.344 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9774   : loss=5.414 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9778   : loss=5.257 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9782   : loss=6.866 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9790   : loss=5.511 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9798   : loss=5.414 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9806   : loss=6.350 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9820   : loss=5.154 | is TP: ✅ cmd.exe
+2026-12-08 11:22:13 - -> Malicious node 9826   : loss=6.350 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9840   : loss=5.414 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9846   : loss=5.108 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9855   : loss=8.490 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9859   : loss=5.263 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9870   : loss=5.081 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 9874   : loss=6.226 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 92445  : loss=7.091 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:22:13 - -> Malicious node 1344971: loss=8.488 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1345109: loss=8.441 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1345310: loss=8.418 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1345457: loss=8.460 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1345733: loss=8.415 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1346058: loss=8.407 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1346387: loss=8.387 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1346956: loss=8.418 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1347532: loss=8.193 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1347958: loss=8.193 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1348379: loss=8.914 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:22:13 - -> Malicious node 1348380: loss=10.962 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:22:13 - -> Malicious node 1348444: loss=8.418 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1348777: loss=8.490 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1349080: loss=8.442 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1349249: loss=8.460 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1349391: loss=8.493 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 9878   : loss=5.271 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9884   : loss=5.149 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9887   : loss=5.351 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9897   : loss=6.375 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9901   : loss=6.375 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:22:13 - -> Malicious node 9904   : loss=6.793 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:13 - -> Malicious node 1349752: loss=8.459 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1350207: loss=8.484 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1350770: loss=8.421 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1351279: loss=7.853 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1351758: loss=8.192 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1352341: loss=8.192 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1352699: loss=8.411 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1352718: loss=10.962 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:22:13 - -> Malicious node 9964   : loss=5.519 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:22:13 - -> Malicious node 10199  : loss=6.525 | is TP: ✅ gpupdate.exe
+2026-12-08 11:22:13 - -> Malicious node 10205  : loss=5.390 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:22:13 - -> Malicious node 10204  : loss=5.373 | is TP: ✅ gpupdate.exe
+2026-12-08 11:22:13 - -> Malicious node 10301  : loss=4.674 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 10397  : loss=4.711 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 10437  : loss=4.661 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 1396226: loss=10.962 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:22:13 - -> Malicious node 1396266: loss=8.915 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:22:13 - -> Malicious node 10645  : loss=6.872 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 10646  : loss=7.510 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:22:13 - -> Malicious node 10655  : loss=5.616 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:22:13 - -> Malicious node 10658  : loss=6.129 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:22:13 - -> Malicious node 10682  : loss=5.440 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:22:13 - -> Malicious node 10694  : loss=5.935 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:22:13 - -> Malicious node 10736  : loss=5.176 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:22:13 - -> Malicious node 10740  : loss=5.353 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:22:13 - -> Malicious node 96561  : loss=9.354 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:22:13 - -> Malicious node 96564  : loss=8.695 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:22:13 - -> Malicious node 1418289: loss=8.493 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:22:13 - -> Malicious node 1418294: loss=8.493 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:22:13 - -> Malicious node 1418295: loss=8.493 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:22:13 - -> Malicious node 1418296: loss=8.493 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:22:13 - -> Malicious node 1418303: loss=10.962 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:22:13 - -> Malicious node 1418304: loss=10.962 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:22:13 - -> Malicious node 1418307: loss=10.962 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:22:13 - -> Malicious node 1418373: loss=10.962 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:22:13 - -> Malicious node 1418426: loss=8.388 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:22:13 - -> Malicious node 1418429: loss=10.962 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:22:13 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:23:08 - TPs per attack:
+2026-12-08 11:23:08 - attack 0: 114
+2026-12-08 11:23:27 - [@model_epoch_5] - Stats
+2026-12-08 11:23:27 - precision: 0.00016
+2026-12-08 11:23:27 - recall: 1.0
+2026-12-08 11:23:27 - fpr: 1.0
+2026-12-08 11:23:27 - fscore: 0.00032
+2026-12-08 11:23:27 - ap: 0.00231
+2026-12-08 11:23:27 - accuracy: 0.00016
+2026-12-08 11:23:27 - balanced_acc: 0.5
+2026-12-08 11:23:27 - auc: 0.09671
+2026-12-08 11:23:27 - lr(+): 1.0
+2026-12-08 11:23:27 - dor: 0.0
+2026-12-08 11:23:27 - mcc: 0
+2026-12-08 11:23:27 - tp: 114
+2026-12-08 11:23:27 - fp: 717300
+2026-12-08 11:23:27 - tn: 0
+2026-12-08 11:23:27 - fn: 0
+2026-12-08 11:23:27 - precision@10: 0.1
+2026-12-08 11:23:27 - recall@10: 0.00877
+2026-12-08 11:23:27 - ap@10: 0.03333
+2026-12-08 11:23:27 - precision@50: 0.02
+2026-12-08 11:23:27 - recall@50: 0.00877
+2026-12-08 11:23:27 - ap@50: 0.00667
+2026-12-08 11:23:27 - precision@100: 0.01
+2026-12-08 11:23:27 - recall@100: 0.00877
+2026-12-08 11:23:27 - ap@100: 0.00333
+2026-12-08 11:23:27 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:23:27 - percent_detected_attacks: 1.0
+2026-12-08 11:23:27 - fps_if_all_attacks_detected: 2
+2026-12-08 11:23:27 - tps_if_all_attacks_detected: 0
+2026-12-08 11:23:27 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:23:27 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:23:27 - adp_score: 0.25
+2026-12-08 11:23:27 - threshold: 1.5
+2026-12-08 11:23:27 - discrim_score_att_0: 0.0
+2026-12-08 11:23:27 - discrimination: 0.0
+2026-12-08 11:23:27 - discrim_tp_att_0: 1
+2026-12-08 11:23:27 - discrim_tp_att_sum: 1
+2026-12-08 11:23:27 - tp_att_0: 0
+2026-12-08 11:23:27 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_5.pkl
+2026-12-08 11:23:27 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_5.svg
+2026-12-08 11:23:27 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_5
+
+2026-12-08 11:23:27 - [@model_epoch_7] - Test Evaluation
+2026-12-08 11:23:37 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_7...
+2026-12-08 11:23:37 - Threshold: 1.500
+2026-12-08 11:23:37 - Compute labels...
+2026-12-08 11:24:53 - Analysis of malicious nodes:
+2026-12-08 11:24:53 - -> Malicious node 50632  : loss=13.021 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:24:53 - -> Malicious node 50665  : loss=10.304 | is TP: ✅ None
+2026-12-08 11:24:54 - -> Malicious node 81878  : loss=13.021 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:24:54 - -> Malicious node 7260   : loss=5.294 | is TP: ✅ gpupdate.exe
+2026-12-08 11:24:54 - -> Malicious node 9141   : loss=6.239 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:24:54 - -> Malicious node 9144   : loss=7.303 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 9148   : loss=4.652 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 9155   : loss=8.176 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 9630   : loss=6.781 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 9633   : loss=6.239 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:24:54 - -> Malicious node 9662   : loss=5.354 | is TP: ✅ sc.exe
+2026-12-08 11:24:54 - -> Malicious node 9670   : loss=5.570 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:24:54 - -> Malicious node 1335097: loss=8.566 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1335120: loss=11.125 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:24:54 - -> Malicious node 9709   : loss=6.022 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 9711   : loss=5.243 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9720   : loss=5.391 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9727   : loss=5.221 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:24:54 - -> Malicious node 9729   : loss=5.298 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9732   : loss=6.239 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9736   : loss=6.850 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9741   : loss=5.417 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:24:54 - -> Malicious node 9743   : loss=5.245 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9747   : loss=6.088 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9751   : loss=6.239 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9754   : loss=5.322 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9759   : loss=6.239 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 1341595: loss=8.625 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1341892: loss=8.583 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1342165: loss=8.608 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1342437: loss=8.583 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1342545: loss=8.069 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1342687: loss=8.624 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1342882: loss=7.710 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1343185: loss=8.606 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1343861: loss=8.606 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1344490: loss=8.610 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 9765   : loss=5.226 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9771   : loss=5.325 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9774   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9778   : loss=5.240 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9782   : loss=6.765 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9790   : loss=5.492 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9798   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9806   : loss=6.339 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9820   : loss=5.153 | is TP: ✅ cmd.exe
+2026-12-08 11:24:54 - -> Malicious node 9826   : loss=6.339 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9840   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9846   : loss=5.088 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9855   : loss=8.358 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9859   : loss=5.244 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9870   : loss=5.061 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 9874   : loss=6.209 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 92445  : loss=6.917 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:24:54 - -> Malicious node 1344971: loss=8.651 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1345109: loss=8.605 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1345310: loss=8.582 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1345457: loss=8.624 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1345733: loss=8.579 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1346058: loss=8.571 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1346387: loss=8.550 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1346956: loss=8.582 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1347532: loss=8.354 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1347958: loss=8.354 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1348379: loss=9.044 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:24:54 - -> Malicious node 1348380: loss=11.125 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:24:54 - -> Malicious node 1348444: loss=8.582 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1348777: loss=8.654 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1349080: loss=8.606 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1349249: loss=8.624 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1349391: loss=8.658 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 9878   : loss=5.251 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9884   : loss=5.131 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9887   : loss=5.346 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9897   : loss=6.362 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9901   : loss=6.362 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:24:54 - -> Malicious node 9904   : loss=6.781 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 1349752: loss=8.624 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1350207: loss=8.649 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1350770: loss=8.584 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1351279: loss=8.006 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1351758: loss=8.353 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1352341: loss=8.353 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1352699: loss=8.569 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1352718: loss=11.125 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:24:54 - -> Malicious node 9964   : loss=5.499 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:24:54 - -> Malicious node 10199  : loss=6.500 | is TP: ✅ gpupdate.exe
+2026-12-08 11:24:54 - -> Malicious node 10205  : loss=5.373 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:24:54 - -> Malicious node 10204  : loss=5.351 | is TP: ✅ gpupdate.exe
+2026-12-08 11:24:54 - -> Malicious node 10301  : loss=4.668 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 10397  : loss=4.707 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 10437  : loss=4.654 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 1396226: loss=11.125 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:24:54 - -> Malicious node 1396266: loss=9.044 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:24:54 - -> Malicious node 10645  : loss=6.850 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 10646  : loss=7.484 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:24:54 - -> Malicious node 10655  : loss=5.583 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:24:54 - -> Malicious node 10658  : loss=6.103 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:24:54 - -> Malicious node 10682  : loss=5.373 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:24:54 - -> Malicious node 10694  : loss=5.913 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:24:54 - -> Malicious node 10736  : loss=5.157 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:24:54 - -> Malicious node 10740  : loss=5.335 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:24:54 - -> Malicious node 96561  : loss=9.391 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:24:54 - -> Malicious node 96564  : loss=8.729 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:24:54 - -> Malicious node 1418289: loss=8.644 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:24:54 - -> Malicious node 1418294: loss=8.644 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:24:54 - -> Malicious node 1418295: loss=8.644 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:24:54 - -> Malicious node 1418296: loss=8.644 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:24:54 - -> Malicious node 1418303: loss=11.125 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:24:54 - -> Malicious node 1418304: loss=11.125 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:24:54 - -> Malicious node 1418307: loss=11.125 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:24:54 - -> Malicious node 1418373: loss=11.125 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:24:54 - -> Malicious node 1418426: loss=8.545 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:24:54 - -> Malicious node 1418429: loss=11.125 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:24:54 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:25:50 - TPs per attack:
+2026-12-08 11:25:50 - attack 0: 114
+2026-12-08 11:26:08 - [@model_epoch_7] - Stats
+2026-12-08 11:26:08 - precision: 0.00016
+2026-12-08 11:26:08 - recall: 1.0
+2026-12-08 11:26:08 - fpr: 1.0
+2026-12-08 11:26:08 - fscore: 0.00032
+2026-12-08 11:26:08 - ap: 0.00889
+2026-12-08 11:26:08 - accuracy: 0.00016
+2026-12-08 11:26:08 - balanced_acc: 0.5
+2026-12-08 11:26:08 - auc: 0.09694
+2026-12-08 11:26:08 - lr(+): 1.0
+2026-12-08 11:26:08 - dor: 0.0
+2026-12-08 11:26:08 - mcc: 0
+2026-12-08 11:26:08 - tp: 114
+2026-12-08 11:26:08 - fp: 717300
+2026-12-08 11:26:08 - tn: 0
+2026-12-08 11:26:08 - fn: 0
+2026-12-08 11:26:08 - precision@10: 0.1
+2026-12-08 11:26:08 - recall@10: 0.00877
+2026-12-08 11:26:08 - ap@10: 0.1
+2026-12-08 11:26:08 - precision@50: 0.02
+2026-12-08 11:26:08 - recall@50: 0.00877
+2026-12-08 11:26:08 - ap@50: 0.02
+2026-12-08 11:26:08 - precision@100: 0.01
+2026-12-08 11:26:08 - recall@100: 0.00877
+2026-12-08 11:26:08 - ap@100: 0.01
+2026-12-08 11:26:08 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:26:08 - percent_detected_attacks: 1.0
+2026-12-08 11:26:08 - fps_if_all_attacks_detected: 0
+2026-12-08 11:26:08 - tps_if_all_attacks_detected: 0
+2026-12-08 11:26:08 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:26:08 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:26:08 - adp_score: 1.0
+2026-12-08 11:26:08 - threshold: 1.5
+2026-12-08 11:26:08 - discrim_score_att_0: 0.0
+2026-12-08 11:26:08 - discrimination: 0.0
+2026-12-08 11:26:08 - tps_0: ['/Device/HarddiskVolume1/$Extend/$UsnJrnl:$J50632']
+2026-12-08 11:26:08 - discrim_tp_att_0: 1
+2026-12-08 11:26:08 - discrim_tp_att_sum: 1
+2026-12-08 11:26:08 - tp_att_0: 0
+2026-12-08 11:26:08 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_7.pkl
+2026-12-08 11:26:08 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_7.svg
+2026-12-08 11:26:08 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_7
+
+2026-12-08 11:26:08 - [@model_epoch_9] - Test Evaluation
+2026-12-08 11:26:18 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_9...
+2026-12-08 11:26:18 - Threshold: 1.500
+2026-12-08 11:26:18 - Compute labels...
+2026-12-08 11:27:31 - Analysis of malicious nodes:
+2026-12-08 11:27:31 - -> Malicious node 50632  : loss=13.051 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:27:31 - -> Malicious node 50665  : loss=10.323 | is TP: ✅ None
+2026-12-08 11:27:32 - -> Malicious node 81878  : loss=13.051 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:27:32 - -> Malicious node 7260   : loss=5.285 | is TP: ✅ gpupdate.exe
+2026-12-08 11:27:32 - -> Malicious node 9141   : loss=6.229 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:27:32 - -> Malicious node 9144   : loss=7.293 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 9148   : loss=4.653 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 9155   : loss=8.154 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 9630   : loss=6.784 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 9633   : loss=6.229 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:27:32 - -> Malicious node 9662   : loss=5.344 | is TP: ✅ sc.exe
+2026-12-08 11:27:32 - -> Malicious node 9670   : loss=5.571 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:27:32 - -> Malicious node 1335097: loss=8.636 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1335120: loss=11.184 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:27:32 - -> Malicious node 9709   : loss=6.013 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 9711   : loss=5.232 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9720   : loss=5.391 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9727   : loss=5.213 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:27:32 - -> Malicious node 9729   : loss=5.298 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9732   : loss=6.229 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9736   : loss=6.844 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9741   : loss=5.415 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:27:32 - -> Malicious node 9743   : loss=5.234 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9747   : loss=6.072 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9751   : loss=6.229 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9754   : loss=5.313 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9759   : loss=6.229 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 1341595: loss=8.694 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1341892: loss=8.652 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1342165: loss=8.678 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1342437: loss=8.652 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1342545: loss=8.133 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1342687: loss=8.694 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1342882: loss=7.768 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1343185: loss=8.676 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1343861: loss=8.676 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1344490: loss=8.680 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 9765   : loss=5.224 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9771   : loss=5.317 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9774   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9778   : loss=5.229 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9782   : loss=6.753 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9790   : loss=5.487 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9798   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9806   : loss=6.341 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9820   : loss=5.153 | is TP: ✅ cmd.exe
+2026-12-08 11:27:32 - -> Malicious node 9826   : loss=6.341 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9840   : loss=5.409 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9846   : loss=5.076 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9855   : loss=8.342 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9859   : loss=5.233 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9870   : loss=5.049 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 9874   : loss=6.211 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 92445  : loss=6.866 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:27:32 - -> Malicious node 1344971: loss=8.721 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1345109: loss=8.675 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1345310: loss=8.651 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1345457: loss=8.694 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1345733: loss=8.648 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1346058: loss=8.640 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1346387: loss=8.619 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1346956: loss=8.651 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1347532: loss=8.421 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1347958: loss=8.421 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1348379: loss=9.096 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:27:32 - -> Malicious node 1348380: loss=11.184 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:27:32 - -> Malicious node 1348444: loss=8.651 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1348777: loss=8.724 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1349080: loss=8.676 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1349249: loss=8.694 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1349391: loss=8.728 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 9878   : loss=5.241 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9884   : loss=5.124 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9887   : loss=5.344 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9897   : loss=6.365 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9901   : loss=6.365 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:27:32 - -> Malicious node 9904   : loss=6.784 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 1349752: loss=8.693 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1350207: loss=8.718 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1350770: loss=8.653 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1351279: loss=8.071 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1351758: loss=8.420 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1352341: loss=8.420 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1352699: loss=8.636 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1352718: loss=11.184 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:27:32 - -> Malicious node 9964   : loss=5.494 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:27:32 - -> Malicious node 10199  : loss=6.489 | is TP: ✅ gpupdate.exe
+2026-12-08 11:27:32 - -> Malicious node 10205  : loss=5.372 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:27:32 - -> Malicious node 10204  : loss=5.344 | is TP: ✅ gpupdate.exe
+2026-12-08 11:27:32 - -> Malicious node 10301  : loss=4.666 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 10397  : loss=4.706 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 10437  : loss=4.651 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 1396226: loss=11.184 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:27:32 - -> Malicious node 1396266: loss=9.096 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:27:32 - -> Malicious node 10645  : loss=6.844 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 10646  : loss=7.488 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:27:32 - -> Malicious node 10655  : loss=5.580 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:27:32 - -> Malicious node 10658  : loss=6.099 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:27:32 - -> Malicious node 10682  : loss=5.363 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:27:32 - -> Malicious node 10694  : loss=5.903 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:27:32 - -> Malicious node 10736  : loss=5.151 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:27:32 - -> Malicious node 10740  : loss=5.327 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:27:32 - -> Malicious node 96561  : loss=9.415 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:27:32 - -> Malicious node 96564  : loss=8.748 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:27:32 - -> Malicious node 1418289: loss=8.716 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:27:32 - -> Malicious node 1418294: loss=8.716 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:27:32 - -> Malicious node 1418295: loss=8.716 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:27:32 - -> Malicious node 1418296: loss=8.716 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:27:32 - -> Malicious node 1418303: loss=11.184 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:27:32 - -> Malicious node 1418304: loss=11.184 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:27:32 - -> Malicious node 1418307: loss=11.184 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:27:32 - -> Malicious node 1418373: loss=11.184 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:27:32 - -> Malicious node 1418426: loss=8.612 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:27:32 - -> Malicious node 1418429: loss=11.184 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:27:32 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:28:26 - TPs per attack:
+2026-12-08 11:28:26 - attack 0: 114
+2026-12-08 11:28:46 - [@model_epoch_9] - Stats
+2026-12-08 11:28:46 - precision: 0.00016
+2026-12-08 11:28:46 - recall: 1.0
+2026-12-08 11:28:46 - fpr: 1.0
+2026-12-08 11:28:46 - fscore: 0.00032
+2026-12-08 11:28:46 - ap: 0.00451
+2026-12-08 11:28:46 - accuracy: 0.00016
+2026-12-08 11:28:46 - balanced_acc: 0.5
+2026-12-08 11:28:46 - auc: 0.09702
+2026-12-08 11:28:46 - lr(+): 1.0
+2026-12-08 11:28:46 - dor: 0.0
+2026-12-08 11:28:46 - mcc: 0
+2026-12-08 11:28:46 - tp: 114
+2026-12-08 11:28:46 - fp: 717300
+2026-12-08 11:28:46 - tn: 0
+2026-12-08 11:28:46 - fn: 0
+2026-12-08 11:28:46 - precision@10: 0.1
+2026-12-08 11:28:46 - recall@10: 0.00877
+2026-12-08 11:28:46 - ap@10: 0.05
+2026-12-08 11:28:46 - precision@50: 0.02
+2026-12-08 11:28:46 - recall@50: 0.00877
+2026-12-08 11:28:46 - ap@50: 0.01
+2026-12-08 11:28:46 - precision@100: 0.01
+2026-12-08 11:28:46 - recall@100: 0.00877
+2026-12-08 11:28:46 - ap@100: 0.005
+2026-12-08 11:28:46 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:28:46 - percent_detected_attacks: 1.0
+2026-12-08 11:28:46 - fps_if_all_attacks_detected: 1
+2026-12-08 11:28:46 - tps_if_all_attacks_detected: 0
+2026-12-08 11:28:46 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:28:46 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:28:46 - adp_score: 0.5
+2026-12-08 11:28:46 - threshold: 1.5
+2026-12-08 11:28:46 - discrim_score_att_0: 0.0
+2026-12-08 11:28:46 - discrimination: 0.0
+2026-12-08 11:28:46 - discrim_tp_att_0: 1
+2026-12-08 11:28:46 - discrim_tp_att_sum: 1
+2026-12-08 11:28:46 - tp_att_0: 0
+2026-12-08 11:28:46 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_9.pkl
+2026-12-08 11:28:46 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_9.svg
+2026-12-08 11:28:46 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_9
+
+2026-12-08 11:28:46 - [@model_epoch_11] - Test Evaluation
+2026-12-08 11:28:57 - Loading data from /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/edge_losses/test/model_epoch_11...
+2026-12-08 11:28:57 - Threshold: 1.500
+2026-12-08 11:28:57 - Compute labels...
+2026-12-08 11:30:09 - Analysis of malicious nodes:
+2026-12-08 11:30:09 - -> Malicious node 50632  : loss=13.097 | is TP: ✅ /Device/HarddiskVolume1/$Extend/$UsnJrnl:$J
+2026-12-08 11:30:09 - -> Malicious node 50665  : loss=10.352 | is TP: ✅ None
+2026-12-08 11:30:09 - -> Malicious node 81878  : loss=13.097 | is TP: ✅ /Device/HarddiskVolume1/Python27/Lib/site-packages/enum34-1.1.6-py2.7.egg
+2026-12-08 11:30:09 - -> Malicious node 7260   : loss=5.285 | is TP: ✅ gpupdate.exe
+2026-12-08 11:30:10 - -> Malicious node 9141   : loss=6.149 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:30:10 - -> Malicious node 9144   : loss=7.177 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 9148   : loss=4.450 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 9155   : loss=8.223 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 9630   : loss=6.544 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 9633   : loss=6.149 | is TP: ✅ /Device/HarddiskVolume1/Program Files (x86)/Google/Update/GoogleUpdate.exe
+2026-12-08 11:30:10 - -> Malicious node 9662   : loss=5.265 | is TP: ✅ sc.exe
+2026-12-08 11:30:10 - -> Malicious node 9670   : loss=5.583 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/conhost.exe
+2026-12-08 11:30:10 - -> Malicious node 1335097: loss=8.652 | is TP: ✅ 142.20.56.52:49803->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1335120: loss=11.118 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49803
+2026-12-08 11:30:10 - -> Malicious node 9709   : loss=5.934 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 9711   : loss=5.203 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad0F93B.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9720   : loss=5.342 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad838E6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9727   : loss=5.214 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:30:10 - -> Malicious node 9729   : loss=5.247 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radEB31A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9732   : loss=6.149 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad076F2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9736   : loss=6.760 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radAF010.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9741   : loss=5.370 | is TP: ✅ %SystemRoot%/system32/csrss.exe
+2026-12-08 11:30:10 - -> Malicious node 9743   : loss=5.213 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radB895D.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9747   : loss=5.970 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9DD75.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9751   : loss=6.149 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad95EBC.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9754   : loss=5.276 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad231B5.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9759   : loss=6.149 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad640CA.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 1341595: loss=8.706 | is TP: ✅ 142.20.56.52:49812->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1341892: loss=8.663 | is TP: ✅ 142.20.56.52:49814->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1342165: loss=8.689 | is TP: ✅ 142.20.56.52:49815->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1342437: loss=8.663 | is TP: ✅ 142.20.56.52:49816->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1342545: loss=8.142 | is TP: ✅ 142.20.56.52:49817->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1342687: loss=8.705 | is TP: ✅ 142.20.56.52:49828->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1342882: loss=7.770 | is TP: ✅ 142.20.56.52:49829->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1343185: loss=8.687 | is TP: ✅ 142.20.56.52:49831->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1343861: loss=8.687 | is TP: ✅ 142.20.56.52:49833->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1344490: loss=8.691 | is TP: ✅ 142.20.56.52:49835->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 9765   : loss=5.167 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radCBB57.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9771   : loss=5.305 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad38E8A.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9774   : loss=5.357 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad41041.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9778   : loss=5.205 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radE1BA0.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9782   : loss=6.652 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad5446E.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9790   : loss=5.486 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad71B66.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9798   : loss=5.357 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad28DC8.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9806   : loss=6.294 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC5EB1.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9820   : loss=5.103 | is TP: ✅ cmd.exe
+2026-12-08 11:30:10 - -> Malicious node 9826   : loss=6.294 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad4F110.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9840   : loss=5.357 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1BA52.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9846   : loss=5.064 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radC50E7.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9855   : loss=8.185 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad99E71.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9859   : loss=5.220 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad54E46.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9870   : loss=5.036 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 9874   : loss=6.162 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1C3A2.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 92445  : loss=6.788 | is TP: ✅ /Device/HarddiskVolume1/windows/system32/scdeviceenum.dll
+2026-12-08 11:30:10 - -> Malicious node 1344971: loss=8.735 | is TP: ✅ 142.20.56.52:49836->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1345109: loss=8.686 | is TP: ✅ 142.20.56.52:49837->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1345310: loss=8.663 | is TP: ✅ 142.20.56.52:49838->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1345457: loss=8.705 | is TP: ✅ 142.20.56.52:49839->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1345733: loss=8.659 | is TP: ✅ 142.20.56.52:49840->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1346058: loss=8.650 | is TP: ✅ 142.20.56.52:49842->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1346387: loss=8.631 | is TP: ✅ 142.20.56.52:49843->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1346956: loss=8.663 | is TP: ✅ 142.20.56.52:49844->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1347532: loss=8.432 | is TP: ✅ 142.20.56.52:49846->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1347958: loss=8.432 | is TP: ✅ 142.20.56.52:49847->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1348379: loss=9.073 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58878
+2026-12-08 11:30:10 - -> Malicious node 1348380: loss=11.118 | is TP: ✅ 53.192.68.50:58878->142.20.56.52:3389
+2026-12-08 11:30:10 - -> Malicious node 1348444: loss=8.663 | is TP: ✅ 142.20.56.52:49870->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1348777: loss=8.737 | is TP: ✅ 142.20.56.52:49871->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1349080: loss=8.687 | is TP: ✅ 142.20.56.52:49872->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1349249: loss=8.705 | is TP: ✅ 142.20.56.52:49873->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1349391: loss=8.741 | is TP: ✅ 142.20.56.52:49876->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 9878   : loss=5.234 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad1CC6C.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9884   : loss=5.135 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/radD85FE.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9887   : loss=5.290 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad9FAD6.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9897   : loss=6.321 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad77CFB.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9901   : loss=6.321 | is TP: ✅ /Device/HarddiskVolume1/Windows/Temp/rad20015.tmp/biGuWCmNsuCIG.exe
+2026-12-08 11:30:10 - -> Malicious node 9904   : loss=6.544 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 1349752: loss=8.704 | is TP: ✅ 142.20.56.52:49877->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1350207: loss=8.730 | is TP: ✅ 142.20.56.52:49878->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1350770: loss=8.665 | is TP: ✅ 142.20.56.52:49879->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1351279: loss=8.084 | is TP: ✅ 142.20.56.52:49880->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1351758: loss=8.431 | is TP: ✅ 142.20.56.52:49882->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1352341: loss=8.431 | is TP: ✅ 142.20.56.52:49883->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1352699: loss=8.640 | is TP: ✅ 142.20.56.52:49886->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1352718: loss=11.118 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:49886
+2026-12-08 11:30:10 - -> Malicious node 9964   : loss=5.494 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:30:10 - -> Malicious node 10199  : loss=6.511 | is TP: ✅ gpupdate.exe
+2026-12-08 11:30:10 - -> Malicious node 10205  : loss=5.318 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:30:10 - -> Malicious node 10204  : loss=5.338 | is TP: ✅ gpupdate.exe
+2026-12-08 11:30:10 - -> Malicious node 10301  : loss=4.657 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 10397  : loss=4.698 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 10437  : loss=4.640 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 1396226: loss=11.118 | is TP: ✅ 53.192.68.50:58888->142.20.56.52:3389
+2026-12-08 11:30:10 - -> Malicious node 1396266: loss=9.073 | is TP: ✅ 142.20.56.52:3389->53.192.68.50:58888
+2026-12-08 11:30:10 - -> Malicious node 10645  : loss=6.760 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 10646  : loss=7.425 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/services.exe
+2026-12-08 11:30:10 - -> Malicious node 10655  : loss=5.522 | is TP: ✅ /Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe
+2026-12-08 11:30:10 - -> Malicious node 10658  : loss=6.038 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/lsass.exe
+2026-12-08 11:30:10 - -> Malicious node 10682  : loss=5.285 | is TP: ✅ /Device/HarddiskVolume1/Windows/system32/svchost.exe
+2026-12-08 11:30:10 - -> Malicious node 10694  : loss=5.904 | is TP: ✅ //?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe
+2026-12-08 11:30:10 - -> Malicious node 10736  : loss=5.163 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:30:10 - -> Malicious node 10740  : loss=5.328 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:30:10 - -> Malicious node 96561  : loss=9.444 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe
+2026-12-08 11:30:10 - -> Malicious node 96564  : loss=8.768 | is TP: ✅ /Device/HarddiskVolume1/Users/dcoombes/Downloads/update.exe:Zone.Identifier
+2026-12-08 11:30:10 - -> Malicious node 1418289: loss=8.735 | is TP: ✅ 142.20.56.52:50251->53.192.68.50:8000
+2026-12-08 11:30:10 - -> Malicious node 1418294: loss=8.735 | is TP: ✅ 142.20.56.52:50253->53.192.68.50:8000
+2026-12-08 11:30:10 - -> Malicious node 1418295: loss=8.735 | is TP: ✅ 142.20.56.52:50252->53.192.68.50:8000
+2026-12-08 11:30:10 - -> Malicious node 1418296: loss=8.735 | is TP: ✅ 142.20.56.52:50254->53.192.68.50:8000
+2026-12-08 11:30:10 - -> Malicious node 1418303: loss=11.118 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50251
+2026-12-08 11:30:10 - -> Malicious node 1418304: loss=11.118 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50253
+2026-12-08 11:30:10 - -> Malicious node 1418307: loss=11.118 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50252
+2026-12-08 11:30:10 - -> Malicious node 1418373: loss=11.118 | is TP: ✅ 53.192.68.50:8000->142.20.56.52:50254
+2026-12-08 11:30:10 - -> Malicious node 1418426: loss=8.621 | is TP: ✅ 142.20.56.52:50259->53.192.68.50:8080
+2026-12-08 11:30:10 - -> Malicious node 1418429: loss=11.118 | is TP: ✅ 53.192.68.50:8080->142.20.56.52:50259
+2026-12-08 11:30:10 - Saving figures to /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/...
+/home/pids/pidsmaker/detection/evaluation_methods/evaluation_utils.py:460: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  plt.savefig(out_file)
+2026-12-08 11:31:03 - TPs per attack:
+2026-12-08 11:31:03 - attack 0: 114
+2026-12-08 11:31:23 - [@model_epoch_11] - Stats
+2026-12-08 11:31:23 - precision: 0.00016
+2026-12-08 11:31:23 - recall: 1.0
+2026-12-08 11:31:23 - fpr: 1.0
+2026-12-08 11:31:23 - fscore: 0.00032
+2026-12-08 11:31:23 - ap: 0.00889
+2026-12-08 11:31:23 - accuracy: 0.00016
+2026-12-08 11:31:23 - balanced_acc: 0.5
+2026-12-08 11:31:23 - auc: 0.09697
+2026-12-08 11:31:23 - lr(+): 1.0
+2026-12-08 11:31:23 - dor: 0.0
+2026-12-08 11:31:23 - mcc: 0
+2026-12-08 11:31:23 - tp: 114
+2026-12-08 11:31:23 - fp: 717300
+2026-12-08 11:31:23 - tn: 0
+2026-12-08 11:31:23 - fn: 0
+2026-12-08 11:31:23 - precision@10: 0.1
+2026-12-08 11:31:23 - recall@10: 0.00877
+2026-12-08 11:31:23 - ap@10: 0.1
+2026-12-08 11:31:23 - precision@50: 0.02
+2026-12-08 11:31:23 - recall@50: 0.00877
+2026-12-08 11:31:23 - ap@50: 0.02
+2026-12-08 11:31:23 - precision@100: 0.01
+2026-12-08 11:31:23 - recall@100: 0.00877
+2026-12-08 11:31:23 - ap@100: 0.01
+2026-12-08 11:31:23 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:31:23 - percent_detected_attacks: 1.0
+2026-12-08 11:31:23 - fps_if_all_attacks_detected: 0
+2026-12-08 11:31:23 - tps_if_all_attacks_detected: 0
+2026-12-08 11:31:23 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:31:23 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:31:23 - adp_score: 1.0
+2026-12-08 11:31:23 - threshold: 1.5
+2026-12-08 11:31:23 - discrim_score_att_0: 0.0
+2026-12-08 11:31:23 - discrimination: 0.0
+2026-12-08 11:31:23 - tps_0: ['/Device/HarddiskVolume1/$Extend/$UsnJrnl:$J50632']
+2026-12-08 11:31:23 - discrim_tp_att_0: 1
+2026-12-08 11:31:23 - discrim_tp_att_sum: 1
+2026-12-08 11:31:23 - tp_att_0: 0
+2026-12-08 11:31:23 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_11.pkl
+2026-12-08 11:31:23 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_11.svg
+2026-12-08 11:31:23 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_11
+
+2026-12-08 11:31:23 - Best epoch (3) stats:
+2026-12-08 11:31:23 - precision: 0.00016
+2026-12-08 11:31:23 - recall: 1.0
+2026-12-08 11:31:23 - fpr: 1.0
+2026-12-08 11:31:23 - fscore: 0.00032
+2026-12-08 11:31:23 - ap: 0.00889
+2026-12-08 11:31:23 - accuracy: 0.00016
+2026-12-08 11:31:23 - balanced_acc: 0.5
+2026-12-08 11:31:23 - auc: 0.09649
+2026-12-08 11:31:23 - lr(+): 1.0
+2026-12-08 11:31:23 - dor: 0.0
+2026-12-08 11:31:23 - mcc: 0
+2026-12-08 11:31:23 - tp: 114
+2026-12-08 11:31:23 - fp: 717300
+2026-12-08 11:31:23 - tn: 0
+2026-12-08 11:31:23 - fn: 0
+2026-12-08 11:31:23 - precision@10: 0.1
+2026-12-08 11:31:23 - recall@10: 0.00877
+2026-12-08 11:31:23 - ap@10: 0.1
+2026-12-08 11:31:23 - precision@50: 0.02
+2026-12-08 11:31:23 - recall@50: 0.00877
+2026-12-08 11:31:23 - ap@50: 0.02
+2026-12-08 11:31:23 - precision@100: 0.01
+2026-12-08 11:31:23 - recall@100: 0.00877
+2026-12-08 11:31:23 - ap@100: 0.01
+2026-12-08 11:31:23 - fp_in_malicious_tw_ratio: 0.121
+2026-12-08 11:31:23 - percent_detected_attacks: 1.0
+2026-12-08 11:31:23 - fps_if_all_attacks_detected: 0
+2026-12-08 11:31:23 - tps_if_all_attacks_detected: 0
+2026-12-08 11:31:23 - precision_if_all_attacks_detected: 0.0
+2026-12-08 11:31:23 - recall_if_all_attacks_detected: 0.0
+2026-12-08 11:31:23 - adp_score: 1.0
+2026-12-08 11:31:23 - threshold: 1.5
+2026-12-08 11:31:23 - discrim_score_att_0: 0.0
+2026-12-08 11:31:23 - discrimination: 0.0
+2026-12-08 11:31:23 - tps_0: ['/Device/HarddiskVolume1/$Extend/$UsnJrnl:$J50632']
+2026-12-08 11:31:23 - discrim_tp_att_0: 1
+2026-12-08 11:31:23 - discrim_tp_att_sum: 1
+2026-12-08 11:31:23 - tp_att_0: 0
+2026-12-08 11:31:23 - scores_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_3.pkl
+2026-12-08 11:31:23 - neat_scores_img_file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/neat_scores_model_epoch_3.svg
+2026-12-08 11:31:23 - model_path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_3
+2026-12-08 11:31:23 - epoch: 3
+2026-12-08 11:31:23 - nodes_total: 717414
+2026-12-08 11:31:23 - nodes_malicious: 114
+2026-12-08 11:31:23 - nodes_benign: 717300
+2026-12-08 11:31:23 - malicious_detected: 114
+2026-12-08 11:31:23 - malicious_undetected: 0
+2026-12-08 11:31:23 - Best scores file: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/precision_recall_dir/scores_model_epoch_3.pkl
+2026-12-08 11:31:23 - Best model path: /home/artifacts/training/training/97c242eed82babd95f30139592eed7c6b5b9475d3ed71c16609ba7a2ef997502/optc_h051/trained_models/model_epoch_3
+Task done: /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051
+
+[viz] Wrote /home/artifacts/evaluation/evaluation/a38eb0e7cce6ff489da6d93537518a923f509e8e63fef33922f0252c166c12ef/optc_h051/viz_manifest.json
+2026-12-08 11:31:23 - Task triage: /home/artifacts/triage/triage/18d54742ccc38c391deb120d92dda7bcb0674fedd23ef86617be6e1a92b739c1/optc_h051
+2026-12-08 11:31:23 - ============================================================
+2026-12-08 11:31:23 - Run finished.
+2026-12-08 11:31:23 - ============================================================

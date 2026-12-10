@@ -192,3 +192,17 @@
 2026-12-07 09:48:53 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.7_selection-random_seed-15.log | 
 2026-12-07 09:49:02 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.3_selection-random_seed-16.log | exit code 0
 2026-12-07 09:49:02 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.7_selection-random_seed-16.log | 
+2026-12-08 22:07:54 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.7_selection-random_seed-15.log | exit code 0
+2026-12-08 22:07:54 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.7_selection-random_seed-17.log | 
+2026-12-08 22:09:55 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.7_selection-random_seed-16.log | exit code 0
+2026-12-08 22:09:55 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-15.log | 
+2026-12-08 22:52:47 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.5_selection-random_seed-16.log | exit code 0
+2026-12-08 22:52:47 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-16.log | 
+2026-12-09 04:49:15 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.5_selection-random_seed-17.log | exit code 0
+2026-12-09 04:49:15 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-17.log | 
+2026-12-10 01:01:44 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-15.log | exit code 0
+2026-12-10 01:01:44 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-malicious_edge_rule-src_node_fraction-0.1_selection-random_seed-15.log | 
+2026-12-10 01:46:19 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-16.log | exit code 0
+2026-12-10 01:46:19 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-malicious_edge_rule-src_node_fraction-0.1_selection-random_seed-16.log | 
+2026-12-10 07:44:05 | DONE  | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-benign_fraction-0.9_selection-random_seed-17.log | exit code 0
+2026-12-10 07:44:05 | START | ./perturbation_tests/logs/threatrace-optc_h501/split-test_target-malicious_edge_rule-src_node_fraction-0.1_selection-random_seed-17.log | 
