@@ -8,7 +8,7 @@ import shlex
 
 
 ## Number of workers
-MAX_PARALLEL = 1 
+MAX_PARALLEL = 1
 
 
 # Your three models together
@@ -34,13 +34,23 @@ MAX_PARALLEL = 1
 
 
 ## Model and Dataset constants
-DATASET = "CADETS_E5"
-MODEL = "threatrace"
+DATASET = "CADETS_E3"
+MODEL = "kairos"
 LOGS_DIR = f"./perturbation_tests/logs/{MODEL}-{DATASET}"
 STATUS_FILE = os.path.join(LOGS_DIR, "status.txt")
 
 
 
+## Baseline cenario
+BASELINE_SCENARIO = {
+    "split": "test",
+    "target": "none",       
+    "edge_rule": None,
+    "edge_types": None,
+    "fraction": 0.0,
+    "selection": None,
+    "seed": None,
+}
 
 ## Constants used to define the scenarios
 
@@ -196,6 +206,10 @@ def construct_command(scenario: dict, include_viz_arg: bool) -> str:
     wandb_args =f"{DATASET}-{MODEL}-"
     viz_arg = "--save_for_viz" if include_viz_arg else ""
     
+    if scenario["target"] == "none": # baseline run
+        return f"python pidsmaker/main.py {MODEL} {DATASET} {viz_arg}"
+
+    
     for k, v in scenario.items(): 
         if v is None:
             continue
@@ -283,9 +297,17 @@ if __name__ == "__main__":
     only do the CONSTRUCTION phase once)
     """
     os.makedirs(LOGS_DIR, exist_ok=True)
-
     all_scenarios = list(all_scenarios())
     done = load_done()
+
+    if log_file_path(BASELINE_SCENARIO) not in done:
+        log("Running the baseline first, alone")
+        if not run_scenario(BASELINE_SCENARIO):
+            log("Baseline failed: fix it before running the perturbations")
+            
+            #raise SystemExit(1)
+
+    
     scenarios = [s for s in all_scenarios if log_file_path(s) not in done]
     log(f"Total scenarios: {len(all_scenarios)} | already done: {len(all_scenarios) - len(scenarios)} "
         f"| to run: {len(scenarios)}")
