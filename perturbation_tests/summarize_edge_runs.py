@@ -425,16 +425,36 @@ if __name__ == "__main__":
     #print(test)
     #print(RESULT_DICT)
     stats_metrics, stats_counts = build_runs_table(args.dataset, args.model, groupby_features, average_features, count_features)
+    base_cols = {
+        c: c.removesuffix("_mean").removesuffix("_std")
+        for c in stats_metrics.columns
+    }
+
+    metrics_surviving_nodes = [ # evaluated only on the nodes left after the perturbation 
+        c for c, base in base_cols.items()
+        if not str(c).startswith("_") and base in average_features
+    ]
+
+    metrics_original_nodes = [  # evaluated on the node set of the unperturbed graph
+        c for c, base in base_cols.items()
+        if str(c).startswith("_") and base in average_features
+    ]
     
-    print(stats_metrics)
-    print(stats_counts)
+
+    print(stats_metrics.columns)
+    print(metrics_surviving_nodes)
+    print(metrics_original_nodes)
+
+    features_surviving_nodes = list(dict.fromkeys(c.removesuffix("_mean").removesuffix("_std") for c in metrics_surviving_nodes))
+    features_original_nodes = list(dict.fromkeys(c.removesuffix("_mean").removesuffix("_std") for c in metrics_original_nodes))
 
 
     # Uncoment code bellow to make individual graph
     #for metric in columns_to_plot:
     #    plot_metric(stats, metric, f"{args.model} - {args.dataset} [{metric}]", f"perturbation_tests/img/{args.model}_{args.dataset}_{metric}.png")
     
-    plot_all_metrics(stats_metrics, average_features, f"{args.model} - {args.dataset}",f"perturbation_tests/img/{args.model}_{args.dataset}_metrics_all.png")
+    plot_all_metrics(stats_metrics[groupby_features + metrics_surviving_nodes],features_surviving_nodes, f"{args.model} - {args.dataset}",f"perturbation_tests/img/{args.model}_{args.dataset}_metrics_surviving_nodes.png")
+    plot_all_metrics(stats_metrics[groupby_features + metrics_original_nodes],  features_original_nodes, f"{args.model} - {args.dataset}",f"perturbation_tests/img/{args.model}_{args.dataset}_metrics_original_nodes.png")
     plot_all_metrics(stats_counts, count_features, f"{args.model} - {args.dataset}",f"perturbation_tests/img/{args.model}_{args.dataset}_counts_all.png")
 
     #pretty_print_metrics()
