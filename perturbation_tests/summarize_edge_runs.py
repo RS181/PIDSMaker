@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 import pydoc
 from tabulate import tabulate
 import matplotlib.pyplot as plt
@@ -203,11 +204,67 @@ def summarize_runs(args):
             get_and_store_results(args, run)
 
 
+def metrics_on_original_node_set(df):
+    """
+    Metrics evaluated on the node set of the unperturbed graph.
+    Nodes removed by the perturbation cannot be flagged, so they count as
+    negative predictions: removed malicious node -> FN, removed benign node -> TN.
+    TP and FP are unchanged, so precision is unchanged and not recomputed.
+    AP and ADP need per-node scores and are not recomputed here.
+    Assumes df holds a single model + dataset combination.
+    """
+    df = df.copy()
+
+
+    # Numeric copies of the counts (original columns are left as they are)
+    tp = pd.to_numeric(df["tp"], errors="coerce")
+    fp = pd.to_numeric(df["fp"], errors="coerce")
+    tn = pd.to_numeric(df["tn"], errors="coerce")
+    fn = pd.to_numeric(df["fn"], errors="coerce")
+
+    bad = tp.isna() | fp.isna() | tn.isna() | fn.isna()
+    if bad.any():
+        raise ValueError(f"Non-numeric or missing counts in {bad.sum()} rows:\n"
+                         f"{df.loc[bad, ['target', 'tp', 'fp', 'tn', 'fn']]}")
+
+    # Class sizes of the original (unperturbed) graph, as scalars
+    is_base = df["target"] == "none"
+    P0 = (tp[is_base] + fn[is_base]).iloc[0]   # malicious nodes, original graph
+    N0 = (tn[is_base] + fp[is_base]).iloc[0]   # benign nodes, original graph
+
+    # Removed nodes (became isolated through the perturbation and were dropped)
+    removed_mal = P0 - (tp + fn)
+    removed_ben = N0 - (tn + fp)
+    if (removed_mal < 0).any() or (removed_ben < 0).any():
+        raise ValueError("A run has more nodes than the original graph; check the baseline rows.")
+
+    # Removed nodes are negative predictions
+    TN_ = tn + removed_ben   # benign, not flagged -> TN
+    FN_ = fn + removed_mal   # malicious, not flagged -> FN (missed)
+
+    df["_recall_"] = tp / (tp + FN_)            # denominator = P0
+    df["_fpr_"] = fp / (fp + TN_)               # denominator = N0
+    precision = pd.to_numeric(df["precision"], errors="coerce")
+    if precision.isna().any():
+        raise ValueError("Non-numeric or missing values in 'precision'.")
+
+    denom = (precision + df["_recall_"]).replace(0, np.nan)
+    df["_fscore_"] = (2 * precision  * df["_recall_"] / denom).fillna(0.0)
+    df["_accuracy_"] = (tp + TN_) / (tp + TN_ + fp + FN_)
+    df["_balanced_acc_"] = (df["_recall_"] + (1 - df["_fpr_"])) / 2
+
+
+    return df
+    
+    
+
+
 def build_runs_table(dataset: str, model: str, 
                      groupby_features : list[str], 
                      average_features : list[str],
                      count_features : list[str]) -> pd.DataFrame:
     """One row per run: run_args + metrics, plus model and dataset columns."""
+    #print({k: len(v) for k, v in RESULT_DICT.items()})
     df = pd.DataFrame(RESULT_DICT)
     df['split']  = ""
     df['target'] = ""
@@ -230,12 +287,13 @@ def build_runs_table(dataset: str, model: str,
     # benign and all have no edge rule (None): give them a value, or groupby drops them
     df["edge_rule"] = df["edge_rule"].fillna("-")
 
-    # pd.set_option('display.max_rows', None)
-    # pd.set_option('display.max_columns', None)
-    # pd.set_option('display.width', None)
-    # pd.set_option('display.max_colwidth', None)
-    # print(df)
-    
+    #pd.set_option('display.max_rows', None)
+    #pd.set_option('display.max_columns', None)
+    #pd.set_option('display.width', None)
+    #pd.set_option('display.max_colwidth', None)
+    df = metrics_on_original_node_set(df)
+    print(df.columns)
+
     # Convert columns to int and float
     df[count_features] = df[count_features].astype(int)
     df[average_features] = df[average_features].astype(float)
@@ -359,9 +417,9 @@ if __name__ == "__main__":
     summarize_runs(args)
     groupby_features = ['target', 'edge_rule', 'fraction'] # defines the features we use to group results (to later do the average and standard deviation)
     average_features = ['precision', 'recall', 'fpr', 'fscore', 'ap',
-                     'accuracy', 'balanced_acc', 'adp_score'] # defines wich features we want the average/std from
+                     'accuracy', 'balanced_acc', 'adp_score',
+                    '_recall_', '_fpr_', '_fscore_', '_accuracy_', '_balanced_acc_'] # defines wich features we want the average/std from
     count_features = ['nodes_total', 'nodes_malicious', 'nodes_benign',
-                    'malicious_detected', 'malicious_undetected',
                     'tp', 'fp', 'tn', 'fn']
     #test = [len(value) for value in RESULT_DICT.values()]
     #print(test)
